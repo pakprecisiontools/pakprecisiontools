@@ -74,7 +74,7 @@ export const categoryContent: Record<string, CategoryContent> = {
     whyBuy: {
       heading: "Why Buy Electrical Test Equipment from Us",
       points: [
-        "Genuine brands: original instruments from the manufacturer or its official distribution channel",
+        "Genuine brands: original instruments supplied with manufacturer documentation on request",
         "One quote, many items: add several models to one basket and send a single request",
         "Imported on request: models that aren’t stocked locally, including discontinued ones",
         "Business-ready: GST invoices, purchase orders and LC accepted",
@@ -97,7 +97,7 @@ export const categoryContent: Record<string, CategoryContent> = {
       },
       {
         q: "Are your Fluke and Megger instruments genuine?",
-        a: "We supply original instruments from the manufacturer or its official distribution channel. Ask for import documents or a calibration certificate with your quote.",
+        a: "We supply genuine instruments. Ask for import documents or a calibration certificate with your quote.",
       },
       {
         q: "Can you supply a model that isn’t listed here?",

@@ -1,6 +1,6 @@
 /**
  * Long-form SEO copy for the product detail pages. Keyed by the published
- * catalogue slug (dashboard `pkpt.products.json`). Products without an entry
+ * catalogue slug (dashboard pkpt.products.json). Products without an entry
  * keep their short catalogue description.
  */
 export type ProductContent = {
@@ -19,411 +19,567 @@ export const productBuyerNote =
 export const productContent: Record<string, ProductContent> = {
   "fluke-117-electrician-s-true-rms-digital-multimeter": {
     metaTitle: "Fluke 117 True-RMS Multimeter | Fluke Supplier in Pakistan | PAK Precision Tools",
-    metaDescription:
-      "Genuine Fluke 117 True-RMS multimeter with VoltAlert and LoZ from an authorized Fluke supplier in Pakistan. Bulk and project quotes for industry.",
-    shortDescription:
-      "The Fluke 117 is a True-RMS digital multimeter for electricians, with non-contact VoltAlert detection and a LoZ mode that stops ghost-voltage readings. Supplied to plants and contractors by PAK Precision Tools, an authorized Fluke dealer in Pakistan.",
-    paragraphs: [
-      "The Fluke 117 Electrician’s True-RMS Digital Multimeter is one of the most used meters for electrical work in factories, commercial buildings and control panels. True-RMS gives accurate readings on non-linear loads such as VFDs and LED lighting, and the low-impedance LoZ mode removes ghost voltages so you don’t get false readings in panels.",
-      "Built-in VoltAlert non-contact voltage detection lets you check for live wires before you touch them. Auto-ranging and a backlit display make it quick to use on site.",
-      "PAK Precision Tools is an authorized Fluke supplier in Pakistan, based in Karachi (Fluke Karachi) and supplying plants, EPC contractors and maintenance teams nationwide. Procurement teams can request the Fluke multimeter price in Pakistan for single units or bulk orders, with GST invoices, PO and LC accepted.",
-    ],
-    features: [
-      "True-RMS for accurate AC voltage and current readings",
-      "VoltAlert non-contact voltage detection",
-      "LoZ (low impedance) mode to prevent ghost voltages",
-      "AC/DC voltage, current, resistance, continuity, frequency and capacitance",
-      "CAT III 600 V safety rating",
-      "Auto-ranging with a backlit display",
-    ],
+    metaDescription: "Genuine Fluke 117 True-RMS multimeter with VoltAlert and LoZ from a Fluke supplier in Pakistan. Bulk and project quotes for industry.",
+    shortDescription: "The Fluke 117 is a True-RMS digital multimeter for electricians, with non-contact VoltAlert detection and a LoZ mode that stops ghost-voltage readings. Supplied to plants and contractors by PAK Precision Tools, a Fluke dealer in Pakistan.",
+    paragraphs: ["The Fluke 117 Electrician's True-RMS Digital Multimeter is one of the most used meters for electrical work in factories, commercial buildings and control panels. True-RMS gives accurate readings on non-linear loads such as VFDs and LED lighting, and the low-impedance LoZ mode removes ghost voltages so you don't get false readings in panels. Built-in VoltAlert non-contact voltage detection lets you check for live wires before you touch them. Auto-ranging and a backlit display make it quick to use on site. PAK Precision Tools is a Fluke supplier in Pakistan, based in Karachi ( Fluke Karachi ) and supplying plants, EPC contractors and maintenance teams nationwide. Procurement teams can request the Fluke multimeter price in Pakistan for single units or bulk orders, with GST invoices, PO and LC accepted."],
+    features: ["True-RMS for accurate AC voltage and current readings", "VoltAlert non-contact voltage detection", "LoZ (low impedance) mode to prevent ghost voltages", "AC/DC voltage, current, resistance, continuity, frequency and capacitance", "CAT III 600 V safety rating", "Auto-ranging with a backlit display"],
     applications: "electrical maintenance, control panels, commercial and industrial installations, motor and HVAC troubleshooting.",
   },
-
   "fluke-101-fluke-107-pocket-digital-multimeter": {
     metaTitle: "Fluke 101 & Fluke 107 Multimeters | Fluke Dealer in Pakistan | PAK Precision Tools",
-    metaDescription:
-      "Fluke 101 and Fluke 107 pocket multimeters, CAT III 600 V, from an authorized Fluke dealer in Pakistan. Bulk quotes for maintenance teams.",
-    shortDescription:
-      "The Fluke 101 and Fluke 107 are compact pocket multimeters with a CAT III 600 V rating, made for quick checks by maintenance teams and field technicians.",
-    paragraphs: [
-      "The Fluke 101 is Fluke’s entry-level pocket digital multimeter: small enough for a shirt pocket, but built to the same safety standard as larger Fluke meters. It covers the basic measurements that maintenance and HVAC teams use every day, which makes it a common choice when equipping a whole team.",
-      "The Fluke 107 adds a backlight for dark panels and plant rooms, plus duty cycle measurement. Both are a practical way to issue genuine Fluke meters across a maintenance department.",
-      "As a Fluke supplier in Pakistan, we supply both models in bulk to plants, facility management companies and contractors. Request the Fluke multimeter price in Pakistan for your quantity, with GST invoices, PO and LC accepted.",
-    ],
-    features: [
-      "Pocket-size design",
-      "CAT III 600 V safety rating",
-      "Fluke 107 adds a backlight and duty cycle measurement",
-      "Built for everyday voltage, resistance and continuity checks",
-    ],
+    metaDescription: "Fluke 101 and Fluke 107 pocket multimeters, CAT III 600 V, from a Fluke dealer in Pakistan. Bulk quotes for maintenance teams.",
+    shortDescription: "The Fluke 101 and Fluke 107 are compact pocket multimeters with a CAT III 600 V rating, made for quick checks by maintenance teams and field technicians.",
+    paragraphs: ["The Fluke 101 is Fluke's entry-level pocket digital multimeter : small enough for a shirt pocket, but built to the same safety standard as larger Fluke meters. It covers the basic measurements that maintenance and HVAC teams use every day, which makes it a common choice when equipping a whole team. The Fluke 107 adds AC/DC current measurement up to 10 A, a backlight for dark panels and plant rooms, and data hold. Both are a practical way to issue genuine Fluke meters across a maintenance department. As a Fluke supplier in Pakistan, we supply both models in bulk to plants, facility management companies and contractors. Request the Fluke multimeter price in Pakistan for your quantity, with GST invoices, PO and LC accepted."],
+    features: ["Pocket-size design", "CAT III 600 V safety rating", "Fluke 107 adds AC/DC current up to 10 A, a backlight and data hold", "AC/DC voltage to 600 V, resistance to 40 M Ω, capacitance, frequency and duty cycle"],
     applications: "plant and facility maintenance teams, HVAC maintenance, field service technicians.",
   },
-
   "fluke-115-fluke-116-compact-true-rms-digital-multimeter": {
     metaTitle: "Fluke 115 & Fluke 116 True-RMS Multimeters | Fluke Supplier in Pakistan",
-    metaDescription:
-      "Fluke 115 and HVAC Fluke 116 True-RMS multimeters from an authorized Fluke supplier in Pakistan, Karachi. Quotes for HVAC contractors and plants.",
-    shortDescription:
-      "The Fluke 115 is a compact True-RMS multimeter for field service. The Fluke 116 adds microamps for flame sensors and comes with the 80BK-A temperature probe for HVAC work.",
-    paragraphs: [
-      "The Fluke 115 True-RMS multimeter is a compact meter for field technicians who need accurate readings on modern electrical loads. True-RMS keeps readings correct on drives, electronic ballasts and other non-linear loads.",
-      "The Fluke 116 is the HVAC version. It measures microamps to test flame sensors and comes with the 80BK-A thermocouple probe for temperature checks, which is why it is popular with chiller and commercial HVAC contractors.",
-      "As an authorized Fluke supplier in Pakistan, we deliver genuine Fluke 115 and 116 meters from Karachi (Fluke Karachi) nationwide. HVAC contractors and facility teams can request the Fluke multimeter price in Pakistan for single units or team orders, with GST invoices and PO accepted.",
-    ],
-    features: [
-      "True-RMS measurement",
-      "Compact, one-hand design",
-      "Fluke 116: microamp range for flame sensor testing",
-      "Fluke 116: temperature with the included 80BK-A probe",
-    ],
+    metaDescription: "Fluke 115 and HVAC Fluke 116 True-RMS multimeters from a Fluke supplier in Pakistan, Karachi. Quotes for HVAC contractors and plants.",
+    shortDescription: "The Fluke 115 is a compact True-RMS multimeter for field service. The Fluke 116 adds microamps for flame sensors and comes with the 80BK-A temperature probe for HVAC work.",
+    paragraphs: ["The Fluke 115 True-RMS multimeter is a compact meter for field technicians who need accurate readings on modern electrical loads. True-RMS keeps readings correct on drives, electronic ballasts and other non-linear loads. The Fluke 116 is the HVAC version. It measures microamps to test flame sensors and comes with the 80BK-A thermocouple probe for temperature checks, which is why it is popular with chiller and commercial HVAC contractors. As a Fluke supplier in Pakistan, we deliver genuine Fluke 115 and 116 meters from Karachi ( Fluke Karachi ) nationwide. HVAC contractors and facility teams can request the Fluke multimeter price in Pakistan for single units or team orders, with GST invoices and PO accepted."],
+    features: ["True-RMS measurement", "Compact, one-hand design", "Fluke 116: microamp range for flame sensor testing", "Fluke 116: temperature with the included 80BK-A probe"],
     applications: "HVAC and chiller contractors, commercial building services, plant field service teams.",
   },
-
   "fluke-177-fluke-179-industrial-true-rms-digital-multimeter": {
     metaTitle: "Fluke 177 & Fluke 179 Industrial Multimeters | Fluke Dealer in Pakistan",
-    metaDescription:
-      "Fluke 177 and Fluke 179 True-RMS industrial multimeters from an authorized Fluke dealer in Pakistan. Bulk quotes for plants, GST invoice.",
-    shortDescription:
-      "The Fluke 177 and Fluke 179 are True-RMS industrial multimeters used for plant maintenance across Pakistan. The Fluke 179 adds built-in temperature measurement.",
-    paragraphs: [
-      "The Fluke 177 and Fluke 179 are the standard plant-maintenance meters in many fertilizer, cement, power generation and food processing plants. True-RMS gives accurate readings on the non-linear loads found in modern plants, and the 6000-count display gives clear, stable readings.",
-      "Choose the Fluke 179 when your team also needs temperature readings on motors, bearings and panels, without carrying a separate thermometer.",
-      "PAK Precision Tools is an authorized Fluke dealer in Pakistan and an industrial instruments supplier in Pakistan, supplying plants from Karachi. Request the Fluke multimeter price in Pakistan for your maintenance department, with GST invoices, PO and LC accepted.",
-    ],
-    features: [
-      "Industrial True-RMS measurement",
-      "6000-count display",
-      "Fluke 179: built-in temperature measurement",
-      "Built for daily use in plant maintenance",
-    ],
+    metaDescription: "Fluke 177 and Fluke 179 True-RMS industrial multimeters from a Fluke dealer in Pakistan. Bulk quotes for plants, GST invoice.",
+    shortDescription: "The Fluke 177 and Fluke 179 are True-RMS industrial multimeters used for plant maintenance across Pakistan. The Fluke 179 adds built-in temperature measurement.",
+    paragraphs: ["The Fluke 177 and Fluke 179 are the standard plant-maintenance meters in many fertilizer, cement, power generation and food processing plants. True-RMS gives accurate readings on the non-linear loads found in modern plants, and the 6000-count display gives clear, stable readings. Choose the Fluke 179 when your team also needs temperature readings on motors, bearings and panels, without carrying a separate thermometer. PAK Precision Tools is a Fluke dealer in Pakistan and an industrial instruments supplier in Pakistan, supplying plants from Karachi. Request the Fluke multimeter price in Pakistan for your maintenance department, with GST invoices, PO and LC accepted."],
+    features: ["Industrial True-RMS measurement", "6000-count display", "Fluke 179: temperature measurement, supplied with the 80BK-A probe", "CAT III 1000 V / CAT IV 600 V safety rating"],
     applications: "plant maintenance in fertilizer, cement, power generation, textile and food processing plants.",
   },
-
   "fluke-87v-87-5-heavy-duty-industrial-true-rms-multimeter": {
     metaTitle: "Fluke 87V Industrial Multimeter | Fluke Supplier in Pakistan | PAK Precision Tools",
-    metaDescription:
-      "Fluke 87V industrial True-RMS multimeter with VFD low-pass filter, CAT III 1000 V / CAT IV 600 V, from an authorized Fluke supplier in Pakistan.",
-    shortDescription:
-      "The Fluke 87V is a heavy-duty industrial True-RMS multimeter with a low-pass filter for accurate readings on variable frequency drives, rated CAT III 1000 V / CAT IV 600 V.",
-    paragraphs: [
-      "The Fluke 87V (87-5) is the meter of choice for VFD troubleshooting in Pakistan’s textile and steel mills. Its low-pass filter removes drive noise, so voltage and frequency readings on motor drives are accurate, and the CAT III 1000 V / CAT IV 600 V rating covers work on distribution panels and incoming supplies.",
-      "Built for heavy industrial use, the 87V is the meter maintenance engineers rely on when other meters give unstable readings on drives and automation equipment.",
-      "As an authorized Fluke supplier in Pakistan based in Karachi (Fluke Karachi), we supply the 87V to mills, plants and automation contractors nationwide. Request the Fluke multimeter price in Pakistan for your order, with GST invoices, PO and LC accepted.",
-    ],
-    features: [
-      "Industrial True-RMS measurement",
-      "Low-pass filter for accurate VFD readings",
-      "CAT III 1000 V / CAT IV 600 V safety rating",
-      "Heavy-duty build for plant environments",
-    ],
+    metaDescription: "Fluke 87V industrial True-RMS multimeter with VFD low-pass filter, CAT III 1000 V / CAT IV 600 V, from a Fluke supplier in Pakistan.",
+    shortDescription: "The Fluke 87V is a heavy-duty industrial True-RMS multimeter with a low-pass filter for accurate readings on variable frequency drives, rated CAT III 1000 V / CAT IV 600 V.",
+    paragraphs: ["The Fluke 87V (87-5) is the meter of choice for VFD troubleshooting in Pakistan's textile and steel mills. Its low-pass filter removes drive noise, so voltage and frequency readings on motor drives are accurate, and the CAT III 1000 V / CAT IV 600 V rating covers work on distribution panels and incoming supplies. Built for heavy industrial use, the 87V is the meter maintenance engineers rely on when other meters give unstable readings on drives and automation equipment. As a Fluke supplier in Pakistan based in Karachi ( Fluke Karachi ), we supply the 87V to mills, plants and automation contractors nationwide. Request the Fluke multimeter price in Pakistan for your order, with GST invoices, PO and LC accepted."],
+    features: ["Industrial True-RMS measurement", "Low-pass filter for accurate VFD readings", "CAT III 1000 V / CAT IV 600 V safety rating", "Supplied with TL75 test leads, AC175 alligator clips and the 80BK-A temperature probe"],
     applications: "VFD and motor-drive troubleshooting, textile and steel mills, industrial automation, power distribution maintenance.",
   },
-
   "fluke-302-fluke-323-fluke-325-compact-clamp-meters": {
     metaTitle: "Fluke 302+, 323 & 325 Clamp Meters | Fluke Dealer in Pakistan | PAK Precision Tools",
-    metaDescription:
-      "Fluke 302+, 323 and 325 400 A clamp meters from an authorized Fluke dealer in Pakistan. Bulk and project quotes, GST invoice.",
-    shortDescription:
-      "Compact 400 A clamp meters from Fluke for everyday electrical maintenance. The Fluke 302+ and Fluke 323 measure AC current, and the Fluke 325 adds DC current and temperature.",
-    paragraphs: [
-      "A clamp meter measures current without breaking the circuit, which makes it the fastest way to check motor and feeder loads. These three compact Fluke models cover up to 400 A in a design that fits into crowded panels.",
-      "The Fluke 302+ is the entry model, the Fluke 323 adds True-RMS for accurate readings on non-linear loads, and the Fluke 325 measures both AC and DC current, plus temperature, for solar, battery and DC drive work.",
-      "As a Fluke dealer in Pakistan, we supply all three models from Karachi to plants and electrical contractors. Request the clamp meter price in Pakistan for your quantity, and we’ll help your team choose the right model.",
-    ],
-    features: [
-      "400 A current range",
-      "Fluke 302+ / 323: AC current",
-      "Fluke 323 and 325: True-RMS",
-      "Fluke 325: AC/DC current and temperature",
-      "Compact jaw for tight panels",
-    ],
+    metaDescription: "Fluke 302+, 323 and 325 400 A clamp meters from a Fluke dealer in Pakistan. Bulk and project quotes, GST invoice. Developer note: duplicate page /products/fluke-302-325-clamp-meter shows the same product. Keep this URL, then 301 redirect the duplicate here (or set its canonical to this page).",
+    shortDescription: "Compact 400 A clamp meters from Fluke for everyday electrical maintenance. The Fluke 302+ and Fluke 323 measure AC current, and the Fluke 325 adds DC current and temperature.",
+    paragraphs: ["A clamp meter measures current without breaking the circuit, which makes it the fastest way to check motor and feeder loads. These three compact Fluke models cover up to 400 A in a design that fits into crowded panels. The Fluke 302+ is the entry model, the Fluke 323 adds True-RMS for accurate readings on non-linear loads, and the Fluke 325 measures both AC and DC current, plus temperature, for solar, battery and DC drive work. As a Fluke dealer in Pakistan, we supply all three models from Karachi to plants and electrical contractors. Request the clamp meter price in Pakistan for your quantity, and we'll help your team choose the right model."],
+    features: ["400 A current range", "Fluke 302+ and 323: AC current (the 302+ is average-responding, not True-RMS)", "Fluke 323 and 325: True-RMS", "Fluke 325: AC/DC current and temperature", "CAT III 600 V / CAT IV 300 V safety rating"],
     applications: "industrial electrical maintenance, panel and feeder load checks, HVAC, DC and battery systems (Fluke 325).",
   },
-
   "fluke-376-fc-1000a-ac-dc-wireless-clamp-meter-with-iflex": {
     metaTitle: "Fluke 376 FC Clamp Meter with iFlex | Fluke Supplier in Pakistan",
-    metaDescription:
-      "Fluke 376 FC 1000 A AC/DC True-RMS clamp meter with 2500 A iFlex, from an authorized Fluke supplier in Pakistan. Quotes for utilities and EPCs.",
-    shortDescription:
-      "The Fluke 376 FC is a 1000 A AC/DC True-RMS clamp meter with an iFlex flexible probe for up to 2500 A AC, and wireless Fluke Connect for sharing readings.",
-    paragraphs: [
-      "The Fluke 376 FC handles high-current work that a standard jaw can’t reach. Its 1000 A jaw measures AC and DC current, and the iFlex flexible coil wraps around thick LT busbars and parallel cables in narrow switchgear panels for readings up to 2500 A AC.",
-      "Fluke Connect lets you view and share readings on your phone, so one person can stay clear of the panel while the measurement is taken.",
-      "PAK Precision Tools is an authorized Fluke supplier in Pakistan supplying utilities, switchgear contractors and solar EPCs from Karachi. Request the clamp meter price in Pakistan for your project, with GST invoices, PO and LC accepted.",
-    ],
-    features: [
-      "1000 A AC/DC True-RMS jaw",
-      "iFlex flexible probe up to 2500 A AC",
-      "Wireless Fluke Connect",
-      "Made for busbars, large cables and switchgear",
-    ],
+    metaDescription: "Fluke 376 FC 1000 A AC/DC True-RMS clamp meter with 2500 A iFlex, from a Fluke supplier in Pakistan. Quotes for utilities and EPCs. Developer note: duplicate page /products/fluke-376-fc-iflex shows the same product. Keep this URL, then 301 redirect the duplicate here (or set its canonical to this page).",
+    shortDescription: "The Fluke 376 FC is a 1000 A AC/DC True-RMS clamp meter with an iFlex flexible probe for up to 2500 A AC, and wireless Fluke Connect for sharing readings.",
+    paragraphs: ["The Fluke 376 FC handles high-current work that a standard jaw can't reach. Its 1000 A jaw measures AC and DC current, and the iFlex flexible coil wraps around thick LT busbars and parallel cables in narrow switchgear panels for readings up to 2500 A AC. Fluke Connect lets you view and share readings on your phone, so one person can stay clear of the panel while the measurement is taken. PAK Precision Tools is a Fluke supplier in Pakistan supplying utilities, switchgear contractors and solar EPCs from Karachi. Request the clamp meter price in Pakistan for your project, with GST invoices, PO and LC accepted."],
+    features: ["1000 A AC/DC True-RMS jaw", "iFlex flexible probe up to 2500 A AC", "Wireless Fluke Connect", "CAT III 1000 V / CAT IV 600 V, with the 18-inch iFlex probe included"],
     applications: "switchgear and busbar measurements, LT panels, large motors, power distribution and solar plants.",
   },
-
-  "fluke-1507-fluke-1587-fc-digital-insulation-resistance-tester-megger": {
-    metaTitle: "Fluke 1507 & 1587 FC Insulation Tester | Fluke Supplier in Pakistan",
-    metaDescription:
-      "Fluke 1507 and 1587 FC 1000 V insulation testers from an authorized Fluke supplier in Pakistan. Bulk and project quotes for plants and contractors.",
-    shortDescription:
-      "The Fluke 1507 is a 1000 V digital insulation tester, and the Fluke 1587 FC combines a True-RMS multimeter with a 1000 V insulation tester in one instrument.",
-    paragraphs: [
-      "Insulation resistance testing is a required part of preventive maintenance on industrial motors, generators, cables and transformers. The Fluke insulation tester range gives maintenance teams reliable readings, so they can catch insulation breakdown before it causes a failure or an outage.",
-      "Choose the Fluke 1507 as a dedicated insulation tester. Choose the Fluke 1587 FC when your team also wants a True-RMS multimeter in the same instrument, with Fluke Connect to log and share results.",
-      "PAK Precision Tools is an authorized Fluke supplier in Pakistan and an electrical test equipment supplier in Pakistan, supplying plants, utilities and contractors from Karachi. Procurement teams can request the megger tester price in Pakistan for single units or bulk orders.",
-    ],
-    features: [
-      "Insulation testing up to 1000 V",
-      "Fluke 1587 FC: True-RMS multimeter plus insulation tester",
-      "Fluke 1587 FC: Fluke Connect for logging and sharing results",
-      "Built for motor, cable, generator and transformer testing",
-    ],
-    applications: "preventive maintenance of motors, generators and transformers, cable testing, commissioning, utilities.",
-  },
-
-  "megger-mit420-2": {
-    metaTitle: "Megger MIT420/2 1 kV Insulation Tester | Megger Supplier in Pakistan",
-    metaDescription:
-      "Genuine Megger MIT420/2 handheld 1 kV insulation tester from a Megger supplier in Pakistan. Bulk and project quotes, GST invoice, PO and LC accepted.",
-    shortDescription:
-      "The Megger MIT420/2 is a handheld insulation tester rated to 1 kV, made for routine insulation testing of motors, cables and LV installations.",
-    paragraphs: [
-      "Megger is the name most engineers in Pakistan use for insulation testing, and the MIT420/2 is its handheld 1 kV model for everyday maintenance work. It lets electrical teams test motors, cables and switchgear quickly in the field, and record readings for their maintenance records.",
-      "Its handheld design suits maintenance departments, panel builders and electrical contractors who test LV equipment regularly and need a genuine Megger instrument.",
-      "As a Megger supplier in Pakistan, PAK Precision Tools supplies the MIT420/2 from Karachi to plants, utilities and contractors nationwide. Request the Megger price in Pakistan for your order.",
-    ],
-    features: [
-      "Insulation testing up to 1 kV",
-      "Handheld design for field use",
-      "Suited to motors, cables and LV installations",
-      "Genuine Megger instrument",
-    ],
-    applications: "LV motor and cable testing, panel builders, electrical contractors, plant maintenance.",
-  },
-
-  "megger-mit515": {
-    metaTitle: "Megger MIT515 5 kV Insulation Tester | Megger Supplier in Pakistan",
-    metaDescription:
-      "Megger MIT515 5 kV insulation resistance tester for HV equipment, from a Megger supplier in Pakistan. Quotes for utilities, EPCs and commissioning teams.",
-    shortDescription:
-      "The Megger MIT515 is a 5 kV insulation resistance tester for high-voltage equipment such as transformers, HV motors, switchgear and cables.",
-    paragraphs: [
-      "High-voltage assets need testing at higher voltages than a 1 kV tester can provide. The MIT515 is a 5 kV insulation tester used by utilities, HV maintenance contractors and commissioning teams to check the insulation of transformers, HV motors, generators and cables.",
-      "Diagnostic tests such as PI and DAR help engineers judge the condition of insulation over time, not only whether it passes on the day.",
-      "PAK Precision Tools is a Megger supplier in Pakistan supplying utilities, 11 kV grid contractors and EPCs from Karachi. Request the Megger price in Pakistan for your project, with GST invoices, PO and LC accepted.",
-    ],
-    features: [
-      "Insulation testing up to 5 kV",
-      "For transformers, HV motors, switchgear and cables",
-      "Diagnostic insulation tests (PI, DAR)",
-      "Genuine Megger instrument",
-    ],
-    applications: "utilities, HV transformer maintenance, 11 kV networks, commissioning of HV equipment, power plants.",
-  },
-
   "uni-t-ut33b-ut33d-palm-size-digital-multimeter": {
     metaTitle: "UNI-T UT33B+ & UT33D+ Multimeters | Bulk Supply in Pakistan | PAK Precision Tools",
-    metaDescription:
-      "UNI-T UT33B+ and UT33D+ palm-size multimeters in bulk for contractors and maintenance teams. Digital multimeter supplier Pakistan, Karachi.",
-    shortDescription:
-      "The UNI-T UT33B+ and UT33D+ are palm-size digital multimeters supplied in bulk to contractors and maintenance teams. The UT33D+ adds non-contact voltage (NCV) detection.",
-    paragraphs: [
-      "The UNI-T UT33 series is a cost-effective way to equip large electrical crews. Contractors and facility management companies issue it as a standard meter for routine checks on sockets, wiring and distribution boards.",
-      "Choose the UT33D+ if you want built-in NCV detection, which warns you of a live wire before you touch it.",
-      "As a digital multimeter supplier in Pakistan, we supply both models in bulk from Karachi. Request the UNI-T multimeter price in Pakistan for your quantity, with GST invoices and PO accepted.",
-    ],
-    features: [
-      "Palm-size digital multimeter",
-      "UT33D+: non-contact voltage (NCV) detection",
-      "Suited to everyday voltage, resistance and continuity checks",
-      "Cost-effective for equipping large crews",
-    ],
+    metaDescription: "UNI-T UT33B+ and UT33D+ palm-size multimeters in bulk for contractors and maintenance teams. Digital multimeter supplier Pakistan, Karachi.",
+    shortDescription: "The UNI-T UT33B+ and UT33D+ are palm-size digital multimeters supplied in bulk to contractors and maintenance teams. The UT33D+ adds non-contact voltage (NCV) detection.",
+    paragraphs: ["The UNI-T UT33 series is a cost-effective way to equip large electrical crews. Contractors and facility management companies issue it as a standard meter for routine checks on sockets, wiring and distribution boards. Choose the UT33D+ if you want built-in NCV detection, which warns you of a live wire before you touch it. As a digital multimeter supplier in Pakistan, we supply both models in bulk from Karachi. Request the UNI-T multimeter price in Pakistan for your quantity, with GST invoices and PO accepted."],
+    features: ["Palm-size digital multimeter", "UT33D+: non-contact voltage (NCV) detection", "AC/DC voltage to 600 V, DC current to 10 A, resistance to 20 M Ω (UT33B+) or 200 M Ω (UT33D+)", "CAT II 600 V safety rating; UT33B+ adds a battery test"],
     applications: "electrical contractors, facility management companies, building maintenance crews.",
   },
-
   "uni-t-ut201-ut202-ut202a-ac-digital-clamp-meters": {
     metaTitle: "UNI-T UT201+, UT202+ & UT202A+ Clamp Meters | Bulk Supply Pakistan",
-    metaDescription:
-      "UNI-T UT201+, UT202+ and UT202A+ AC clamp meters (400 A to 600 A) in bulk for contractors. Get the UNI-T clamp meter Pakistan quote.",
-    shortDescription:
-      "UNI-T clamp meters covering 400 A to 600 A, supplied in bulk to electrical and HVAC contractors. The UT202+ adds temperature measurement.",
-    paragraphs: [
-      "The UNI-T UT201+, UT202+ and UT202A+ are standard-issue clamp meters for electrical contractors, HVAC service companies and maintenance crews. They measure AC current up to 400 A to 600 A depending on the model, without breaking the circuit.",
-      "The UT202+ adds temperature measurement, which is useful for HVAC and motor checks.",
-      "We supply all three models in bulk from Karachi. Request the clamp meter price in Pakistan for your quantity, with GST invoices and PO accepted.",
-    ],
-    features: [
-      "AC current from 400 A to 600 A, depending on model",
-      "UT202+: temperature measurement",
-      "Digital display",
-      "Cost-effective for equipping crews",
-    ],
+    metaDescription: "UNI-T UT201+, UT202+ and UT202A+ AC clamp meters (400 A to 600 A) in bulk for contractors. Get the UNI-T clamp meter Pakistan quote.",
+    shortDescription: "UNI-T clamp meters covering 400 A to 600 A, supplied in bulk to electrical and HVAC contractors. The UT202+ adds temperature measurement.",
+    paragraphs: ["The UNI-T UT201+, UT202+ and UT202A+ are standard-issue clamp meters for electrical contractors, HVAC service companies and maintenance crews. They measure AC current up to 400 A to 600 A depending on the model, without breaking the circuit. The UT202+ adds temperature measurement, which is useful for HVAC and motor checks. We supply all three models in bulk from Karachi. Request the clamp meter price in Pakistan for your quantity, with GST invoices and PO accepted."],
+    features: ["AC current: 400 A (UT201+, UT202+) or 600 A (UT202A+)", "UT202+: temperature measurement", "Digital display", "True-RMS and NCV on all three models; CAT II 600 V / CAT III 300 V"],
     applications: "electrical and HVAC contractors, maintenance crews, panel load checks.",
   },
-
   "uni-t-ut203-ut204-ac-dc-true-rms-clamp-meters": {
     metaTitle: "UNI-T UT203+ & UT204+ AC/DC Clamp Meters | Solar Clamp Meter Pakistan",
-    metaDescription:
-      "UNI-T UT203+ (400 A) and UT204+ (600 A) AC/DC True-RMS clamp meters for solar EPCs and industry. Solar clamp meter Pakistan, bulk quotes.",
-    shortDescription:
-      "The UNI-T UT203+ (400 A) and UT204+ (600 A) are True-RMS clamp meters that measure both AC and DC current, supplied to solar EPC contractors and industrial maintenance teams.",
-    paragraphs: [
-      "DC current measurement is what sets the UT203+ and UT204+ apart. Solar EPC teams use them to check battery and inverter currents, and industrial electricians use them on DC drives and control circuits, as well as for normal AC load checks.",
-      "True-RMS keeps AC readings accurate on non-linear loads. Choose the UT203+ for currents up to 400 A, or the UT204+ for up to 600 A.",
-      "We supply both models in bulk from Karachi as a solar clamp meter supplier in Pakistan. Request the UNI-T clamp meter Pakistan quote for your project, with GST invoices, PO and LC accepted.",
-    ],
-    features: [
-      "AC and DC current measurement",
-      "True-RMS",
-      "UT203+: up to 400 A; UT204+: up to 600 A",
-      "Suited to solar, battery and inverter work",
-    ],
+    metaDescription: "UNI-T UT203+ (400 A) and UT204+ (600 A) AC/DC True-RMS clamp meters for solar EPCs and industry. Solar clamp meter Pakistan, bulk quotes.",
+    shortDescription: "The UNI-T UT203+ (400 A) and UT204+ (600 A) are True-RMS clamp meters that measure both AC and DC current, supplied to solar EPC contractors and industrial maintenance teams.",
+    paragraphs: ["DC current measurement is what sets the UT203+ and UT204+ apart. Solar EPC teams use them to check battery and inverter currents, and industrial electricians use them on DC drives and control circuits, as well as for normal AC load checks. True-RMS keeps AC readings accurate on non-linear loads. Choose the UT203+ for currents up to 400 A, or the UT204+ for up to 600 A. We supply both models in bulk from Karachi as a solar clamp meter supplier in Pakistan. Request the UNI-T clamp meter Pakistan quote for your project, with GST invoices, PO and LC accepted."],
+    features: ["AC and DC current measurement", "True-RMS", "UT203+: up to 400 A; UT204+: up to 600 A", "CAT II 600 V / CAT III 300 V; UT204+ adds temperature (probe included)"],
     applications: "solar EPC projects, batteries and inverters, industrial electrical maintenance, DC drives.",
   },
-
+  "fluke-1507-fluke-1587-fc-digital-insulation-resistance-tester-megger": {
+    metaTitle: "Fluke 1507 & 1587 FC Insulation Tester | Fluke Supplier in Pakistan",
+    metaDescription: "Fluke 1507 and 1587 FC 1000 V insulation testers from a Fluke supplier in Pakistan. Bulk and project quotes for plants and contractors.",
+    shortDescription: "The Fluke 1507 is a 1000 V digital insulation tester, and the Fluke 1587 FC combines a True-RMS multimeter with a 1000 V insulation tester in one instrument.",
+    paragraphs: ["Insulation resistance testing is a required part of preventive maintenance on industrial motors, generators, cables and transformers. The Fluke insulation tester range gives maintenance teams reliable readings, so they can catch insulation breakdown before it causes a failure or an outage. Choose the Fluke 1507 as a dedicated insulation tester. Choose the Fluke 1587 FC when your team also wants a True-RMS multimeter in the same instrument, with Fluke Connect to log and share results. PAK Precision Tools is a Fluke supplier in Pakistan and an electrical test equipment supplier in Pakistan, supplying plants, utilities and contractors from Karachi. Procurement teams can request the megger tester price in Pakistan for single units or bulk orders."],
+    features: ["Test voltages 50, 100, 250, 500 and 1000 V; range to 10 G Ω (1507) or 2 G Ω (1587 FC)", "Fluke 1587 FC: True-RMS multimeter plus insulation tester", "Fluke 1587 FC: Fluke Connect for logging and sharing results", "CAT IV 600 V (1507); CAT III 1000 V / CAT IV 600 V (1587 FC)"],
+    applications: "preventive maintenance of motors, generators and transformers, cable testing, commissioning, utilities.",
+  },
+  "megger-mit420-2": {
+    metaTitle: "Megger MIT420/2 1 kV Insulation Tester | Megger Supplier in Pakistan",
+    metaDescription: "Genuine Megger MIT420/2 handheld 1 kV insulation tester from a Megger supplier in Pakistan. Bulk and project quotes, GST invoice, PO and LC accepted.",
+    shortDescription: "The Megger MIT420/2 is a handheld insulation tester rated to 1 kV, made for routine insulation testing of motors, cables and LV installations.",
+    paragraphs: ["Megger is the name most engineers in Pakistan use for insulation testing, and the MIT420/2 is its handheld 1 kV model for everyday maintenance work. It lets electrical teams test motors, cables and switchgear quickly in the field, and record readings for their maintenance records. Its handheld design suits maintenance departments, panel builders and electrical contractors who test LV equipment regularly and need a genuine Megger instrument. As a Megger supplier in Pakistan, PAK Precision Tools supplies the MIT420/2 from Karachi to plants, utilities and contractors nationwide. Request the Megger price in Pakistan for your order."],
+    features: ["Test voltages 50, 100, 250, 500 and 1000 V, plus variable 10 to 1000 V; up to 200 G Ω", "PI, DAR, timed tests, continuity, voltage and result storage", "Suited to motors, cables and LV installations", "Genuine Megger instrument, CAT IV 600 V safety rating"],
+    applications: "LV motor and cable testing, panel builders, electrical contractors, plant maintenance.",
+  },
+  "megger-mit515": {
+    metaTitle: "Megger MIT515 5 kV Insulation Tester | Megger Supplier in Pakistan",
+    metaDescription: "Megger MIT515 5 kV insulation resistance tester for HV equipment, from a Megger supplier in Pakistan. Quotes for utilities, EPCs and commissioning teams.",
+    shortDescription: "The Megger MIT515 is a 5 kV insulation resistance tester for high-voltage equipment such as transformers, HV motors, switchgear and cables.",
+    paragraphs: ["High-voltage assets need testing at higher voltages than a 1 kV tester can provide. The MIT515 is a 5kV insulation tester used by utilities, HV maintenance contractors and commissioning teams to check the insulation of transformers, HV motors, generators and cables. Diagnostic tests such as PI and DAR help engineers judge the condition of insulation over time, not only whether it passes on the day. PAK Precision Tools is a Megger supplier in Pakistan supplying utilities, 11 kV grid contractors and EPCs from Karachi. Request the Megger price in Pakistan for your project, with GST invoices, PO and LC accepted."],
+    features: ["Test voltages 250 V, 500 V, 1 kV, 2.5 kV and 5 kV", "For transformers, HV motors, switchgear and cables", "IR, timed IR, PI and DAR tests; up to 10 T Ω", "Genuine Megger instrument, CAT IV 600 V safety rating"],
+    applications: "utilities, HV transformer maintenance, 11 kV networks, commissioning of HV equipment, power plants.",
+  },
   "uni-t-ut501a-1000v-ut502a-2500v-insulation-resistance-testers-meggers": {
     metaTitle: "UNI-T UT501A & UT502A Insulation Testers | Bulk Supply in Pakistan",
-    metaDescription:
-      "UNI-T UT501A (1000 V) and UT502A (2500 V) digital insulation tester models in bulk for panel builders and motor rewinders. Quotes from Karachi.",
-    shortDescription:
-      "The UNI-T UT501A (1000 V) and UT502A (2500 V) are digital insulation resistance testers used widely by LT panel builders and motor rewinding workshops.",
-    paragraphs: [
-      "These two UNI-T meggers are a standard purchase for LT panel builders, motor rewinders and electrical contractors across Pakistan. The UT501A covers 1000 V testing for LV motors and cables, and the UT502A goes up to 2500 V for higher-rated equipment.",
-      "They are a cost-effective way to equip several teams or workshops with an insulation tester, alongside premium Megger and Fluke models for critical assets.",
-      "We supply both models in bulk from Karachi as an electrical test equipment supplier in Pakistan. Request the UNI-T insulation tester Pakistan quote for your quantity, with GST invoices and PO accepted.",
-    ],
-    features: [
-      "UT501A: insulation testing up to 1000 V",
-      "UT502A: insulation testing up to 2500 V",
-      "Digital display",
-      "Cost-effective for equipping several teams",
-    ],
+    metaDescription: "UNI-T UT501A (1000 V) and UT502A (2500 V) digital insulation tester models in bulk for panel builders and motor rewinders. Quotes from Karachi.",
+    shortDescription: "The UNI-T UT501A (1000 V) and UT502A (2500 V) are digital insulation resistance testers used widely by LT panel builders and motor rewinding workshops.",
+    paragraphs: ["These two UNI-T meggers are a standard purchase for LT panel builders, motor rewinders and electrical contractors across Pakistan. The UT501A covers 1000 V testing for LV motors and cables, and the UT502A goes up to 2500 V for higher-rated equipment. They are a cost-effective way to equip several teams or workshops with an insulation tester, alongside premium Megger and Fluke models for critical assets. We supply both models in bulk from Karachi as an electrical test equipment supplier in Pakistan. Request the UNI-T insulation tester Pakistan quote for your quantity, with GST invoices and PO accepted."],
+    features: ["UT501A: 100, 250, 500 and 1000 V test voltages; CAT III 600 V", "UT502A: 500, 1000 and 2500 V test voltages; up to 20 G Ω", "Digital display", "PI and DAR tests, with auto discharge"],
     applications: "LT panel builders, motor rewinding workshops, electrical contractors, plant maintenance.",
   },
-
   "uni-t-ut513a-5000v-5kv-digital-high-voltage-insulation-resistance-tester": {
     metaTitle: "UNI-T UT513A 5kV Insulation Tester | 5kV Insulation Tester Pakistan",
-    metaDescription:
-      "UNI-T UT513A 5000 V (5kV) digital insulation tester with USB, PI and DAR, for HV transformer and 11 kV contractors. Bulk and project quotes.",
-    shortDescription:
-      "The UNI-T UT513A is a 5000 V (5 kV) digital insulation resistance tester with PI and DAR tests and USB data transfer.",
-    paragraphs: [
-      "The UT513A gives HV maintenance contractors, 11 kV grid subcontractors and commissioning teams a cost-effective 5 kV insulation tester. It tests the insulation of transformers, HV cables, motors and switchgear at up to 5000 V.",
-      "PI and DAR results help assess insulation condition, and USB data transfer makes it easier to include results in test reports for clients and utilities.",
-      "We supply the UT513A from Karachi to contractors and utilities across Pakistan. Request the UNI-T insulation tester Pakistan quote for your project, with GST invoices, PO and LC accepted.",
-    ],
-    features: [
-      "Insulation testing up to 5000 V (5 kV)",
-      "PI and DAR diagnostic tests",
-      "USB data transfer for test reports",
-      "Suited to transformers, HV cables and switchgear",
-    ],
+    metaDescription: "UNI-T UT513A 5000 V ( 5kV ) digital insulation tester with USB, PI and DAR, for HV transformer and 11 kV contractors. Bulk and project quotes.",
+    shortDescription: "The UNI-T UT513A is a 5000 V (5 kV) digital insulation resistance tester with PI and DAR tests and USB data transfer.",
+    paragraphs: ["The UT513A gives HV maintenance contractors, 11 kV grid subcontractors and commissioning teams a cost-effective 5kV insulation tester. It tests the insulation of transformers, HV cables, motors and switchgear at up to 5000 V. PI and DAR results help assess insulation condition, and USB data transfer makes it easier to include results in test reports for clients and utilities. We supply the UT513A from Karachi to contractors and utilities across Pakistan. Request the UNI-T insulation tester Pakistan quote for your project, with GST invoices, PO and LC accepted."],
+    features: ["Test voltages 500 V, 1 kV, 2.5 kV and 5 kV", "PI and DAR diagnostic tests", "USB data transfer for test reports", "Up to 1000 G Ω (1 T Ω ) at 5 kV; CAT III 600 V"],
     applications: "HV transformer maintenance, 11 kV grid contractors, commissioning teams, power distribution.",
   },
-
   "fluke-393-fc-cat-iii-1500v-dc-solar-clamp-meter-hioki-cm4375-50-solar-clamp": {
     metaTitle: "Fluke 393 FC & Hioki CM4375-50 Solar Clamp Meters | Solar Clamp Meter Pakistan",
-    metaDescription:
-      "Fluke 393 FC CAT III 1500 V DC and Hioki CM4375-50 solar clamp meter models for C&I and utility solar EPCs in Pakistan. Project quotes.",
-    shortDescription:
-      "The Fluke 393 FC is a CAT III 1500 V DC solar clamp meter with IP54 protection and DC power measurement. The Hioki CM4375-50 is an AC/DC solar clamp for PV work.",
-    paragraphs: [
-      "Utility-scale and C&I solar plants run strings at up to 1500 V DC, beyond the rating of standard clamp meters. The Fluke 393 FC is rated CAT III 1500 V DC, so EPC teams can safely measure string combiners, inverters and DC cabling. Its IP54 rating suits outdoor plant work, and DC power measurement helps check string performance.",
-      "The Hioki CM4375-50 is an alternative AC/DC clamp meter for solar commissioning and O&M teams.",
-      "PAK Precision Tools is an authorized Fluke supplier in Pakistan supplying solar EPCs and O&M contractors from Karachi. Request the solar clamp meter Pakistan quote for your project, with GST invoices, PO and LC accepted.",
-    ],
-    features: [
-      "Fluke 393 FC: CAT III 1500 V DC safety rating",
-      "Fluke 393 FC: IP54 for outdoor use",
-      "Fluke 393 FC: DC power measurement",
-      "Hioki CM4375-50: AC/DC solar clamp meter",
-    ],
+    metaDescription: "Fluke 393 FC CAT III 1500 V DC and Hioki CM4375-50 solar clamp meter models for C&I and utility solar EPCs in Pakistan. Project quotes.",
+    shortDescription: "The Fluke 393 FC is a CAT III 1500 V DC solar clamp meter with IP54 protection and DC power measurement. The Hioki CM4375-50 is an AC/DC solar clamp for PV work.",
+    paragraphs: ["Utility-scale and C&I solar plants run strings at up to 1500 V DC, beyond the rating of standard clamp meters. The Fluke 393 FC is rated CAT III 1500 V DC, so EPC teams can safely measure string combiners, inverters and DC cabling. Its IP54 rating suits outdoor plant work, and DC power measurement helps check string performance. The Hioki CM4375-50 is an alternative AC/DC clamp meter for solar commissioning and O&M teams. PAK Precision Tools is a Fluke supplier in Pakistan supplying solar EPCs and O&M contractors from Karachi. Request the solar clamp meter Pakistan quote for your project, with GST invoices, PO and LC accepted."],
+    features: ["Fluke 393 FC: CAT III 1500 V DC safety rating", "Fluke 393 FC: IP54 for outdoor use", "Fluke 393 FC: DC power measurement", "Hioki CM4375-50: 1000 A AC/DC True-RMS, 1000 V AC/DC (2000 V DC with the optional P2010 probe), CAT IV 600 V / CAT III 1000 V, IP54"],
     applications: "utility-scale and C&I solar EPC projects, string combiners and inverters, solar O&M.",
   },
-
   "uni-t-ut196-1700v-dc-solar-dmm-ut219pv-solar-clamp-meter": {
     metaTitle: "UNI-T UT196 Solar Multimeter & UT219PV Solar Clamp | Solar Clamp Meter Pakistan",
-    metaDescription:
-      "UNI-T UT196 1700 V DC solar multimeter and UT219PV solar clamp meter for solar EPCs and installers in Pakistan. Bulk and project quotes.",
-    shortDescription:
-      "The UNI-T UT196 is a True-RMS solar multimeter rated 1700 V DC / 1500 V AC with IP65 protection, and the UT219PV is a solar clamp meter for PV systems.",
-    paragraphs: [
-      "Commercial solar strings often exceed the 600 V or 1000 V limit of standard meters. The UT196 measures up to 1700 V DC, so solar EPC teams can safely test high-voltage strings, and its IP65 rating suits rooftop and field conditions.",
-      "Pair it with the UT219PV solar clamp meter to measure string and inverter currents without breaking the circuit.",
-      "We supply both models in bulk from Karachi to solar EPC and O&M contractors. Request the solar clamp meter Pakistan quote for your crews, with GST invoices and PO accepted.",
-    ],
-    features: [
-      "UT196: True-RMS, 1700 V DC / 1500 V AC",
-      "UT196: IP65 protection",
-      "UT219PV: solar clamp meter for PV currents",
-      "Made for high-voltage solar strings",
-    ],
+    metaDescription: "UNI-T UT196 1700 V DC solar multimeter and UT219PV solar clamp meter for solar EPCs and installers in Pakistan. Bulk and project quotes.",
+    shortDescription: "The UNI-T UT196 is a True-RMS solar multimeter rated 1700 V DC / 1500 V AC with IP65 protection, and the UT219PV is a solar clamp meter for PV systems.",
+    paragraphs: ["Commercial solar strings often exceed the 600 V or 1000 V limit of standard meters. The UT196 measures up to 1700 V DC, so solar EPC teams can safely test high-voltage strings, and its IP65 rating suits rooftop and field conditions. Pair it with the UT219PV solar clamp meter to measure string and inverter currents without breaking the circuit. We supply both models in bulk from Karachi to solar EPC and O&M contractors. Request the solar clamp meter Pakistan quote for your crews, with GST invoices and PO accepted."],
+    features: ["UT196: True-RMS, 1700 V DC / 1500 V AC", "UT196: IP65 protection", "UT219PV: 1000 A AC/DC, 1500 V AC / 2500 V DC, CAT III 1500 V / CAT IV 600 V, IP65", "UT196: CAT III 1000 V / CAT IV 600 V safety rating"],
     applications: "commercial and industrial solar EPC, rooftop solar installation teams, solar O&M.",
   },
-
   "testo-868-thermal-imager": {
     metaTitle: "Testo 868 Thermal Imager | Testo Supplier in Pakistan | PAK Precision Tools",
-    metaDescription:
-      "Testo 868 thermal imaging camera with 160 x 120 IR detector, from a Testo supplier in Pakistan. Quotes for plants, auditors and maintenance teams.",
-    shortDescription:
-      "The Testo 868 is an infrared thermal imager with a 160 x 120 IR detector, used for electrical and mechanical inspections in plants and buildings.",
-    paragraphs: [
-      "Thermal imaging finds problems that a visual check misses: loose connections, overloaded breakers, failing bearings and heat loss. The Testo 868 gives maintenance teams and inspection companies clear thermal images for regular electrical panel thermography and preventive maintenance.",
-      "Many insurers and compliance auditors now expect annual thermography reports on electrical panels, and a dedicated thermal camera lets plants do this in-house.",
-      "PAK Precision Tools is a Testo supplier in Pakistan, supplying plants and inspection companies from Karachi. Request the thermal imaging camera price in Pakistan for your team, with GST invoices, PO and LC accepted.",
-    ],
-    features: [
-      "160 x 120 IR detector",
-      "Handheld thermal imager",
-      "Suited to electrical panel thermography",
-      "Mechanical and building inspections",
-    ],
+    metaDescription: "Testo 868 thermal imaging camera with 160 x 120 IR detector, from a Testo supplier in Pakistan. Quotes for plants, auditors and maintenance teams.",
+    shortDescription: "The Testo 868 is an infrared thermal imager with a 160 x 120 IR detector, used for electrical and mechanical inspections in plants and buildings.",
+    paragraphs: ["Thermal imaging finds problems that a visual check misses: loose connections, overloaded breakers, failing bearings and heat loss. The Testo 868 gives maintenance teams and inspection companies clear thermal images for regular electrical panel thermography and preventive maintenance. Many insurers and compliance auditors now expect annual thermography reports on electrical panels, and a dedicated thermal camera lets plants do this in-house. PAK Precision Tools is a Testo supplier in Pakistan, supplying plants and inspection companies from Karachi. Request the thermal imaging camera price in Pakistan for your team, with GST invoices, PO and LC accepted."],
+    features: ["160 x 120 IR detector", "Temperature range -30 °C to +650 °C", "Suited to electrical panel thermography", "Supplied with WLAN module, USB cable, mains unit, Li-ion battery, PC software, 3 ε - markers, calibration certificate and case"],
     applications: "electrical panel thermography, preventive maintenance, insurance and compliance inspections, building inspections.",
   },
-
   "uni-t-uti120s-uti260b-industrial-handheld-infrared-thermal-imaging-cameras": {
     metaTitle: "UNI-T UTi120S & UTi260B Thermal Imaging Cameras | Bulk Supply Pakistan",
-    metaDescription:
-      "UNI-T UTi120S and UTi260B industrial thermal imaging cameras, -20 to 550 °C. Quotes for plants and inspection teams: thermal imaging camera price in Pakistan.",
-    shortDescription:
-      "The UNI-T UTi120S and UTi260B are industrial handheld thermal imaging cameras measuring from -20 °C to 550 °C, with 256 x 192 IR resolution on the UTi260B.",
-    paragraphs: [
-      "These UNI-T cameras give maintenance teams a cost-effective way to start regular thermography. They are used for electrical panel inspections in textile mills and factories, where insurers and compliance auditors ask for annual thermography reports.",
-      "Choose the UTi260B for higher 256 x 192 IR resolution on larger panels and switchgear, or the UTi120S for routine checks.",
-      "We supply both models from Karachi as an electrical test equipment supplier in Pakistan. Request the thermal imaging camera price in Pakistan for your plant, with GST invoices, PO and LC accepted.",
-    ],
-    features: [
-      "Temperature range -20 °C to 550 °C",
-      "UTi260B: 256 x 192 IR resolution",
-      "Handheld design for panel inspections",
-      "Suited to annual thermography reports",
-    ],
+    metaDescription: "UNI-T UTi120S and UTi260B industrial thermal imaging cameras, up to 550 °C. Quotes for plants and inspection teams: thermal imaging camera price in Pakistan.",
+    shortDescription: "The UNI-T UTi120S and UTi260B are industrial handheld thermal imaging cameras measuring up to 400 °C (UTi120S) and 550 °C (UTi260B), with 120 x 90 and 256 x 192 IR resolution respectively.",
+    paragraphs: ["These UNI-T cameras give maintenance teams a cost-effective way to start regular thermography. They are used for electrical panel inspections in textile mills and factories, where insurers and compliance auditors ask for annual thermography reports. Choose the UTi260B for higher 256 x 192 IR resolution on larger panels and switchgear, or the UTi120S for routine checks. We supply both models from Karachi as an electrical test equipment supplier in Pakistan. Request the thermal imaging camera price in Pakistan for your plant, with GST invoices, PO and LC accepted."],
+    features: ["UTi120S: 120 x 90 IR resolution, -20 °C to 400 °C", "UTi260B: 256 x 192 IR resolution, -20 °C to 550 °C", "Handheld design for panel inspections", "Suited to annual thermography reports"],
     applications: "electrical panel thermography, textile and manufacturing plants, insurance and compliance audits, preventive maintenance.",
   },
-
   "fluke-771-773-milliamp-clamp": {
     metaTitle: "Fluke 771 & 773 Milliamp Process Clamp | Fluke Supplier in Pakistan",
-    metaDescription:
-      "Fluke 771 and 773 milliamp process clamp meters to measure 4-20 mA loops without breaking them. Authorized Fluke supplier in Pakistan.",
-    shortDescription:
-      "The Fluke 771 and Fluke 773 are milliamp process clamp meters that measure 4-20 mA signals without breaking the loop.",
-    paragraphs: [
-      "Instrument technicians spend a lot of time checking 4-20 mA loops between transmitters, PLCs and DCS systems. A milliamp clamp lets them measure the loop current without disconnecting wires, which saves time and avoids interrupting the process.",
-      "The Fluke 773 adds more functions for instrument work, making it a common choice for process plants, refineries and power stations.",
-      "PAK Precision Tools is an authorized Fluke supplier in Pakistan and supplier of instrumentation and calibration equipment in Pakistan, based in Karachi. Request a quote for single units or instrument team orders, with GST invoices, PO and LC accepted.",
-    ],
-    features: [
-      "Measures 4-20 mA loop current without breaking the loop",
-      "Fluke 773: additional functions for instrument work",
-      "Made for transmitters, PLC and DCS loops",
-    ],
+    metaDescription: "Fluke 771 and 773 milliamp process clamp meters to measure 4-20 mA loops without breaking them. Fluke supplier in Pakistan.",
+    shortDescription: "The Fluke 771 and Fluke 773 are milliamp process clamp meters that measure 4-20 mA signals without breaking the loop.",
+    paragraphs: ["Instrument technicians spend a lot of time checking 4-20 mA loops between transmitters, PLCs and DCS systems. A milliamp clamp lets them measure the loop current without disconnecting wires, which saves time and avoids interrupting the process. The Fluke 773 also sources and simulates mA, powers the loop at 24 V, and sources and measures DC voltage, making it a common choice for process plants, refineries and power stations. PAK Precision Tools is a Fluke supplier in Pakistan and supplier of instrumentation and calibration equipment in Pakistan, based in Karachi. Request a quote for single units or instrument team orders, with GST invoices, PO and LC accepted."],
+    features: ["Measures 4-20 mA loop current without breaking the loop", "Fluke 773: mA source/simulate, 24 V loop power, 0–10 V DC source and 0–30 V DC measure", "Made for transmitters, PLC and DCS loops"],
     applications: "process plants, refineries, power stations, instrumentation and control maintenance.",
+  },
+  "testo-310-combustion-analyzer": {
+    metaTitle: "Testo 310 Combustion Analyzer | Testo Supplier in Pakistan",
+    metaDescription: "Testo 310 and 310 II flue gas analyzer kits for boiler and burner tuning. Request the Testo 310 price in Pakistan with GST invoice and delivery from Karachi.",
+    shortDescription: "The Testo 310 combustion analyzer measures flue gas on boilers, burners and heaters so maintenance teams can tune combustion and cut fuel waste.",
+    paragraphs: ["Boilers and burners in textile mills, food plants, hospitals and hotels burn more gas than they need when combustion is not tuned. The Testo 310 is a handheld flue gas analyzer that measures oxygen and carbon monoxide in the flue and works out CO2, excess air and combustion efficiency, so a technician can adjust the burner on the spot. The kit version comes with the probe and accessories needed for site work. The Testo 310 II adds connection to the testo Smart app, so readings can be saved and shared as a report from a phone. PAK Precision Tools is a Testo supplier in Pakistan, supplying boiler service companies, utility teams and plant maintenance departments. Ask for the combustion analyzer price in Pakistan for single units or service-team quantities."],
+    features: ["Measures O2 and CO in flue gas", "Calculates CO2, excess air and combustion efficiency", "Flue draught and differential pressure measurement", "Testo 310 II: app connection for reports", "Supplied as a complete kit for field use"],
+    applications: "boiler and burner tuning, steam boilers in textile and food plants, gas heaters, HVAC service, energy audits.",
+  },
+  "extech-ex830": {
+    metaTitle: "Extech EX830 1000A Clamp Meter with IR | Supplier in Pakistan",
+    metaDescription: "Extech EX830 1000 A true-RMS clamp meter with built-in infrared thermometer. Request the Extech EX830 price in Pakistan for maintenance teams.",
+    shortDescription: "The Extech EX830 is a 1000 A true-RMS clamp meter with a built-in infrared thermometer, so one tool checks both current and hot spots.",
+    paragraphs: ["Electrical maintenance often needs two answers at once: how much current a cable or motor is drawing, and whether a breaker, lug or busbar is running hot. The EX830 combines a 1000 A true-RMS clamp meter with a non-contact infrared thermometer, which saves carrying a separate IR gun on panel rounds. True-RMS gives accurate readings on loads with VFDs and other non-linear equipment, which are common in Pakistani factories. PAK Precision Tools supplies Extech instruments to factories, contractors and facility teams. Compare the clamp meter price in Pakistan across brands and request a quote for one unit or a full maintenance team."],
+    features: ["Clamp current measurement up to 1000 A", "True-RMS readings", "Built-in non-contact IR thermometer", "Multimeter functions through test leads"],
+    applications: "panel inspections, motor current checks, breaker and lug hot-spot checks, HVAC and facility maintenance.",
+  },
+  "aemc-1060-6505": {
+    metaTitle: "AEMC 1060 / 6505 Megohmmeter (1–5 kV) | Supplier in Pakistan",
+    metaDescription: "AEMC megohmmeters for 1 kV to 5 kV insulation testing of motors, cables and transformers. Request a quote from an insulation tester supplier in Pakistan.",
+    shortDescription: "AEMC 1060 and 6505 megohmmeters cover insulation testing from 1 kV up to 5 kV for motors, cables, switchgear and transformers.",
+    paragraphs: ["Insulation resistance testing is the standard check before energising a motor, cable or transformer, and during planned maintenance. The AEMC range covers both everyday low-voltage work and higher-voltage assets, so a team can choose the test voltage that fits the equipment. The 6505 is a 5kV insulation tester for medium-voltage cables, HV motors and transformers. The 1060 suits lower-voltage maintenance work. PAK Precision Tools supplies AEMC and other leading brands to utilities, EPC contractors and industrial plants. Request the megger tester price in Pakistan for the model and quantity you need."],
+    features: ["Insulation testing from 1 kV up to 5 kV (by model)", "For motors, cables, switchgear and transformers", "Suitable for commissioning and planned maintenance", "Genuine AEMC instruments"],
+    applications: "motor and cable testing, transformer maintenance, switchgear commissioning, utilities and power plants.",
+  },
+  "amprobe-acd-14-pro": {
+    metaTitle: "Amprobe ACD-14-PRO Dual Display Clamp Meter | Pakistan",
+    metaDescription: "Amprobe ACD-14-PRO dual-display clamp meter for electrical and HVAC maintenance. Request the clamp meter price in Pakistan for teams and contractors.",
+    shortDescription: "The Amprobe ACD-14-PRO is a dual-display clamp meter for electricians and HVAC technicians who need two readings on screen at once.",
+    paragraphs: ["A dual display shows two related values together, for example current alongside another reading, which makes troubleshooting faster on motors, compressors and panels. The ACD-14-PRO is a compact clamp meter built for day-to-day electrical and HVAC service work. It is a practical choice for maintenance teams that want a reliable clamp meter at a lower cost than premium brands. PAK Precision Tools supplies Amprobe meters to contractors, facility teams and HVAC service companies across Pakistan. Request the clamp meter price in Pakistan for single units or team orders."],
+    features: ["Dual display for two readings at once", "Clamp current measurement", "Multimeter functions through test leads", "Compact for panel and HVAC work"],
+    applications: "HVAC service, compressor and motor checks, panel maintenance, building services.",
+  },
+  "tektronix-tbs1000c-tbs2000b": {
+    metaTitle: "Tektronix TBS1000C / TBS2000B Oscilloscope | Pakistan",
+    metaDescription: "Tektronix TBS1000C and TBS2000B digital storage oscilloscopes for labs, universities and service teams. Request the Tektronix TBS1000C price in Pakistan.",
+    shortDescription: "The Tektronix TBS1000C and TBS2000B are digital storage oscilloscopes for electronics labs, universities and repair workshops.",
+    paragraphs: ["An oscilloscope shows how a signal changes over time, which a multimeter cannot. The TBS1000C is an entry-level digital storage oscilloscope often used in teaching labs and service benches. The TBS2000B steps up with a larger screen and more bandwidth options for design and repair work. Both series come from Tektronix, one of the best-known names in test and measurement, and are easy to learn for students and technicians. PAK Precision Tools supplies Tektronix oscilloscopes in Pakistan to universities, R&D labs and electronics service companies. Ask for the oscilloscope price in Pakistan for one unit or a full lab."],
+    features: ["Digital storage oscilloscope", "TBS1000C: entry-level, suited to teaching and service", "TBS2000B: larger display and higher bandwidth options", "Genuine Tektronix instruments"],
+    applications: "university and college labs, electronics repair, R&D, power electronics and control board troubleshooting.",
+  },
+  "revalco-revalco-italy-ter-csq-96x96mm-72x72mm-digital-moving-iron-analog-ammeter": {
+    metaTitle: "Panel Ammeters & Voltmeters 96x96 / 72x72 | Pakistan",
+    metaDescription: "Revalco, TER and CSQ digital and analog panel ammeters and voltmeters in 96x96 and 72x72 mm. Quotes for panel meters for LT panel builders in Pakistan.",
+    shortDescription: "Digital and moving-iron analog panel ammeters, voltmeters and multifunction meters in standard 96x96 mm and 72x72 mm sizes.",
+    paragraphs: ["Every LT panel, generator control panel and switchgear section needs clear current and voltage indication. These panel meters come in the two standard door cut-out sizes used by panel builders, in both analog moving-iron and digital versions. Revalco is an Italian brand; TER and CSQ meters offer cost-effective options for volume panel work. Ammeters are normally used with a current transformer, which we also supply. PAK Precision Tools supplies panel meters, ammeters and voltmeters in Pakistan to switchgear fabricators, LT panel builders and generator assemblers. Send your quantities and ranges for a project quote."],
+    features: ["96x96 mm and 72x72 mm panel sizes", "Digital and moving-iron analog versions", "Ammeters, voltmeters and multifunction meters", "Brands: Revalco (Italy), TER, CSQ"],
+    applications: "LT panels, generator control panels, switchgear, MCCs and distribution boards.",
+  },
+  "22mm-22mm-mini-digital-voltmeter-ammeter-led-panel-indicators": {
+    metaTitle: "22mm Digital Voltmeter & Ammeter Panel Indicator | Pakistan",
+    metaDescription: "22mm digital LED voltmeter (AC 20–500 V) and ammeter (0–100 A) indicators that fit push-button holes. Quotes for panel meters in Pakistan.",
+    shortDescription: "Compact digital LED voltmeters (AC 20–500 V) and ammeters (0–100 A) that fit a standard 22 mm push-button cut-out.",
+    paragraphs: ["Small distribution boards often have no room for a full-size panel meter. These 22 mm indicators fit the same hole as a pilot light or push button, so a panel builder can add live voltage or current readings without cutting a larger opening. They are a low-cost way to give operators a quick check of supply voltage or load current on small panels. PAK Precision Tools supplies these panel meters in Pakistan in volume to panel builders and electrical contractors. Send your quantities for a project quote."],
+    features: ["Fits standard 22 mm push-button cut-outs", "Voltmeter range: AC 20–500 V", "Ammeter range: 0–100 A", "Bright LED digital display"],
+    applications: "small distribution boards, control panels, machine panels, generator panels.",
+  },
+  "low-voltage-low-voltage-moulded-case-toroidal-current-transformers-cts-50-5a-to-": {
+    metaTitle: "LV Current Transformers 50/5A–2000/5A & Hour Meters | Pakistan",
+    metaDescription: "Low-voltage moulded case and toroidal CTs from 50/5A to 2000/5A plus Revalco hour counters. Quotes for current transformers (CT) in Pakistan.",
+    shortDescription: "Low-voltage current transformers from 50/5A to 2000/5A for LT panel metering, plus 7-digit panel and DIN-rail hour counters.",
+    paragraphs: ["A current transformer steps a high load current down to a 5 A signal so a panel ammeter, energy meter or protection relay can read it safely. We supply moulded case and toroidal CTs across ratios from 50/5A up to 2000/5A for LT panels and generator sets. Revalco hour counters record running hours on generators, pumps and compressors, which helps plan oil changes and servicing. PAK Precision Tools supplies current transformers (CT) in Pakistan to panel builders, generator assemblers and maintenance teams. Send your ratios and quantities for a project quote."],
+    features: ["CT ratios from 50/5A to 2000/5A", "Moulded case and toroidal types", "For ammeters, energy meters and relays", "7-digit panel and DIN-rail hour counters (Revalco)"],
+    applications: "LT panel metering, generator panels, energy monitoring, running-hour tracking on generators, pumps and compressors.",
+  },
+  "fluke-789-processmeter-fluke-754-documenting-process-calibrator": {
+    metaTitle: "Fluke 789 ProcessMeter & Fluke 754 Calibrator | Pakistan",
+    metaDescription: "Fluke 789 ProcessMeter and Fluke 754 documenting process calibrator for 4–20 mA loops and HART instruments. Request the Fluke 754 calibrator price.",
+    shortDescription: "The Fluke 789 ProcessMeter combines a multimeter with a 4–20 mA loop calibrator, and the Fluke 754 is a documenting process calibrator with HART communication.",
+    paragraphs: ["Instrument technicians spend much of their day on 4–20 mA loops. The Fluke 789 is a full industrial multimeter that can also source and measure mA and power a loop with its built-in 24 V supply, so one tool checks transmitters, valves and PLC inputs. The Fluke 754 goes further for calibration work. It sources and measures process signals, communicates with HART transmitters, and records results as calibration documents, which helps with audits in oil and gas, power and pharma plants. PAK Precision Tools supplies Fluke process tools to instrumentation teams at refineries, IPPs, fertilizer and pharma plants. Request the Fluke 754 calibrator price or a quote for the 789."],
+    features: ["Fluke 789: true-RMS multimeter with mA source and measure", "Fluke 789: built-in 24 V loop power", "Fluke 754: documenting process calibrator with HART", "Fluke 754: records calibration results for reports"],
+    applications: "4–20 mA loop checks, transmitter calibration, valve and PLC input testing, oil and gas, IPPs, pharma.",
+  },
+  "fluke-3000-fc-wireless-dmm-t3000-fc-k-type-temperature-module-system": {
+    metaTitle: "Fluke 3000 FC Wireless Multimeter & t3000 FC | Pakistan",
+    metaDescription: "Fluke 3000 FC wireless true-RMS multimeter and t3000 FC temperature module with Fluke Connect. Quotes from a Fluke supplier in Pakistan.",
+    shortDescription: "The Fluke 3000 FC is a wireless true-RMS multimeter, and the t3000 FC adds K-type temperature readings, both linked through the Fluke Connect app.",
+    paragraphs: ["With Fluke Connect, readings from the 3000 FC and wireless modules appear on a phone, so an engineer can watch values from a safer distance instead of standing in front of an open panel. Readings can be logged over time to catch intermittent faults. The t3000 FC module adds K-type thermocouple temperature to the same system, useful for monitoring motors, bearings and HVAC equipment while measuring electrical values. PAK Precision Tools is a Fluke supplier in Pakistan for maintenance and reliability teams. Request the Fluke multimeter price in Pakistan for the 3000 FC kit or modules."],
+    features: ["Fluke 3000 FC wireless true-RMS multimeter", "t3000 FC K-type temperature module", "Readings and logging on a phone with Fluke Connect", "View values away from live equipment"],
+    applications: "electrical troubleshooting, logging intermittent faults, motor and HVAC monitoring, reliability teams.",
+  },
+  "fluke-genuine-fluke-803293-11a-440ma-fuses-tl175-twistguard-test-leads": {
+    metaTitle: "Genuine Fluke 11A & 440mA Fuses, TL175 Test Leads | Pakistan",
+    metaDescription: "Genuine Fluke 11 A (803293) and 440 mA multimeter fuses and TL175 TwistGuard test leads. Keep your meter safe. Quotes from a Fluke dealer in Pakistan.",
+    shortDescription: "Genuine Fluke replacement fuses (11 A part 803293 and 440 mA) and TL175 TwistGuard test leads to keep Fluke multimeters safe and working.",
+    paragraphs: ["The most common way to stop a multimeter working is to measure voltage with the leads in the current jack, which blows the 11 A or 440 mA fuse. Cheap look-alike fuses may fit, but they are not built to clear a high-energy fault safely. Genuine Fluke fast-acting ceramic fuses keep the meter's safety rating intact. TL175 TwistGuard test leads have an adjustable probe tip guard, so the same leads suit both CAT III/IV work and general use. PAK Precision Tools is a Fluke dealer in Pakistan supplying genuine spares to maintenance teams. Order in packs for your whole team."],
+    features: ["Genuine Fluke 11 A fuse (803293)", "Genuine Fluke 440 mA fuse", "Fast-acting ceramic fuses rated for 1000 V meters", "TL175 TwistGuard leads with adjustable tip guard"],
+    applications: "replacement fuses for Fluke multimeters, replacing worn test leads, maintenance team spares stock.",
+  },
+  "uni-t-ut139c-ut89x-professional-true-rms-industrial-dmms": {
+    metaTitle: "UNI-T UT139C / UT89X True-RMS Multimeter | Pakistan",
+    metaDescription: "UNI-T UT139C and UT89X true-RMS industrial multimeters with NCV and temperature. Request the UNI-T multimeter price in Pakistan for teams.",
+    shortDescription: "The UNI-T UT139C and UT89X are true-RMS digital multimeters for factory and site technicians who need dependable readings at a mid-range price.",
+    paragraphs: ["Many factory maintenance teams need true-RMS accuracy and VFD-friendly readings, but cannot buy a premium meter for every technician. The UT139C adds non-contact voltage detection (NCV), temperature and a VFD filter for motor drive work. The UT89X is a robust true-RMS meter for general electrical maintenance. Both are a cost-effective way to equip a full team with true-RMS meters. PAK Precision Tools supplies UNI-T meters to factories and contractors across Pakistan. Request the UNI-T multimeter price in Pakistan for single units or team quantities."],
+    features: ["True-RMS AC readings", "UT139C: NCV, temperature and VFD filter", "UT89X: robust general-purpose industrial meter", "Good value for equipping whole teams"],
+    applications: "factory electrical maintenance, motor and VFD troubleshooting, panel work, contractors.",
+  },
+  "uni-t-ut673pv-handheld-solar-panel-mppt-meter": {
+    metaTitle: "UNI-T UT673PV Solar Panel Tester (MPPT) | Pakistan",
+    metaDescription: "UNI-T UT673PV handheld solar panel tester for Voc, Isc and Pmax. Check PV modules before installation. Quotes for solar PV testers in Pakistan.",
+    shortDescription: "The UNI-T UT673PV is a handheld solar PV tester that checks a panel's open-circuit voltage (Voc), short-circuit current (Isc) and maximum power (Pmax).",
+    paragraphs: ["Before panels go on a roof, installers need to know they deliver close to their rated output. The UT673PV connects directly to a single PV module and finds its maximum power point, showing Voc, Isc and Pmax, so weak or faulty modules can be rejected before installation. It is a quick way for solar EPCs and installers to check incoming stock and troubleshoot underperforming strings. PAK Precision Tools supplies solar testing equipment in Pakistan to installers and EPC contractors in Karachi, Lahore, Multan and beyond. Request a quote for single units or installer teams."],
+    features: ["Tests a single PV module directly", "Measures Voc, Isc and Pmax", "Finds the maximum power point (MPPT)", "Handheld for site and warehouse checks"],
+    applications: "checking incoming PV modules, rooftop and C&I solar installation, troubleshooting low-output panels.",
+  },
+  "uni-t-ut211b-60a-0-1ma-ut210e-100a-mini-earth-leakage-milliamp-clamp-meters": {
+    metaTitle: "UNI-T UT211B & UT210E Leakage Clamp Meters | Pakistan",
+    metaDescription: "UNI-T UT211B (60 A, 0.1 mA) and UT210E (100 A) mini clamp meters for earth leakage and 4–20 mA loops. Quotes for UNI-T clamp meters in Pakistan.",
+    shortDescription: "Small clamp meters that measure very low currents: the UT211B (60 A, 0.1 mA resolution) and UT210E (100 A) for earth leakage and 4–20 mA loop checks.",
+    paragraphs: ["When an RCCB or ELCB keeps tripping, the cause is usually leakage current too small for a normal clamp meter to see. The UT211B resolves down to 0.1 mA, so a technician can find the circuit that is leaking without switching everything off. Both meters can also read 4–20 mA control signals by clamping around the wire, so PLC and instrument loops can be checked without breaking the circuit. PAK Precision Tools supplies UNI-T clamp meters in Pakistan to maintenance teams and panel builders. Request the clamp meter price in Pakistan for one unit or a team."],
+    features: ["UT211B: 60 A range with 0.1 mA resolution", "UT210E: 100 A range", "Find earth leakage behind RCCB/ELCB trips", "Read 4–20 mA loops without breaking the wire"],
+    applications: "RCCB/ELCB nuisance tripping, leakage checks in buildings and factories, PLC and instrument loop checks.",
+  },
+  "uni-t-ut233-ut243-1000a-3-phase-digital-power-harmonics-clamp-meter": {
+    metaTitle: "UNI-T UT233 / UT243 Power & Harmonics Clamp Meter | Pakistan",
+    metaDescription: "UNI-T UT233 and UT243 1000 A power clamp meters for kW, kVA, power factor and harmonics. Find the cause of PF penalties. Quotes in Pakistan.",
+    shortDescription: "1000 A power clamp meters that measure kW, kVA, power factor, phase angle and harmonics on single-phase and three-phase systems.",
+    paragraphs: ["Low power factor leads to penalty charges from K-Electric and the DISCOs. A power clamp meter shows real power (kW), apparent power (kVA) and power factor directly, so an energy auditor or capacitor-bank builder can see where the problem is and whether a PFI panel is working. Harmonic readings help explain overheating cables, tripping and capacitor failures in plants with many drives and non-linear loads. PAK Precision Tools supplies UNI-T clamp meters in Pakistan to energy auditors, PFI panel fabricators and factory electrical teams. Request a quote for the model you need."],
+    features: ["Clamp current up to 1000 A", "kW, kVA, power factor and phase angle", "Harmonics measurement", "Single-phase and three-phase systems"],
+    applications: "power factor checks, PFI/capacitor-bank commissioning, energy audits, harmonics troubleshooting.",
+  },
+  "additel-adt761a": {
+    metaTitle: "Additel ADT761A Automated Pressure Calibrator | Pakistan",
+    metaDescription: "Additel ADT761A handheld pressure calibrator with automatic pressure generation for transmitters, gauges and switches. Quotes for pressure calibrators in Pakistan.",
+    shortDescription: "The Additel ADT761A is a handheld pressure calibrator with a built-in electric pump that generates and controls pressure automatically.",
+    paragraphs: ["Calibrating pressure transmitters and gauges with a hand pump is slow and tiring, especially across a full shutdown list. The ADT761A builds and holds the set pressure by itself, so the technician can focus on readings and documentation instead of pumping. It also measures the electrical output of the device under test, so a full transmitter calibration can be done with one instrument. PAK Precision Tools supplies Additel calibrators to instrumentation teams in oil and gas, power and process plants. Ask for an Additel calibrator quote in Pakistan."],
+    features: ["Automatic pressure generation and control", "Handheld and battery powered for field work", "Measures transmitter mA output", "For transmitters, gauges and pressure switches"],
+    applications: "pressure transmitter calibration, gauge and switch testing, shutdown calibration work, oil and gas and power plants.",
+  },
+  "fluke-9142-dry-well": {
+    metaTitle: "Fluke 9142 Field Metrology Dry-Well (–25 to 150 °C) | Pakistan",
+    metaDescription: "Fluke 9142 field dry-well for calibrating RTDs, thermocouples and temperature switches from –25 °C to 150 °C. Quotes for dry block calibrators in Pakistan.",
+    shortDescription: "The Fluke 9142 is a portable dry-well temperature calibrator for checking RTDs, thermocouples and temperature switches from –25 °C to 150 °C.",
+    paragraphs: ["Temperature sensors drift over time, and checking them in place saves removing them to a lab. The 9142 is a field metrology well: a portable heated and cooled block with an accurate controller, built to give lab-like results on site. Its range covers below-ambient to 150 °C, which suits pharma, food and HVAC applications where many sensors work at moderate temperatures. It can be paired with a reference thermometer for higher accuracy. PAK Precision Tools supplies Fluke calibrators in Pakistan to pharma, food and process plants and calibration labs. Request a quote for the 9142 and inserts."],
+    features: ["Temperature range –25 °C to 150 °C", "Portable field metrology dry-well", "For RTDs, thermocouples and temperature switches", "Option to use with a reference probe"],
+    applications: "pharma and food temperature sensor checks, cold rooms and HVAC, process plant calibration, calibration labs.",
+  },
+  "fluke-9144-dry-well": {
+    metaTitle: "Fluke 9144 Field Metrology Dry-Well (50 to 660 °C) | Pakistan",
+    metaDescription: "Fluke 9144 field dry-well for calibrating thermocouples and RTDs from 50 °C to 660 °C. Quotes for temperature calibrators in Pakistan.",
+    shortDescription: "The Fluke 9144 is a portable dry-well temperature calibrator for high-temperature sensors, covering 50 °C to 660 °C.",
+    paragraphs: ["Boilers, kilns, furnaces and steam lines use thermocouples and RTDs at high temperatures, and those sensors need regular checks. The 9144 is the high-temperature model in Fluke's field metrology well range, giving accurate, stable temperatures on site. It is used by power plants, cement and steel plants, refineries and calibration labs to check sensors without sending them away. PAK Precision Tools supplies Fluke calibrators in Pakistan for high-temperature calibration work. Request a quote for the 9144 and inserts."],
+    features: ["Temperature range 50 °C to 660 °C", "Portable field metrology dry-well", "For thermocouples and RTDs", "Option to use with a reference probe"],
+    applications: "power plants, cement kilns and steel plants, refineries, boilers and furnaces, calibration labs.",
+  },
+  "druck-dpi-620-genii": {
+    metaTitle: "Druck DPI 620 Genii Modular Calibrator | Supplier in Pakistan",
+    metaDescription: "Druck DPI 620 Genii multifunction calibrator with HART and pressure modules for process instruments. Quotes for a Druck pressure calibrator in Pakistan.",
+    shortDescription: "The Druck DPI 620 Genii is a modular multifunction process calibrator for pressure, electrical and temperature signals, with HART communication.",
+    paragraphs: ["Instrument teams often carry several tools for one calibration job. The DPI 620 Genii brings them together: it measures and sources electrical and temperature signals, communicates with HART devices, and connects to Druck pressure modules and pressure stations for generating and measuring pressure. Its modular design means a plant can start with the base unit and add pressure ranges later as needed. PAK Precision Tools supplies Druck pressure calibrators in Pakistan to oil and gas, power and process plants. Request a quote for the base unit, modules or a complete kit."],
+    features: ["Multifunction: pressure, electrical and temperature", "HART communication", "Works with Druck pressure modules and pressure stations", "Touchscreen handheld for field use"],
+    applications: "transmitter calibration, HART configuration, loop checks, shutdowns in oil and gas, power and chemical plants.",
+  },
+  "druck-dpi-611": {
+    metaTitle: "Druck DPI 611 Pressure Calibrator with Built-in Pump | Pakistan",
+    metaDescription: "Druck DPI 611 handheld pressure calibrator with built-in pump and electrical measurement. Quotes for a Druck pressure calibrator in Pakistan.",
+    shortDescription: "The Druck DPI 611 is a handheld pressure calibrator with a built-in pump, so it generates and measures pressure in one compact unit.",
+    paragraphs: ["For field technicians, the fewer items to carry the better. The DPI 611 combines a pressure pump, pressure measurement and electrical measurement in one handheld unit, so a transmitter, gauge or switch can be calibrated without a separate hand pump. Its touchscreen guides the user through tasks and results can be stored for documentation. PAK Precision Tools supplies Druck pressure calibrators in Pakistan to instrumentation teams. Request a quote for the pressure range you need."],
+    features: ["Built-in pressure pump", "Pressure and electrical measurement in one unit", "Touchscreen with task-based setup", "Stores results for documentation"],
+    applications: "pressure transmitter, gauge and switch calibration, field maintenance, oil and gas and process plants.",
+  },
+  "mitutoyo-530-104-6-150mm-standard-analog-vernier-caliper": {
+    metaTitle: "Mitutoyo 530-104 Vernier Caliper 150mm | Supplier in Pakistan",
+    metaDescription: "Genuine Mitutoyo 530-104 150 mm (6\") vernier caliper, 0.05 mm resolution, stainless steel. Quotes for Mitutoyo vernier calipers in Pakistan.",
+    shortDescription: "The Mitutoyo 530-104 is a 150 mm (6\") stainless steel vernier caliper with 0.05 mm and 1/128\" resolution.",
+    paragraphs: ["The vernier caliper is the everyday measuring tool of every machine shop. The 530-104 is Mitutoyo's standard 150 mm model, measuring outside, inside, depth and step dimensions with no battery to fail. A genuine Mitutoyo caliper holds its accuracy for years, while low-cost copies often wear quickly at the jaws. PAK Precision Tools supplies genuine Mitutoyo measuring tools to machine shops, workshops and QC departments. Request the vernier caliper price in Pakistan for single pieces or workshop quantities."],
+    features: ["0–150 mm (0–6\") range", "0.05 mm and 1/128\" resolution", "Stainless steel construction", "Outside, inside, depth and step measurement"],
+    applications: "machine shops, toolrooms, maintenance workshops, incoming inspection and QC.",
+  },
+  "mitutoyo-530-114-8-200mm-530-115-12-300mm-standard-vernier-calipers": {
+    metaTitle: "Mitutoyo 200mm & 300mm Vernier Calipers | Supplier in Pakistan",
+    metaDescription: "Genuine Mitutoyo 530-114 (200 mm) and 530-115 (300 mm) vernier calipers, 0.05 mm resolution. Quotes for Mitutoyo calipers in Pakistan.",
+    shortDescription: "Longer Mitutoyo vernier calipers: the 530-114 (200 mm / 8\") and 530-115 (300 mm / 12\"), both with 0.05 mm resolution.",
+    paragraphs: ["Larger parts need longer calipers. The 530-114 and 530-115 give heavy engineering, fabrication and die/mould workshops the extra reach of 200 mm and 300 mm, with the same mechanical reliability as Mitutoyo's standard caliper. They need no battery and are built to stay accurate under daily workshop use. PAK Precision Tools supplies genuine Mitutoyo calipers in Pakistan to workshops and QC teams. Request the vernier caliper price in Pakistan for the size and quantity you need."],
+    features: ["530-114: 0–200 mm (8\")", "530-115: 0–300 mm (12\")", "0.05 mm resolution", "Stainless steel, no battery needed"],
+    applications: "heavy engineering, die and mould shops, fabrication, large-part inspection.",
+  },
+  "mitutoyo-500-196-30-6-150mm-absolute-aos-digimatic-caliper": {
+    metaTitle: "Mitutoyo 500-196-30 Digital Caliper 150mm | Supplier in Pakistan",
+    metaDescription: "Genuine Mitutoyo 500-196-30 Absolute Digimatic caliper, 150 mm, 0.01 mm resolution. Request the digital caliper price in Pakistan.",
+    shortDescription: "The Mitutoyo 500-196-30 is a 150 mm (6\") Absolute Digimatic digital caliper with 0.01 mm (0.0005\") resolution.",
+    paragraphs: ["A digital caliper speeds up inspection and reduces reading errors. Mitutoyo's Absolute encoder remembers the zero position, so the caliper does not need resetting every time it is switched on, and the AOS design is built for long life in real workshops. It is one of the most widely used digital calipers in precision machining, auto-parts and packaging QC. PAK Precision Tools supplies genuine Mitutoyo digital calipers in Pakistan. Request the digital caliper price in Pakistan for single pieces or QC teams."],
+    features: ["0–150 mm (0–6\") range", "0.01 mm / 0.0005\" resolution", "Absolute encoder: no zero reset at power-on", "Long battery life"],
+    applications: "CNC machining, automotive parts, pharma packaging QC, defence and precision manufacturing.",
+  },
+  "mitutoyo-500-752-20-6-500-753-20-8-ip67-coolant-proof-digital-calipers": {
+    metaTitle: "Mitutoyo IP67 Coolant-Proof Digital Calipers | Pakistan",
+    metaDescription: "Mitutoyo 500-752-20 (150 mm) and 500-753-20 (200 mm) IP67 coolant-proof digital calipers for CNC shops. Quotes for Mitutoyo calipers in Pakistan.",
+    shortDescription: "IP67 coolant-proof Absolute Digimatic calipers in 150 mm (6\") and 200 mm (8\") lengths, built for wet machining areas.",
+    paragraphs: ["In CNC shops, water-soluble coolant and cutting oil get into standard digital calipers and destroy them within months. These Mitutoyo calipers are sealed to IP67, so they keep working when splashed with coolant, oil or water. They use the same Absolute encoder as Mitutoyo's standard digital calipers, so there is no zero reset at power-on. PAK Precision Tools supplies genuine Mitutoyo digital calipers in Pakistan to CNC and production shops. Request the digital caliper price in Pakistan for your machine-side needs."],
+    features: ["IP67 dust and water protection", "500-752-20: 150 mm (6\"); 500-753-20: 200 mm (8\")", "Absolute encoder: no zero reset", "Built for coolant and oil environments"],
+    applications: "CNC machining centres, wet grinding, production lines, machine-side inspection.",
+  },
+  "mitutoyo-103-137-025mm-analog-outside-micrometer": {
+    metaTitle: "Mitutoyo 103-137 Outside Micrometer 0–25mm | Pakistan",
+    metaDescription: "Genuine Mitutoyo 103-137 0–25 mm outside micrometer, 0.01 mm graduation, ratchet stop. Request the micrometer price in Pakistan.",
+    shortDescription: "The Mitutoyo 103-137 is a 0–25 mm outside micrometer with 0.01 mm graduation, a baked-enamel frame and ratchet stop.",
+    paragraphs: ["When a caliper is not precise enough, machinists reach for a micrometer. The 103-137 is Mitutoyo's standard 0–25 mm outside micrometer, used for shafts, pins, wire and sheet thickness. The ratchet stop gives the same measuring force every time, so readings are consistent between operators. It is a core tool for lathe operators, wire and cable manufacturers checking conductor size, and film and packaging mills. PAK Precision Tools supplies genuine Mitutoyo micrometers in Pakistan. Request the micrometer price in Pakistan for single pieces or workshop sets."],
+    features: ["0–25 mm range", "0.01 mm graduation", "Ratchet stop for consistent measuring force", "Baked-enamel frame"],
+    applications: "lathe and turning work, wire and cable conductor checks, film and sheet thickness, QC.",
+  },
+  "mitutoyo-103-138-2550mm-to-103-140-10-75100mm-larger-range-outside-micrometers": {
+    metaTitle: "Mitutoyo Outside Micrometers 25–100mm | Supplier in Pakistan",
+    metaDescription: "Genuine Mitutoyo outside micrometers for 25–50, 50–75 and 75–100 mm, 0.01 mm, with setting standards. Quotes for Mitutoyo micrometers in Pakistan.",
+    shortDescription: "Mitutoyo analog outside micrometers for larger parts: 25–50 mm, 50–75 mm and 75–100 mm, each with 0.01 mm graduation and a setting standard.",
+    paragraphs: ["Shafts, bearing seats and larger turned parts need micrometers beyond 25 mm. These Mitutoyo models cover 25–100 mm in three ranges, and each comes with a standard bar to set the zero correctly. They are used in heavy engineering workshops, shaft machining and rebuild shops for motors, pumps and gearboxes. PAK Precision Tools supplies genuine Mitutoyo micrometers in Pakistan. Request the micrometer price in Pakistan for a single range or a full set."],
+    features: ["Ranges: 25–50 mm, 50–75 mm, 75–100 mm", "0.01 mm graduation", "Setting standard included", "Ratchet stop for consistent force"],
+    applications: "shaft and bearing-seat measurement, heavy engineering, motor and pump rebuilds, QC.",
+  },
+  "mitutoyo-293-240-30-293-340-30-025mm-ip65-coolant-proof-digimatic-micrometer": {
+    metaTitle: "Mitutoyo IP65 Digital Micrometer 0–25mm (0.001mm) | Pakistan",
+    metaDescription: "Mitutoyo 293-240-30 / 293-340-30 coolant-proof Digimatic micrometer, 0–25 mm, 0.001 mm resolution, IP65. Request the digital micrometer price in Pakistan.",
+    shortDescription: "A 0–25 mm Mitutoyo digital micrometer with 0.001 mm (1 micron) resolution and IP65 protection against coolant and dust.",
+    paragraphs: ["Some measurements need micron-level resolution: pharma tablet and vial checks, packaging film thickness and precision auto parts. This Mitutoyo Digimatic micrometer shows readings to 0.001 mm on a clear display, removing the reading errors of an analog thimble. IP65 protection keeps it working in wet or dusty production areas. PAK Precision Tools supplies genuine Mitutoyo micrometers in Pakistan to QC labs and production teams. Request the digital micrometer price in Pakistan."],
+    features: ["0–25 mm range", "0.001 mm (1 micron) resolution", "IP65 coolant and dust protection", "Digital display, no reading errors"],
+    applications: "pharma tablet and vial QC, BOPP/PET film thickness, precision auto parts, QC labs.",
+  },
+  "mitutoyo-2046a-2046s-standard-plunger-dial-indicator-2109a-10-micron-dial-indica": {
+    metaTitle: "Mitutoyo 2046A Dial Indicator & 2109A-10 | Supplier in Pakistan",
+    metaDescription: "Mitutoyo 2046A/2046S dial indicator (0.01 mm, 10 mm range) and 2109A-10 micron indicator (0.001 mm). Request the dial indicator price in Pakistan.",
+    shortDescription: "Mitutoyo plunger dial indicators: the 2046A/2046S (0.01 mm, 10 mm range) for general work and the 2109A-10 (0.001 mm) for fine checks.",
+    paragraphs: ["Dial indicators are used on magnetic stands to check shaft runout, pump and motor alignment, and lathe chuck centring. The 2046A is Mitutoyo's standard 0.01 mm indicator with a 10 mm range, found in almost every maintenance workshop. For tighter tolerances, the 2109A-10 reads to 0.001 mm. PAK Precision Tools supplies genuine Mitutoyo dial indicators in Pakistan, plus magnetic stands. Request the dial indicator price in Pakistan for single pieces or sets."],
+    features: ["2046A / 2046S: 0.01 mm graduation, 10 mm range", "2109A-10: 0.001 mm graduation", "Fits standard magnetic stands", "Genuine Mitutoyo movement"],
+    applications: "shaft runout, pump and motor alignment, chuck centring, machine setup.",
+  },
+  "mitutoyo-513-404-10e-dial-test-lever-puppitast-indicator": {
+    metaTitle: "Mitutoyo 513-404-10E Dial Test Indicator | Supplier in Pakistan",
+    metaDescription: "Mitutoyo 513-404-10E lever dial test indicator, 0.01 mm graduation, 0.8 mm range. Quotes for machinists and toolrooms in Pakistan.",
+    shortDescription: "The Mitutoyo 513-404-10E is a lever-type dial test indicator with 0.01 mm graduation and a 0.8 mm range.",
+    paragraphs: ["A lever indicator reaches places a plunger indicator cannot, such as bores, slots and the edge of a part clamped in a vice. Machinists use it to align workpieces, find edges and check flatness and runout on milling machines and CNC setups. The 513-404-10E is Mitutoyo's widely used standard model. PAK Precision Tools supplies genuine Mitutoyo dial test indicators in Pakistan to CNC operators, toolrooms and maintenance teams. Request the dial indicator price in Pakistan."],
+    features: ["Lever (dial test) type", "0.01 mm graduation", "0.8 mm measuring range", "Reaches bores, slots and edges"],
+    applications: "workpiece alignment on milling and CNC machines, toolroom work, runout and flatness checks.",
+  },
+  "mitutoyo-511-701-511-702-511-703-cylinder-bore-gauge-sets": {
+    metaTitle: "Mitutoyo Bore Gauge Sets 18–150mm | Supplier in Pakistan",
+    metaDescription: "Mitutoyo 511-701, 511-702 and 511-703 cylinder bore gauge sets (18–35, 35–60, 50–150 mm). Request the bore gauge price in Pakistan.",
+    shortDescription: "Mitutoyo cylinder bore gauge sets for 18–35 mm, 35–60 mm and 50–150 mm bores, supplied with a dial indicator.",
+    paragraphs: ["Measuring the inside of a cylinder accurately, including wear and ovality, needs a bore gauge. These Mitutoyo sets cover small to large bores with interchangeable anvils and come with a dial indicator ready to use. They are used on engine blocks, compressors and hydraulic cylinders by engine rebuilders, motorcycle and tractor parts vendors and hydraulic fabricators. PAK Precision Tools supplies genuine Mitutoyo bore gauges in Pakistan. Request the bore gauge price in Pakistan for the range you need."],
+    features: ["511-701: 18–35 mm", "511-702: 35–60 mm", "511-703: 50–150 mm", "Supplied with dial indicator and anvils"],
+    applications: "engine block and cylinder measurement, compressor rebuilding, hydraulic cylinders, automotive parts QC.",
+  },
+  "mitutoyo-184-301s-184-304s-metric-feeler-thickness-gauge-leaf-sets": {
+    metaTitle: "Mitutoyo Feeler Gauge Sets 0.05–1.00mm | Supplier in Pakistan",
+    metaDescription: "Mitutoyo 184-301S and 184-304S metric feeler gauge sets, 0.05–1.00 mm, 20 or 28 leaves. Request the feeler gauge price in Pakistan.",
+    shortDescription: "Mitutoyo metric feeler gauge sets from 0.05 mm to 1.00 mm, with 20 or 28 leaves.",
+    paragraphs: ["Feeler gauges measure small gaps quickly: valve clearances, bearing and coupling gaps, turbine clearances and roller settings in printing and textile machines. Mitutoyo leaves are made to accurate thickness and resist bending and wear. The 184-301S and 184-304S offer two leaf counts so a workshop can choose the spread of sizes it needs. PAK Precision Tools supplies genuine Mitutoyo feeler gauges in Pakistan to maintenance teams and workshops. Request the feeler gauge price in Pakistan."],
+    features: ["Metric leaves from 0.05 mm to 1.00 mm", "20-leaf or 28-leaf sets", "Accurate, wear-resistant leaves", "Compact holder"],
+    applications: "valve clearance, coupling and bearing gaps, turbine clearances, printing and textile roller alignment.",
+  },
+  "wika-232-50-pressure-gauge": {
+    metaTitle: "WIKA 232.50 / 233.50 SS Pressure Gauge 100mm | Pakistan",
+    metaDescription: "WIKA 232.50 and 233.50 stainless steel pressure gauges, 100 mm dial, ranges up to 0–400 bar. Quotes from a WIKA supplier in Pakistan.",
+    shortDescription: "WIKA 232.50 and 233.50 are stainless steel Bourdon tube pressure gauges with a 100 mm dial, for ranges up to 0–400 bar.",
+    paragraphs: ["Process plants need gauges that survive corrosion, vibration and outdoor conditions. The WIKA 232.50 is an all stainless steel gauge for harsh process duty. The 233.50 is the liquid-filled version, which damps pointer flutter on pumps and compressors where pulsation and vibration are high. WIKA gauges are a standard choice in oil and gas, chemical, water and food plants. PAK Precision Tools is a WIKA supplier in Pakistan and a pressure gauge supplier in Pakistan for plants and EPC projects. Send your ranges, connections and quantities for a quote."],
+    features: ["Stainless steel case and wetted parts", "100 mm dial", "Ranges up to 0–400 bar", "233.50: liquid-filled for vibration and pulsation"],
+    applications: "pumps and compressors, oil and gas, chemical and water plants, hydraulic systems, skids.",
+  },
+  "dwyer-2000-magnehelic": {
+    metaTitle: "Dwyer Magnehelic 2000 Differential Pressure Gauge | Pakistan",
+    metaDescription: "Dwyer Series 2000 Magnehelic gauges for low differential pressure in HVAC, filters and cleanrooms. Quotes from a pressure gauge supplier in Pakistan.",
+    shortDescription: "The Dwyer Magnehelic Series 2000 is a differential pressure gauge for low air and gas pressures, used across HVAC and cleanroom systems.",
+    paragraphs: ["Air handling units, filters and cleanrooms work at very low pressure differences that a normal gauge cannot show. The Magnehelic reads these small differences clearly, so engineers can see when a filter is clogged or a cleanroom has lost its pressure cascade. It is one of the most widely used gauges in pharma cleanrooms, hospitals, data centres and industrial ventilation. PAK Precision Tools is a pressure gauge supplier in Pakistan for HVAC contractors, pharma plants and facility teams. Send the ranges and quantities you need for a quote."],
+    features: ["Low differential pressure measurement", "Clear analog dial", "No fill fluid needed", "Wide choice of ranges"],
+    applications: "filter monitoring, pharma cleanrooms, AHUs and HVAC, hospitals, fans and ducting.",
+  },
+  "rosemount-3051-transmitter": {
+    metaTitle: "Rosemount 3051 Pressure Transmitter | Supplier in Pakistan",
+    metaDescription: "Rosemount 3051C and 3051S differential and gauge pressure transmitters for flow, level and pressure. Request the Rosemount pressure transmitter price.",
+    shortDescription: "The Rosemount 3051 is a differential and gauge pressure transmitter used to measure pressure, flow and level in process plants.",
+    paragraphs: ["The Rosemount 3051 family is one of the most widely installed pressure transmitters in oil and gas, refining, power and chemical plants. The 3051C is the coplanar model for differential and gauge pressure. The 3051S is the higher-performance scalable platform for critical measurements. With a primary element or remote seals, the same transmitter family measures flow and tank level as well as pressure. PAK Precision Tools supplies Rosemount transmitters in Pakistan for new projects and replacements. Send the model code or your process conditions to get the Rosemount pressure transmitter price."],
+    features: ["Differential and gauge pressure", "3051C: coplanar platform", "3051S: scalable high-performance platform", "4–20 mA HART output"],
+    applications: "pressure, DP flow and level measurement in oil and gas, refineries, power plants and chemical plants.",
+  },
+  "endress-promag-w400": {
+    metaTitle: "Endress+Hauser Promag W 400 Flowmeter | Supplier in Pakistan",
+    metaDescription: "Endress+Hauser Promag W 400 and 50W electromagnetic flowmeters for water and wastewater. Request the flow meter price in Pakistan.",
+    shortDescription: "Endress+Hauser Promag W electromagnetic flowmeters measure water and wastewater flow in pipelines with no moving parts.",
+    paragraphs: ["Electromagnetic flowmeters are the standard for water, effluent and other conductive liquids. With no moving parts in the pipe, the Promag W has no pressure loss and little maintenance. The Promag W 400 is the current generation for water and wastewater; the Promag 50W is the earlier model still installed in many plants and often needed for replacement. They are used by water utilities, industrial water treatment and effluent plants. PAK Precision Tools is an Endress+Hauser supplier in Pakistan for flow measurement. Send line size and process details for the flow meter price in Pakistan."],
+    features: ["Electromagnetic measurement, no moving parts", "No pressure loss in the line", "For water and wastewater", "Promag 50W available for replacements"],
+    applications: "water distribution, effluent treatment plants, industrial water, cooling water.",
+  },
+  "yokogawa-eja110e": {
+    metaTitle: "Yokogawa EJA110E DP Transmitter | Supplier in Pakistan",
+    metaDescription: "Yokogawa DPharp EJA110E differential pressure transmitter for flow, level and pressure. Quotes for Yokogawa transmitters in Pakistan.",
+    shortDescription: "The Yokogawa EJA110E is a DPharp differential pressure transmitter for flow, level and pressure measurement.",
+    paragraphs: ["Yokogawa's DPharp transmitters use a silicon resonant sensor known for stable readings over long periods. The EJA110E is the standard differential pressure model, widely used with orifice plates for flow and with seals for level. It is installed across refineries, fertilizer, power and chemical plants in Pakistan, so it is often needed for both new projects and replacements. PAK Precision Tools supplies Yokogawa transmitters in Pakistan. Send the model code or process conditions for a quote."],
+    features: ["Differential pressure transmitter", "DPharp silicon resonant sensor", "For DP flow, level and pressure", "4–20 mA HART output"],
+    applications: "orifice flow measurement, tank level, refineries, fertilizer and power plants.",
+  },
+  "ashcroft-1009-1279": {
+    metaTitle: "Ashcroft 1009 / 1279 Duragauge Pressure Gauge | Pakistan",
+    metaDescription: "Ashcroft 1009 stainless steel and 1279 Duragauge phenolic process pressure gauges. Quotes from a pressure gauge supplier in Pakistan.",
+    shortDescription: "Ashcroft process pressure gauges : the 1009 stainless steel gauge and the 1279 Duragauge with a phenolic solid-front case.",
+    paragraphs: ["Ashcroft is one of the oldest names in pressure gauges. The 1009 is a stainless steel gauge for general industrial and corrosive service. The 1279 Duragauge is a heavy-duty process gauge with a solid-front phenolic case, designed for safety and long life in refineries and chemical plants. Both are common in plants built to US standards, so they are often needed as like-for-like replacements. PAK Precision Tools is a pressure gauge supplier in Pakistan for Ashcroft and other brands. Send ranges, connections and quantities for a quote."],
+    features: ["1009: stainless steel industrial gauge", "1279: Duragauge with solid-front phenolic case", "Built for process and corrosive service", "Wide choice of ranges and connections"],
+    applications: "refineries, chemical and fertilizer plants, compressors, power plants.",
+  },
+  "keller-33x-21y": {
+    metaTitle: "Keller 33X / 21Y Pressure Transmitter | Supplier in Pakistan",
+    metaDescription: "Keller Series 33X high-accuracy digital and 21Y compact piezoresistive pressure transmitters. Quotes for pressure transmitters in Pakistan.",
+    shortDescription: "Swiss-made Keller piezoresistive pressure transmitters : the high-accuracy digital Series 33X and the compact Series 21Y.",
+    paragraphs: ["Keller specialises in piezoresistive pressure sensors. The Series 33X is a high-accuracy transmitter with digital compensation, used where precise readings matter, such as test benches and reference measurements. The Series 21Y is a compact, cost-effective transmitter for machines and OEM equipment. Both are known for long-term stability and robust stainless steel construction. PAK Precision Tools supplies Keller transmitters as a pressure transmitter supplier in Pakistan. Send range and output requirements for a quote."],
+    features: ["Piezoresistive sensing", "33X: high-accuracy, digitally compensated", "21Y: compact for machines and OEMs", "Stainless steel construction"],
+    applications: "test benches, hydraulics, OEM machines, water level and pressure monitoring.",
+  },
+  "gems-ls-7-ls-800": {
+    metaTitle: "Gems LS-7 / LS-800 Float Level Switches | Supplier in Pakistan",
+    metaDescription: "Gems LS-7 and LS-800 single-point float level switches for tanks, sumps and machines. Quotes for level switches in Pakistan.",
+    shortDescription: "Gems LS-7 and LS-800 are single-point float level switches that signal high or low level in tanks and reservoirs.",
+    paragraphs: ["A level switch is the simplest way to stop a pump running dry or a tank overflowing. Gems float switches are compact and reliable, with a float that moves with the liquid and switches at a set point. The LS-800 is a very compact switch for small tanks and OEM equipment; the LS-7 is a general-purpose model. They are common on hydraulic reservoirs, coolant tanks and water tanks. PAK Precision Tools supplies Gems sensors as a level switch supplier in Pakistan. Send quantities and mounting details for a quote."],
+    features: ["Single-point float level switching", "Compact, simple to install", "High or low level alarms and pump control", "LS-800 for small tanks and OEM use"],
+    applications: "hydraulic and coolant reservoirs, water tanks, pump protection, OEM machines.",
+  },
+  "flowline-echopod-echotouch": {
+    metaTitle: "Flowline EchoPod / EchoTouch Ultrasonic Level | Pakistan",
+    metaDescription: "Flowline EchoPod and EchoTouch non-contact ultrasonic level transmitters for tanks and sumps. Quotes for level transmitters in Pakistan.",
+    shortDescription: "Flowline EchoPod and EchoTouch are non-contact ultrasonic level transmitters for water, chemicals and wastewater in tanks and sumps.",
+    paragraphs: ["Ultrasonic level measurement works from above the liquid, so nothing touches corrosive chemicals or dirty water. The sensor measures the distance to the surface and gives a continuous level signal, and many models also provide relay outputs for pump or alarm control. EchoPod is compact for small tanks; EchoTouch covers longer ranges and more output options. PAK Precision Tools supplies Flowline sensors as a level transmitter supplier in Pakistan. Send tank height and liquid details for a quote."],
+    features: ["Non-contact ultrasonic measurement", "Continuous level output", "Relay options for pumps and alarms", "For water, chemicals and wastewater"],
+    applications: "chemical day tanks, water tanks, sumps and lift stations, effluent plants.",
+  },
+  "danfoss-kp35-kp36": {
+    metaTitle: "Danfoss KP35 / KP36 Pressure Switch | Supplier in Pakistan",
+    metaDescription: "Danfoss KP35 and KP36 pressure switches for pumps, compressors and water systems. Quotes for pressure switches from a supplier in Pakistan.",
+    shortDescription: "Danfoss KP35 and KP36 are adjustable pressure switches that start, stop or alarm on pressure in pumps, compressors and water systems.",
+    paragraphs: ["A pressure switch turns a pump or compressor on and off at set pressures, or trips an alarm when pressure goes out of range. The Danfoss KP range is known for robust contacts and easy setting of the cut-in and differential on site. The KP35 and KP36 cover different pressure ranges, so a maintenance team can match the switch to the system. PAK Precision Tools supplies Danfoss controls as a process instrumentation supplier in Pakistan. Send the model and quantities for a quote."],
+    features: ["Adjustable set point and differential", "Robust switch contacts", "KP35 and KP36 for different pressure ranges", "Easy setting on site"],
+    applications: "pump control, booster sets, compressors, water and fire systems, HVAC.",
+  },
+  "wilden-pro-flo-aodd": {
+    metaTitle: "Wilden Pro-Flo AODD Diaphragm Pump | Supplier in Pakistan",
+    metaDescription: "Wilden Pro-Flo air-operated double-diaphragm pumps for chemicals, slurries and viscous fluids. Quotes for diaphragm pumps in Pakistan.",
+    shortDescription: "Wilden Pro-Flo pumps are air-operated double-diaphragm (AODD) pumps for chemicals, slurries and viscous liquids.",
+    paragraphs: ["AODD pumps run on compressed air, can run dry without damage and handle liquids with solids, so they are used where centrifugal pumps struggle. Wilden invented the AODD pump, and the Pro-Flo series is its widely used air distribution system. They are common for chemical transfer, paints and inks, effluent and slurry handling in textile, chemical and food plants. PAK Precision Tools supplies Wilden pumps and spares as a diaphragm pump supplier in Pakistan. Send the fluid, flow and material needs for a quote."],
+    features: ["Air-operated, no electric motor at the pump", "Can run dry without damage", "Handles solids, slurries and viscous fluids", "Choice of body and diaphragm materials"],
+    applications: "chemical transfer, effluent and slurry, paints and inks, textile dyeing chemicals, food and beverage.",
+  },
+  "keysight-fieldfox-n9918b": {
+    metaTitle: "Keysight FieldFox N9918B Microwave Analyzer | Pakistan",
+    metaDescription: "Keysight FieldFox N9918B handheld microwave analyzer for cable, antenna and spectrum tests in the field. Quotes from a Keysight supplier in Pakistan.",
+    shortDescription: "The Keysight FieldFox N9918B is a handheld microwave analyzer for cable and antenna testing, spectrum analysis and network analysis in the field.",
+    paragraphs: ["Telecom, broadcast and defence teams need lab-grade RF measurements at towers, shelters and sites. FieldFox puts cable and antenna testing, a spectrum analyzer and vector network analysis into one rugged battery-powered unit, depending on the options chosen. The N9918B covers microwave frequencies up to 26.5 GHz, so it suits microwave links as well as cellular and broadcast work. PAK Precision Tools supplies Keysight in Pakistan for telecom operators, contractors and defence organisations. Send the options you need for a quote."],
+    features: ["Handheld, rugged and battery powered", "Cable and antenna testing", "Spectrum and network analysis (by option)", "Frequency coverage up to 26.5 GHz"],
+    applications: "telecom towers and microwave links, broadcast, defence, satellite ground stations, RF installation and maintenance.",
+  },
+  "keysight-infiniium": {
+    metaTitle: "Keysight Infiniium Oscilloscope | Supplier in Pakistan",
+    metaDescription: "Keysight Infiniium high-performance oscilloscopes for R&D, universities and labs. Request the oscilloscope price in Pakistan from a Keysight supplier.",
+    shortDescription: "Keysight Infiniium is a family of high-performance laboratory oscilloscopes for R&D, design validation and advanced teaching labs.",
+    paragraphs: ["When signals are fast or complex, an entry-level scope is not enough. Infiniium oscilloscopes offer higher bandwidth, deep memory and advanced analysis for engineers designing and debugging electronics, high-speed digital and power systems. Models in the family span a wide bandwidth range, so the right one depends on the signals being measured. PAK Precision Tools supplies Keysight in Pakistan to universities, R&D centres and defence labs. Tell us your bandwidth and channel needs to get the oscilloscope price in Pakistan."],
+    features: ["High-performance laboratory oscilloscope", "Wide range of bandwidth options", "Deep memory and advanced analysis", "Genuine Keysight instruments"],
+    applications: "electronics R&D, university research labs, high-speed digital and power electronics, defence labs.",
+  },
+  "keithley-2600b": {
+    metaTitle: "Keithley 2600B SourceMeter SMU | Supplier in Pakistan",
+    metaDescription: "Keithley 2600B SourceMeter source measure units for semiconductor, solar cell and materials testing. Quotes for a source measure unit in Pakistan.",
+    shortDescription: "The Keithley 2600B SourceMeter is a source measure unit that supplies voltage or current and measures the response with high precision.",
+    paragraphs: ["A source measure unit combines a precise power supply with a precise meter, so a researcher can sweep a device and record its current-voltage (I-V) curve. The 2600B series is widely used for semiconductors, solar cells, LEDs, sensors and new materials. Its built-in scripting lets labs run test sequences quickly without a separate PC program. PAK Precision Tools supplies Keithley instruments to universities and research labs in Pakistan. Send your voltage, current and channel needs for a quote."],
+    features: ["Source and measure voltage and current", "I-V characterisation of devices", "Built-in test scripting", "Single and dual-channel models"],
+    applications: "semiconductor and device testing, solar cell research, materials science, university labs.",
+  },
+  "micro-motion-elite": {
+    metaTitle: "Micro Motion ELITE Coriolis Flowmeter | Supplier in Pakistan",
+    metaDescription: "Micro Motion ELITE Coriolis flowmeters (CMFS, CMF300) for direct mass flow and density. Quotes for a coriolis flow meter in Pakistan.",
+    shortDescription: "Micro Motion ELITE Coriolis flowmeters measure mass flow and density directly, for custody transfer and critical process measurement.",
+    paragraphs: ["A Coriolis meter measures mass flow directly rather than working it out from volume, so it stays accurate when temperature, pressure or fluid properties change. It also measures density. That makes it the choice for custody transfer of fuels and LPG, chemical dosing and batching. ELITE is Micro Motion's high-accuracy range; CMFS and CMF300 are common sensor sizes in Pakistani plants and terminals. PAK Precision Tools supplies Micro Motion Coriolis meters in Pakistan. Send line size, fluid and flow range for a quote."],
+    features: ["Direct mass flow measurement", "Density measurement", "High accuracy for custody transfer", "CMFS and CMF300 sensor options"],
+    applications: "fuel and LPG custody transfer, chemical dosing and batching, refineries, terminals, food and beverage.",
+  },
+  "alicat-mc-mcr": {
+    metaTitle: "Alicat MC / MCR Mass Flow Controllers | Supplier in Pakistan",
+    metaDescription: "Alicat MC and MCR mass flow controllers for precise gas flow control in labs and production. Quotes for a mass flow controller in Pakistan.",
+    shortDescription: "Alicat MC and MCR are mass flow controllers that measure and control gas flow precisely, with the MCR for higher flow rates.",
+    paragraphs: ["Labs and production lines often need an exact, steady gas flow for reactions, coatings, analysers or leak tests. Alicat controllers measure gas flow and adjust a built-in valve to hold the set point, with a display showing flow, pressure and temperature. They can be set up for many different gases, which helps labs that work with several gases. The MC covers lower flows, and the MCR handles higher flow rates. PAK Precision Tools supplies Alicat controllers as a gas flow controller supplier in Pakistan. Send the gas and flow range for a quote."],
+    features: ["Measures and controls gas mass flow", "Fast response to set-point changes", "Display of flow, pressure and temperature", "MC for lower flow, MCR for high flow"],
+    applications: "research labs, gas blending, analyser supply, coating and process gas control.",
+  },
+  "aalborg-gfc": {
+    metaTitle: "Aalborg GFC Mass Flow Controllers | Supplier in Pakistan",
+    metaDescription: "Aalborg GFC thermal mass flow controllers for gas flow control in labs and processes. Quotes for a mass flow controller in Pakistan.",
+    shortDescription: "Aalborg GFC mass flow controllers use thermal sensing to measure and control gas flow in labs and industrial processes.",
+    paragraphs: ["The GFC series is a cost-effective thermal mass flow controller for gases. It measures the gas flow and controls it to a set point, giving repeatable flow for lab experiments, gas mixing and process supply. It is a popular choice where an analog-control controller fits the system and budget. PAK Precision Tools supplies Aalborg controllers as a gas flow controller supplier in Pakistan. Send the gas and flow range for a quote."],
+    features: ["Thermal mass flow sensing", "Controls gas flow to a set point", "Repeatable, stable control", "Cost-effective for labs and processes"],
+    applications: "university and research labs, gas mixing, process gas supply, test rigs.",
+  },
+  "bently-nevada-3500": {
+    metaTitle: "Bently Nevada 3500 Rack & Modules | Supplier in Pakistan",
+    metaDescription: "Bently Nevada 3500 machinery protection rack and modules (3500/05, 3500/22M, 3500/42M). Quotes for Bently Nevada in Pakistan.",
+    shortDescription: "The Bently Nevada 3500 is a machinery protection system that monitors vibration and position on turbines, compressors and large pumps.",
+    paragraphs: ["Critical rotating machines such as gas and steam turbines, compressors and generators need continuous protection that can trip the machine before damage happens. The 3500 system is the industry standard for this in power plants, refineries and fertilizer plants. The 3500/05 is the system rack, the 3500/22M is the Transient Data Interface that connects the rack to software, and the 3500/42M is the proximitor/seismic monitor that reads the vibration and position probes. PAK Precision Tools supplies Bently Nevada in Pakistan for new systems and spares. Send the part numbers for a quote."],
+    features: ["Continuous machinery protection", "3500/05: system rack", "3500/22M: Transient Data Interface", "3500/42M: proximitor/seismic monitor"],
+    applications: "gas and steam turbines, compressors, generators, large pumps in power plants, refineries and fertilizer plants.",
+  },
+  "bently-nevada-3300-xl": {
+    metaTitle: "Bently Nevada 3300 XL 8mm Proximity Probe | Pakistan",
+    metaDescription: "Bently Nevada 3300 XL 8 mm proximity probes for shaft vibration and position on rotating machines. Quotes for proximity probes in Pakistan.",
+    shortDescription: "The Bently Nevada 3300 XL 8 mm is a proximity probe system for measuring shaft vibration and position on rotating machinery.",
+    paragraphs: ["Proximity probes measure the gap between the probe tip and a rotating shaft, which shows shaft vibration and axial position. The 3300 XL 8 mm system, made up of the probe, extension cable and Proximitor sensor, is the most widely used transducer in the industry and feeds monitoring racks such as the Bently Nevada 3500. Plants keep spare probes and Proximitors in stock so a failed transducer can be replaced quickly during an outage. PAK Precision Tools supplies Bently Nevada proximity probes and accessories in Pakistan. Send part numbers and cable lengths for a quote."],
+    features: ["8 mm proximity probe system", "Measures shaft vibration and position", "Works with Bently Nevada 3500 monitors", "Probes, extension cables and Proximitor sensors"],
+    applications: "turbines, compressors, pumps and fans in power plants, refineries and fertilizer plants.",
   },
 };
 
-/**
- * Legacy short slugs that point at the same physical product as a longer
- * catalogue URL. Copy is written once, under the canonical slug.
- */
+/** Legacy short slugs that point at the same physical product as a longer catalogue URL. */
 const aliases: Record<string, string> = {
   "fluke-117": "fluke-117-electrician-s-true-rms-digital-multimeter",
   "fluke-101": "fluke-101-fluke-107-pocket-digital-multimeter",
@@ -448,4 +604,4 @@ const aliases: Record<string, string> = {
 /** Copy for a catalogue slug, following the legacy-slug aliases. */
 export function productContentFor(slug: string): ProductContent | undefined {
   return productContent[slug] ?? productContent[aliases[slug] ?? ""];
-}
+};

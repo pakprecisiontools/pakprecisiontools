@@ -134,7 +134,7 @@ export const siteConfig = {
         },
         {
           q: "Are your products genuine?",
-          a: "We supply original products from the manufacturer or its official distribution channel. Ask for import documents or a calibration certificate with your quote.",
+          a: "We supply genuine products. Ask for import documents or a calibration certificate with your quote.",
         },
         {
           q: "How do I get a price?",
