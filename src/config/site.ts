@@ -6,6 +6,7 @@ const lines = (value: string | undefined) =>
     .map((line) => line.trim())
     .filter(Boolean);
 
+    
 const whatsapp = text(env.NEXT_PUBLIC_WHATSAPP_NUMBER);
 const whatsappDisplay = text(env.NEXT_PUBLIC_WHATSAPP_DISPLAY);
 const landline = text(env.NEXT_PUBLIC_LANDLINE);
