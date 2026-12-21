@@ -120,7 +120,7 @@ export default async function ProductPage({ params }: Props) {
               {brandLabel}
             </Link>
           </p>
-          <h1 className="mt-1 text-3xl font-bold tracking-tight">{title}</h1>
+          <h1 className="mt-1 text-3xl font-bold tracking-tight">{content?.h1 ?? title}</h1>
 
           <dl className="mt-4 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm">
             <dt className="text-muted-foreground">MPN</dt>

@@ -6,6 +6,8 @@
 export type ProductContent = {
   metaTitle: string;
   metaDescription: string;
+  /** Product-page heading; falls back to the catalogue product name. */
+  h1?: string;
   shortDescription: string;
   paragraphs: string[];
   features: string[];
@@ -580,6 +582,7 @@ export const productContent: Record<string, ProductContent> = {
   "vaisala-hmt330-dmt340": {
     metaTitle: "Vaisala HMT330 / DMT340 Dew Point Transmitter | Pakistan",
     metaDescription: "Vaisala HMT330 humidity and DMT340 dew point transmitters for compressed air, dryers and process gases. Quotes for a dew point transmitter in Pakistan.",
+    h1: "Vaisala HMT330 / DMT340 Humidity and Dew Point Transmitters",
     shortDescription: "The Vaisala HMT330 and DMT340 are fixed transmitters for humidity and dew point. The HMT330 covers relative humidity and temperature; the DMT340 is built for low dew points in dryers and compressed air.",
     paragraphs: ["Moisture in compressed air, dryers and process gases causes corrosion, product spoilage and frozen lines. The Vaisala DMT340 is a dew point transmitter for dry gases, using Vaisala's DRYCAP sensor with automatic self-calibration so readings stay stable between service visits. The HMT330 series is a humidity transmitter for industrial rooms, ducts and process lines. It measures relative humidity and temperature and calculates dew point and other humidity values, with probe options for wall, duct, pressurised and high-temperature installations. PAK Precision Tools supplies Vaisala transmitters to pharma plants, food factories, compressor rooms and power stations in Pakistan. Send the probe type, cable length and output you need for a quote."],
     features: ["DMT340: dew point measurement for dry gases and compressed air", "HMT330: relative humidity and temperature with calculated dew point", "DRYCAP sensor technology with self-calibration (DMT340)", "Probe options for wall, duct, pressure and high-temperature mounting", "Analog outputs with optional display and relay outputs"],
@@ -588,6 +591,7 @@ export const productContent: Record<string, ProductContent> = {
   "panametrics-moisture-iq": {
     metaTitle: "Panametrics moisture.IQ & flare.IQ | Moisture Analyzer Pakistan",
     metaDescription: "Panametrics moisture.IQ moisture analyzer and flare.IQ ultrasonic flare gas meter for oil and gas plants. Quotes for a moisture analyzer in Pakistan.",
+    h1: "Panametrics moisture.IQ / flare.IQ Moisture Analyzer and Ultrasonic Flare Gas Meter",
     shortDescription: "Panametrics moisture.IQ is a moisture analyzer for trace moisture in gases and liquids, and flare.IQ is an ultrasonic flow measurement system for flare gas.",
     paragraphs: ["Gas processing, LNG and petrochemical plants need to know how much water is in their gas, and how much gas they send to flare. Panametrics (formerly GE Measurement & Control) builds instruments for both jobs. moisture.IQ is a multi-channel hygrometer that reads trace moisture as dew point or ppmv using Panametrics aluminium oxide sensors. flare.IQ is an ultrasonic flare gas metering system: transducers mounted on the flare header measure flow velocity across a wide range, so plants can report flared volumes and track emissions. PAK Precision Tools supplies Panametrics analyzers and spares for oil and gas, refinery and fertilizer sites in Pakistan. Send your process conditions, pipe size and the model you need for a quote."],
     features: ["moisture.IQ: trace moisture in gases and liquids, reported as dew point or ppmv", "Aluminium oxide moisture sensors", "flare.IQ: ultrasonic flow measurement on flare headers", "Wide flow range for normal and upset flare conditions", "Data for flare reporting and emissions tracking"],
@@ -596,6 +600,7 @@ export const productContent: Record<string, ProductContent> = {
   "rosemount-ocx8800": {
     metaTitle: "Rosemount OCX8800 Oxygen Analyzer | Supplier in Pakistan",
     metaDescription: "Rosemount OCX8800 oxygen and combustibles transmitter for boiler and furnace flue gas. Quotes for an oxygen analyzer in Pakistan and spares.",
+    h1: "Rosemount OCX8800 Oxygen / Combustibles Transmitter",
     shortDescription: "The Rosemount OCX8800 is an oxygen analyzer that measures both excess oxygen and combustibles in boiler and furnace flue gas, so operators can tune combustion.",
     paragraphs: ["Too much excess air wastes fuel, and too little produces carbon monoxide and unburnt fuel. The OCX8800 measures oxygen with a zirconia sensor and combustibles with a catalytic sensor in one transmitter, giving the control system the two readings it needs to trim air on boilers, furnaces and heaters. It is mounted on the flue duct and samples the gas through a probe, with electronics, calibration connections and HART communication built in. Plants use it as a fixed flue gas analyzer on fired equipment where a portable analyzer only gives an occasional check. PAK Precision Tools supplies Rosemount analyzers and spares to power plants, refineries, fertilizer and textile mills in Pakistan. Send the probe length, flue temperature and any existing part number for a quote."],
     features: ["Measures oxygen and combustibles in one transmitter", "Zirconia oxygen sensor and catalytic combustibles sensor", "Duct-mounted sampling probe", "4-20 mA outputs with HART communication", "For continuous combustion control"],
@@ -604,6 +609,7 @@ export const productContent: Record<string, ProductContent> = {
   "rae-arearae-plus": {
     metaTitle: "AreaRAE Plus / Pro Area Gas Monitor | Supplier in Pakistan",
     metaDescription: "AreaRAE Plus and AreaRAE Pro transportable wireless monitors for shutdown and perimeter gas monitoring. Quotes for an area gas monitor in Pakistan.",
+    h1: "RAE Systems AreaRAE Plus / Pro Transportable Multi-Threat Monitors",
     shortDescription: "The AreaRAE Plus and AreaRAE Pro are transportable area gas monitors that send live gas readings wirelessly to a control point during shutdowns, confined-space work and emergency response.",
     paragraphs: ["During a plant shutdown or turnaround, safety teams need to watch gas levels at many work areas at once. The AreaRAE monitors are rugged, transportable units placed around the site that measure gases continuously and send readings and alarms to a central station. Each unit can carry several sensors, including a PID for VOCs alongside combustible gas, oxygen and toxic sensors. The AreaRAE Pro adds a gamma radiation sensor for sites where radiation is also a risk. Loud alarms and bright lights warn people nearby, while the wireless link lets supervisors see every monitor in one place. PAK Precision Tools supplies Honeywell RAE Systems monitors to refineries, fertilizer and petrochemical plants in Pakistan. Send the gases and the number of units you need for a quote."],
     features: ["Transportable multi-gas area monitor", "Sensor options including PID for VOCs, LEL, O2 and toxic gases", "AreaRAE Pro: gamma radiation sensor", "Wireless real-time readings to a central station", "Loud audible and bright visual alarms"],
@@ -612,6 +618,7 @@ export const productContent: Record<string, ProductContent> = {
   "waygate-mentor-visual-iq": {
     metaTitle: "Mentor Visual iQ Video Borescope | Supplier in Pakistan",
     metaDescription: "Waygate Technologies Mentor Visual iQ industrial video borescope for turbines, engines and pipes. Quotes for an industrial borescope in Pakistan.",
+    h1: "Waygate Technologies Mentor Visual iQ Industrial Video Borescope",
     shortDescription: "The Mentor Visual iQ is an industrial borescope with an articulating camera probe for inspecting the inside of turbines, engines, heat exchangers and pipes without taking them apart.",
     paragraphs: ["Opening a gas turbine or a compressor to look inside costs days of downtime. A video borescope goes in through an inspection port instead, so engineers can see blade damage, corrosion, cracks and debris and decide whether a teardown is needed. The Mentor Visual iQ (from Waygate Technologies, formerly GE Inspection Technologies) has a touchscreen handset and interchangeable probes in several diameters and lengths, with a tip the user can steer in all directions. Measurement options let inspectors size defects on screen, and images and video are saved for reports. PAK Precision Tools supplies Waygate borescopes to power plants, airlines' engineering teams, refineries and inspection companies in Pakistan. Send the probe diameter and length you need for a quote."],
     features: ["Articulating camera tip for full-direction viewing", "Interchangeable probes in several diameters and lengths", "Touchscreen handset with image and video capture", "On-screen defect measurement options", "Built for turbine, engine and pipe inspection"],
@@ -668,6 +675,7 @@ export const productContent: Record<string, ProductContent> = {
   "ansell-alphatec-37-175": {
     metaTitle: "Ansell AlphaTec 37-175 Nitrile Chemical Gloves | Pakistan",
     metaDescription: "Ansell AlphaTec Solvex 37-175 nitrile chemical-resistant gloves for solvents, oils and acids. Bulk quotes from a PPE supplier in Pakistan.",
+    h1: "Ansell AlphaTec (Sol-Vex) 37-175 Nitrile Chemical Gloves",
     shortDescription: "The Ansell AlphaTec Solvex 37-175 is an unsupported nitrile glove for handling solvents, oils, greases and many acids and caustics.",
     paragraphs: ["Nitrile resists a wide range of chemicals that break down rubber and PVC gloves, including many solvents and petroleum products. The 37-175 is a flock-lined nitrile glove with a raised grip pattern, long enough to protect the forearm when hands go into a tank or tray. Ansell publishes permeation data for its chemical gloves, so a safety officer can check the glove against the chemicals on site before issuing it. Sizes run from small to extra large. PAK Precision Tools supplies Ansell gloves in bulk to chemical, pharma, textile and food plants in Pakistan. Send the sizes and monthly quantity for a quote."],
     features: ["Unsupported nitrile, flock lined", "Resists solvents, oils, greases and many acids and caustics", "Raised grip pattern for wet handling", "Gauntlet length for forearm protection", "Several hand sizes"],
@@ -676,6 +684,7 @@ export const productContent: Record<string, ProductContent> = {
   "ansell-hyflex-11-800": {
     metaTitle: "Ansell HyFlex 11-800 Work Gloves | PPE Supplier in Pakistan",
     metaDescription: "Ansell HyFlex 11-800 foam nitrile coated gloves for assembly and light handling with good grip. Bulk quotes from a PPE supplier in Pakistan.",
+    h1: "Ansell HyFlex 11-800 Foam Nitrile Assembly Gloves",
     shortDescription: "The Ansell HyFlex 11-800 is a light nylon glove with a foam nitrile palm coating, giving grip and dexterity for assembly and handling work.",
     paragraphs: ["Many factory jobs need a glove that protects the hands without making it hard to pick up small parts. The 11-800 has a thin, breathable nylon liner and a foam nitrile coating on the palm and fingertips that grips well on dry and slightly oily parts. Because it is comfortable for a full shift, it is a common standard-issue glove on assembly lines, in warehouses and for maintenance work, and it can be washed and reused. PAK Precision Tools supplies HyFlex gloves in bulk to manufacturers, automotive suppliers and logistics companies in Pakistan. Send the sizes and monthly quantity for a quote."],
     features: ["Nylon liner with foam nitrile palm coating", "Good grip on dry and lightly oily parts", "High dexterity for small parts", "Breathable back for comfort", "Washable"],
@@ -724,6 +733,7 @@ export const productContent: Record<string, ProductContent> = {
   "extech-mn16-kit": {
     metaTitle: "Extech MN16-KIT Multimeter Test Kit | Supplier in Pakistan",
     metaDescription: "Extech MN16-KIT autoranging 600 V multimeter kit with Type-K temperature. Bulk quotes for test and measurement equipment in Pakistan.",
+    h1: "Extech MN16-KIT Digital Multimeter Test Kit",
     shortDescription: "The Extech MN16-KIT is an autoranging digital multimeter kit that measures up to 600 V AC/DC, AC/DC current, resistance, continuity and Type-K temperature.",
     paragraphs: ["Maintenance crews often need a dependable meter they can issue to every technician without the cost of a premium brand. The MN16 is an autoranging multimeter that covers the usual electrical checks, and the kit adds what is needed to start using it on site. Its Type-K thermocouple input means the same meter can check motor, bearing and panel temperatures. Autoranging and a large display make it easy to use for apprentices and general electricians. PAK Precision Tools supplies Extech meters to contractors and plant maintenance teams in Pakistan, as single units or bulk orders. Send the quantity for a quote."],
     features: ["Autoranging digital multimeter", "AC/DC voltage up to 600 V", "AC/DC current, resistance and continuity", "Type-K thermocouple temperature", "Supplied as a test kit"],
@@ -732,6 +742,7 @@ export const productContent: Record<string, ProductContent> = {
   "siemens-s7-1200-1214c": {
     metaTitle: "Siemens S7-1200 CPU 1214C Price in Pakistan | PLC Supplier",
     metaDescription: "Siemens SIMATIC S7-1200 CPU 1214C (6ES7214-1AG40 DC/DC/DC and 1BG40 AC/DC/Relay). Request the Siemens S7-1200 price in Pakistan for single or bulk orders.",
+    h1: "Siemens SIMATIC S7-1200 CPU 1214C (6ES7214-1AG40 / 1BG40)",
     shortDescription: "The S7-1200 CPU 1214C is Siemens' most used compact PLC, with 14 digital inputs, 10 digital outputs, 2 analog inputs and a built-in PROFINET port.",
     paragraphs: ["The SIMATIC S7-1200 is the standard Siemens PLC for small and mid-sized machines, and the CPU 1214C is the model most panel builders choose. It has enough on-board I/O for many machines and can be expanded with signal modules on the right and communication modules on the left. Two versions are common. The 6ES7214-1AG40-0XB0 is DC/DC/DC: 24 V DC supply with transistor outputs. The 6ES7214-1BG40-0XB0 is AC/DC/RLY: 85 to 264 V AC supply with relay outputs. Both are programmed in TIA Portal (STEP 7 Basic or higher), and the PROFINET port connects HMIs, drives and other controllers. PAK Precision Tools is a Siemens PLC supplier in Pakistan for OEMs, system integrators and plant maintenance teams. Send the part number and quantity to get the Siemens S7-1200 price in Pakistan with delivery time."],
     features: ["14 DI / 10 DO / 2 AI on board", "1AG40: DC/DC/DC, transistor outputs", "1BG40: AC/DC/relay outputs", "Built-in PROFINET Ethernet port", "Expandable with signal, communication and signal board modules", "Programmed in TIA Portal"],
@@ -740,6 +751,7 @@ export const productContent: Record<string, ProductContent> = {
   "siemens-sirius-3rt20": {
     metaTitle: "Siemens 3RT20 Contactor Price in Pakistan | 3RT2015–3RT2035",
     metaDescription: "Siemens SIRIUS 3RT20 contactors from 3RT2015 (7 A) to 3RT2035 (40 A AC-3) for motor control panels. Request the Siemens contactor price in Pakistan.",
+    h1: "Siemens SIRIUS 3RT20 Contactor Series (3RT2015 to 3RT2035)",
     shortDescription: "Siemens SIRIUS 3RT20 contactors switch motors and other loads in control panels, from the 3RT2015 (7 A, 3 kW) up to the 3RT2035 (40 A, 18.5 kW) at 400 V AC-3.",
     paragraphs: ["The SIRIUS 3RT20 range is one of the most common contactor families in Pakistani MCCs and machine panels. Sizes S00, S0 and S2 cover motors from 3 kW to 18.5 kW at 400 V, with coils for 24 V DC, 110 V AC and 230 V AC control circuits. Each size pairs with matching 3RU21 thermal overload relays, auxiliary contact blocks and surge suppressors, so a complete direct-on-line or star-delta starter can be built from one family. Screw and spring-loaded terminal versions are available. PAK Precision Tools supplies Siemens contactors to panel builders and plants in Pakistan. Send the part number with coil voltage to get the Siemens contactor price in Pakistan, or the contactor price in Pakistan for a bulk panel order."],
     features: ["3RT2015 to 3RT2035, sizes S00, S0 and S2", "7 A to 40 A AC-3 (3 kW to 18.5 kW at 400 V)", "AC and DC coil options", "Matching 3RU21 overload relays and accessories", "Screw or spring-loaded terminals"],
@@ -748,6 +760,7 @@ export const productContent: Record<string, ProductContent> = {
   "schneider-tesys-d": {
     metaTitle: "Schneider TeSys D Contactor Price in Pakistan | LC1D09 to LC1D95",
     metaDescription: "Schneider Electric TeSys D contactors LC1D09, LC1D18, LC1D25, LC1D32 and LC1D95 for motor control. Request the Schneider contactor price in Pakistan.",
+    h1: "Schneider TeSys D Contactors (LC1D09, LC1D18, LC1D25, LC1D32, LC1D95)",
     shortDescription: "Schneider Electric TeSys D contactors are standard motor contactors for control panels, from the LC1D09 (9 A) to the LC1D95 (95 A) at AC-3.",
     paragraphs: ["TeSys D is Schneider's main contactor range and is found in a large share of the motor panels in Pakistan. The LC1D09, LC1D18, LC1D25 and LC1D32 cover small and medium motors, while the LC1D95 handles motors up to about 45 kW at 400 V. Coil voltage is set by the suffix, such as M7 for 220 V AC or BD for 24 V DC. TeSys D contactors combine with LRD thermal overload relays, auxiliary blocks and mechanical interlocks for reversing and star-delta starters. PAK Precision Tools is a Schneider Electric supplier in Pakistan for panel builders and plant maintenance teams. Send the full part number with coil code to get the Schneider contactor price in Pakistan, single or in bulk."],
     features: ["LC1D09: 9 A AC-3", "LC1D18: 18 A AC-3", "LC1D25: 25 A AC-3", "LC1D32: 32 A AC-3", "LC1D95: 95 A AC-3", "AC and DC coil options; LRD overload relays to match"],
@@ -756,6 +769,7 @@ export const productContent: Record<string, ProductContent> = {
   "schneider-altivar-atv310-atv610": {
     metaTitle: "Schneider Altivar ATV310 / ATV610 VFD Price in Pakistan",
     metaDescription: "Schneider Altivar ATV310 machine drives and ATV610 pump and fan drives for 3-phase motors. Request the VFD price in Pakistan for single or project orders.",
+    h1: "Schneider Altivar ATV310 / ATV610 Variable Speed Drives",
     shortDescription: "The Schneider Altivar ATV310 is a simple drive for machines, and the ATV610 is built for pumps, fans and compressors. Both run 3-phase motors on 380 to 460 V supplies.",
     paragraphs: ["A variable speed drive (VFD) matches motor speed to the actual load, which cuts energy use on pumps and fans and gives smooth starts on conveyors and machines. The ATV310 is a compact, low-cost drive for simple machine applications such as conveyors, mixers and packaging equipment. The ATV610 is designed for HVAC and water applications, with built-in pump and fan functions, PID control and energy monitoring. It covers a much larger power range, so plants can standardise on one family for small fans up to large pumps. PAK Precision Tools supplies Schneider drives to industries, HVAC contractors and water utilities in Pakistan. Send the motor kW, supply voltage and application to get the VFD price in Pakistan and delivery time."],
     features: ["ATV310: compact drive for simple machines", "ATV610: pump, fan and compressor drive", "3-phase 380 to 460 V supply", "Built-in PID and application functions (ATV610)", "Modbus communication"],
@@ -772,6 +786,7 @@ export const productContent: Record<string, ProductContent> = {
   "allen-bradley-compactlogix-micrologix": {
     metaTitle: "Allen-Bradley CompactLogix / MicroLogix 1400 PLC | Pakistan",
     metaDescription: "Allen-Bradley CompactLogix 5069 controllers and MicroLogix 1400 PLCs for new systems and spares. Quotes for an Allen Bradley PLC in Pakistan.",
+    h1: "Allen-Bradley CompactLogix 5069 / MicroLogix 1400 PLC",
     shortDescription: "Allen-Bradley CompactLogix 5069 controllers run medium-sized machines and processes, and the MicroLogix 1400 is a compact PLC with built-in I/O and Ethernet.",
     paragraphs: ["Rockwell Automation's Allen-Bradley PLCs are common in pharma, food, oil and gas and FMCG plants in Pakistan, especially on equipment from US and European OEMs. The CompactLogix 5069 platform (5380 controllers) is programmed in Studio 5000 Logix Designer and has dual EtherNet/IP ports. The MicroLogix 1400 is a compact PLC with on-board I/O, an LCD screen and an Ethernet port, programmed in RSLogix 500 / Connected Components Workbench. Many plants keep MicroLogix units as spares for installed machines. PAK Precision Tools supplies Allen Bradley PLC controllers, I/O modules and spares in Pakistan, including hard-to-find parts. Send the catalog number (for example 5069-L306ER or 1766-L32BXB) for a quote."],
     features: ["CompactLogix 5069: Studio 5000, dual EtherNet/IP", "MicroLogix 1400: built-in I/O, LCD and Ethernet", "Controllers, I/O and communication modules", "Spares for installed machines"],
@@ -812,6 +827,7 @@ export const productContent: Record<string, ProductContent> = {
   "pepperl-fuchs-kfd2": {
     metaTitle: "Pepperl+Fuchs KFD2-STC4 / KFD2-SR2 Isolated Barrier | Pakistan",
     metaDescription: "Pepperl+Fuchs KFD2-STC4 transmitter supplies and KFD2-SR2 switch amplifiers for hazardous areas. Quotes for intrinsically safe instruments in Pakistan.",
+    h1: "Pepperl+Fuchs K-System Isolated Barriers (KFD2-STC4, KFD2-SR2)",
     shortDescription: "Pepperl+Fuchs KFD2-STC4 and KFD2-SR2 are K-System isolated barriers that connect field instruments in hazardous areas to the control system safely.",
     paragraphs: ["In oil and gas, refinery and chemical plants, instruments in hazardous areas are often connected through intrinsically safe barriers that limit the energy reaching the field. Pepperl+Fuchs K-System barriers mount on DIN rail in the safe area and are some of the most widely used in the industry. The KFD2-STC4 is a transmitter power supply that powers a 2-wire 4-20 mA transmitter and passes HART signals. The KFD2-SR2 is a switch amplifier that takes signals from NAMUR sensors or dry contacts and gives a relay output. Both are powered at 24 V DC and can use the Power Rail system. PAK Precision Tools supplies Pepperl+Fuchs barriers and intrinsically safe instruments in Pakistan for projects and spares. Send the full part number (including -Ex1 or -Ex2 suffix) for a quote."],
     features: ["KFD2-STC4: transmitter power supply, 4-20 mA with HART", "KFD2-SR2: switch amplifier for NAMUR sensors and contacts", "Galvanic isolation", "24 V DC supply, Power Rail compatible", "DIN rail mounting"],
@@ -836,6 +852,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-my4n-my4in-pyfz-14-e-base": {
     metaTitle: "Omron MY4N 14-Pin Relay & PYFZ-14-E Base | Supplier Pakistan",
     metaDescription: "Omron MY4N / MY4IN 4PDT 14-pin relays with LED and test button, plus PYFZ-14-E bases. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Omron MY4N / MY4IN 14-Pin Relay with PYFZ-14-E Base",
     shortDescription: "The Omron MY4N is a 14-pin miniature plug-in relay with four changeover contacts (4PDT), an LED indicator and a lockable test button, used with the PYFZ-14-E DIN-rail base.",
     paragraphs: ["The MY4 is the most used interface relay in Pakistani control panels. PLC outputs are often too small to switch solenoids, contactor coils and lamps directly, so an MY4N relay sits between the PLC and the load, with four changeover contacts for interlocks and signalling. The MY4N has an LED that shows when the coil is energised, and the MY4IN adds a lockable test button so technicians can operate the contacts by hand during commissioning. The PYFZ-14-E is the matching push-in DIN-rail socket. Coils for 24 V DC and 220/230 V AC are the most common. PAK Precision Tools supplies Omron MY4N relays and PYFZ-14-E bases in bulk to panel builders, OEMs and plant maintenance teams in Pakistan as part of its range of industrial automation parts. Send the part number, coil voltage and quantity for a quote."],
     features: ["14-pin plug-in relay, 4PDT (4 changeover)", "LED coil indicator", "Lockable test button (MY4IN)", "24 V DC and 220 V AC coils", "PYFZ-14-E DIN-rail base"],
@@ -844,6 +861,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-my2n-my2in-pyfz-08-e-base": {
     metaTitle: "Omron MY2N 8-Pin Relay & PYFZ-08-E Base | Supplier Pakistan",
     metaDescription: "Omron MY2N / MY2IN DPDT 8-pin miniature relays with LED and test button, plus PYFZ-08-E bases. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Omron MY2N / MY2IN 8-Pin Relay with PYFZ-08-E Base",
     shortDescription: "The Omron MY2N is an 8-pin miniature plug-in relay with two changeover contacts (DPDT), LED indicator and, on the MY2IN, a lockable test button.",
     paragraphs: ["Where a circuit needs only two contacts, the MY2N does the same job as the MY4 with higher contact current for its size. It is used in control panels, CNC machines and automation boards to interface PLC outputs and sensors with higher loads. The LED shows the coil state at a glance, and the MY2IN test button lets technicians check the circuit without powering the coil. The relay plugs into a PYFZ-08-E DIN-rail base with push-in terminals. PAK Precision Tools supplies Omron MY2N relays and PYFZ-08-E bases in bulk to panel builders, OEMs and plant maintenance teams in Pakistan as part of its range of industrial automation parts. Send the part number, coil voltage and quantity for a quote."],
     features: ["8-pin plug-in relay, DPDT (2 changeover)", "LED coil indicator", "Lockable test button (MY2IN)", "AC and DC coil options", "PYFZ-08-E DIN-rail base"],
@@ -852,6 +870,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-my3n-my3in-pyf11a-base": {
     metaTitle: "Omron MY3N 11-Pin 3PDT Relay & PYF11A Base | Pakistan",
     metaDescription: "Omron MY3N / MY3IN 11-pin 3PDT relays with LED indicator and PYF11A bases for 3-phase interlocks. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Omron MY3N / MY3IN 11-Pin Relay with PYF11A Base",
     shortDescription: "The Omron MY3N is an 11-pin miniature relay with three changeover contacts (3PDT) and an LED indicator, mounted on the PYF11A DIN-rail base.",
     paragraphs: ["Three-phase control circuits often need three contacts switching together, for example to interlock or signal all three phases. The MY3N gives three changeover contacts in the same compact MY housing. The LED shows coil status, and the MY3IN version adds a lockable test button. It plugs into the PYF11A socket, which mounts on DIN rail in the panel. PAK Precision Tools supplies Omron MY3N relays and PYF11A bases in bulk to panel builders, OEMs and plant maintenance teams in Pakistan as part of its range of industrial automation parts. Send the part number, coil voltage and quantity for a quote."],
     features: ["11-pin plug-in relay, 3PDT (3 changeover)", "LED coil indicator", "Lockable test button (MY3IN)", "AC and DC coil options", "PYF11A DIN-rail base"],
@@ -860,6 +879,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-ly2n-ly3n-ptf08a-e-ptf11a-e-base": {
     metaTitle: "Omron LY2N / LY3N Power Relay & PTF Base | Supplier Pakistan",
     metaDescription: "Omron LY2N (DPDT) and LY3N (3PDT) power relays with PTF08A-E and PTF11A-E bases. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Omron LY2N / LY3N Power Relays with PTF08A-E / PTF11A-E Base",
     shortDescription: "Omron LY2N and LY3N are plug-in power relays with wide flat-blade contacts for heavier loads, with two (LY2N) or three (LY3N) changeover contacts.",
     paragraphs: ["When a relay switches solenoid valves, contactor coils and other inductive loads all day, contact wear decides how long it lasts. The LY series has larger contacts than the MY series, so panel builders choose it for these heavier duties. The LY2N has 8 blade pins with two changeover contacts, and the LY3N has 11 pins with three. Versions with LED and test button are available. They mount on PTF08A-E and PTF11A-E DIN-rail bases. PAK Precision Tools supplies Omron LY relays and PTF bases in bulk to panel builders, OEMs and plant maintenance teams in Pakistan as part of its range of industrial automation parts. Send the part number, coil voltage and quantity for a quote."],
     features: ["LY2N: 8-pin, DPDT", "LY3N: 11-pin, 3PDT", "Heavy-duty flat-blade contacts", "LED and test button versions", "PTF08A-E and PTF11A-E DIN-rail bases"],
@@ -868,6 +888,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-mk2p-i-mk3p-i-pf083a-e-pf113a-e-base": {
     metaTitle: "Omron MK2P-I / MK3P-I Octal Relay & PF083A-E Base | Pakistan",
     metaDescription: "Omron MK2P-I (8-pin DPDT) and MK3P-I (11-pin 3PDT) octal relays with PF083A-E and PF113A-E bases. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Omron MK2P-I / MK3P-I Octal Relays with PF083A-E / PF113A-E Base",
     shortDescription: "Omron MK2P-I and MK3P-I are round-pin (octal) plug-in relays, 8-pin DPDT and 11-pin 3PDT, with 220 V AC or 24 V DC coils.",
     paragraphs: ["Octal relays with round pins have been used in control panels for decades and are still the standard in many pump controllers and older relay-logic panels. Replacing a failed relay is quick: pull it out and plug in a new one. The MK2P-I has 8 pins and two changeover contacts, and the MK3P-I has 11 pins and three. They plug into PF083A-E and PF113A-E sockets, which mount on DIN rail or by screws. PAK Precision Tools supplies Omron MK relays and PF bases in bulk to panel builders, OEMs and plant maintenance teams in Pakistan as part of its range of industrial automation parts. Send the part number, coil voltage and quantity for a quote."],
     features: ["MK2P-I: 8-pin round octal, DPDT", "MK3P-I: 11-pin round octal, 3PDT", "220 V AC and 24 V DC coils", "PF083A-E and PF113A-E bases", "Direct replacement in existing octal sockets"],
@@ -892,6 +913,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-g7l-2a-tub-g7j-power-relay": {
     metaTitle: "Omron G7L-2A-TUB / G7J Power Relay | Supplier in Pakistan",
     metaDescription: "Omron G7L-2A-TUB and G7J high-capacity power relays, 25 A to 40 A, for heaters, compressors and motors. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Omron G7L-2A-TUB / G7J High-Capacity Power Relays",
     shortDescription: "Omron G7L and G7J are high-capacity power relays that switch loads from 25 A to 40 A, used where a standard relay is too small but a contactor is more than needed.",
     paragraphs: ["Heaters, compressors and small motors draw more current than plug-in relays can switch. The G7L is a compact power relay with two normally open contacts, mounted by flange or on DIN rail, and is used in heater zones and HVAC equipment. The G7J is a PCB or screw-terminal power relay with higher capacity, often used in chillers and inverter equipment. Both are quieter and smaller than a contactor of the same rating. PAK Precision Tools supplies Omron G7L and G7J power relays in bulk to panel builders, OEMs and plant maintenance teams in Pakistan as part of its range of industrial automation parts. Send the part number, coil voltage and quantity for a quote."],
     features: ["Switches 25 A to 40 A loads", "2 NO or 2 changeover contact versions", "Flange or DIN-rail mounting (G7L)", "Compact alternative to a contactor", "AC and DC coil options"],
@@ -908,6 +930,7 @@ export const productContent: Record<string, ProductContent> = {
   "autonics-at8n-most-searched-8-pin-timer-in-pk": {
     metaTitle: "Autonics AT8N 8-Pin Analog Timer | Supplier in Pakistan",
     metaDescription: "Autonics AT8N 8-pin on-delay analog timer, 0.1 s to 10 h ranges, 24–240 V AC/DC. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Autonics AT8N Analog Multi-Range Timer",
     shortDescription: "The Autonics AT8N is an 8-pin round-socket analog on-delay timer with selectable ranges from 0.1 seconds to 10 hours and a wide 24–240 V AC/DC supply.",
     paragraphs: ["The AT8N is one of the most common timers in Pakistani workshops and motor control centres. It starts timing when power is applied and switches its contact when the set time is reached, which is enough for most delay jobs in panels. A range selector and dial set the time, and a mode selector chooses between operating modes. Because the supply covers 24–240 V AC/DC, one model fits most panels. It plugs into a standard 8-pin octal socket. PAK Precision Tools supplies Autonics timers in bulk to panel builders and maintenance teams in Pakistan as part of its range of industrial automation parts. Send the quantity for a quote."],
     features: ["8-pin round octal plug-in", "On-delay timing", "Multi-range: 0.1 s to 10 h", "24–240 V AC/DC supply", "Mode selector"],
@@ -916,6 +939,7 @@ export const productContent: Record<string, ProductContent> = {
   "autonics-le3s-le4s": {
     metaTitle: "Autonics LE3S / LE4S Digital Timer 48x48 | Supplier Pakistan",
     metaDescription: "Autonics LE3S and LE4S 48 x 48 mm digital on-delay timers, 8-pin, 100–240 V AC/DC. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Autonics LE3S / LE4S Digital Timers",
     shortDescription: "Autonics LE3S and LE4S are compact 48 x 48 mm digital timers with an LCD display, 8-pin plug-in mounting and a 100–240 V AC/DC supply.",
     paragraphs: ["Where a delay must be set precisely and read at a glance, a digital timer is easier to use than a dial. The LE series shows the set and elapsed time on its display, and the time is set with front keys. It fits a 48 x 48 mm panel cutout and plugs into an 8-pin socket, so it can replace an analog timer of the same size. PAK Precision Tools supplies Autonics timers in bulk to OEMs and panel builders in Pakistan as part of its range of industrial automation parts. Send the model and quantity for a quote."],
     features: ["48 x 48 mm panel mount", "Digital display of set and elapsed time", "8-pin plug-in", "100–240 V AC/DC supply", "Front-key time setting"],
@@ -924,6 +948,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-3y-4-h3yn-4-14-pin": {
     metaTitle: "Omron H3Y-4 / H3YN-4 14-Pin Timer | Supplier in Pakistan",
     metaDescription: "Omron H3Y-4 and H3YN-4 14-pin miniature analog timers that fit the MY4 relay socket. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Omron H3Y-4 / H3YN-4 14-Pin Miniature Timers",
     shortDescription: "Omron H3Y-4 and H3YN-4 are miniature analog timers the same size as an MY4 relay, with 14 flat pins that fit the same socket.",
     paragraphs: ["When a panel built with MY4 relays needs a time delay, the H3Y-4 can plug straight into a relay socket. This keeps the panel compact and uses the same spare sockets as the relays. The H3Y-4 is an on-delay timer with a set dial. The H3YN-4 offers several operating modes and selectable time ranges, so one model can cover different jobs in a panel. PAK Precision Tools supplies Omron timers in bulk to OEMs and panel builders in Pakistan as part of its range of industrial automation parts. Send the model, time range and coil voltage for a quote."],
     features: ["14-pin miniature plug-in", "Fits MY4 relay sockets (PYF14A / PYFZ-14)", "H3Y-4: on-delay", "H3YN-4: multi-mode, multi-range", "AC and DC supply versions"],
@@ -932,6 +957,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-h3cr-g8el": {
     metaTitle: "Omron H3CR-G8EL Star-Delta Timer | Supplier in Pakistan",
     metaDescription: "Omron H3CR-G8EL star-delta timer for 3-phase motor starting, with adjustable star time. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Omron H3CR-G8EL Star-Delta Timer",
     shortDescription: "The Omron H3CR-G8EL is a star-delta timer that controls the star run time and the changeover delay when starting a 3-phase induction motor.",
     paragraphs: ["Star-delta starting cuts the starting current of large induction motors, which is why it is used on compressors, pumps and mills. The timer decides how long the motor runs in star before it switches to delta, and inserts a short pause so the star and delta contactors are never on together. The H3CR-G8EL sets the star time on a dial and has a separate transfer time, with outputs for the star and delta contactors. It plugs into an 8-pin socket. PAK Precision Tools supplies Omron star-delta timers in bulk to panel builders and plant maintenance teams in Pakistan as part of its range of industrial automation parts. Send the supply voltage and quantity for a quote."],
     features: ["Star-delta motor starting timer", "Adjustable star time", "Star-to-delta transfer delay", "Separate star and delta outputs", "8-pin plug-in"],
@@ -940,6 +966,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-h3cr-f8": {
     metaTitle: "Omron H3CR-F8 Twin Timer | Cyclic On/Off Timer Pakistan",
     metaDescription: "Omron H3CR-F8 twin timer with separate ON and OFF time dials for repeat cycling. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Omron H3CR-F8 Twin (On/Off) Timer",
     shortDescription: "The Omron H3CR-F8 is a twin timer that switches a load on and off in a repeating cycle, with separate dials for the ON time and the OFF time.",
     paragraphs: ["Many processes need a load to run for a set time, stop, and repeat. The H3CR-F8 does this on its own, with independent ON and OFF settings, so the two times do not have to be equal. It is used for fans and misting in poultry sheds, lubrication pumps, flushing cycles and alarm flashers. It plugs into an 8-pin socket. PAK Precision Tools supplies Omron twin timers in bulk to OEMs, farms and plant maintenance teams in Pakistan as part of its range of industrial automation parts. Send the time range and quantity for a quote."],
     features: ["Twin (recycler) timer", "Separate ON and OFF time dials", "Repeating on/off cycle", "8-pin plug-in", "AC and DC supply versions"],
@@ -948,6 +975,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-h5cx-a": {
     metaTitle: "Omron H5CX-A Digital Timer 48x48 | Supplier in Pakistan",
     metaDescription: "Omron H5CX-A 48 x 48 mm digital multifunction timer with twin and repeat-cycle modes. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Omron H5CX-A Digital Multifunction Timer",
     shortDescription: "The Omron H5CX-A is a 48 x 48 mm digital timer with a clear display and many operating modes, including twin and repeat-cycle timing.",
     paragraphs: ["The H5CX is Omron's standard digital panel timer. Its display shows the set and present values, and the operating mode, time range and output type are all chosen from the front keys. Twin-timer modes make it suitable for repeating ON/OFF cycles as well as simple delays. The A version plugs into an 8-pin socket for quick replacement. PAK Precision Tools supplies Omron digital timers in bulk to OEMs and panel builders in Pakistan as part of its range of industrial automation parts. Send the model and quantity for a quote."],
     features: ["48 x 48 mm digital timer", "Multiple modes including twin and repeat cycle", "Display of set and present values", "8-pin plug-in (H5CX-A)", "Front-key setting"],
@@ -956,6 +984,7 @@ export const productContent: Record<string, ProductContent> = {
   "hugo-hugo-muller-germany-170410-sc0811pro-tense-entes-24-hour-daily-7-day-weekly": {
     metaTitle: "Weekly Programmable Timer Switch DIN-Rail | Supplier Pakistan",
     metaDescription: "Hugo Müller and Tense / Entes 24-hour and 7-day programmable timer switches for DIN rail. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Hugo Müller 170410 / SC0811pro & Tense / Entes Programmable Digital Timer Switches",
     shortDescription: "These are 24-hour and 7-day programmable digital timer switches for DIN rail, used to switch lights, signs and equipment on a daily or weekly schedule.",
     paragraphs: ["A timer switch turns loads on and off at set times of day, every day or on chosen weekdays. Street lighting, signboards, HVAC plants and telecom equipment use them so nobody has to switch them by hand. Hugo Müller (Germany) and Tense / Entes digital timer switches mount on 35 mm DIN rail, run on 230 V AC and keep their programme through power cuts with a backup battery. PAK Precision Tools supplies timer switches in bulk to electrical contractors and facility managers in Pakistan as part of its range of industrial automation parts. Send the brand, model and quantity for a quote."],
     features: ["24-hour daily and 7-day weekly programmes", "35 mm DIN-rail mounting", "230 V AC supply", "Backup battery keeps the programme", "Hugo Müller (Germany) and Tense / Entes models"],
@@ -964,6 +993,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-61f-g": {
     metaTitle: "Omron 61F-G Floatless Level Controller | Supplier Pakistan",
     metaDescription: "Omron 61F-G floatless liquid level controller with electrodes for tank and pump control. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Omron 61F-G Floatless Level Controller",
     shortDescription: "The Omron 61F-G is a floatless level controller that uses electrodes in the tank to start and stop pumps automatically, with no moving parts in the liquid.",
     paragraphs: ["Float switches stick and wear out, especially in dirty water. The 61F-G senses level through stainless electrodes that detect the conductive liquid, so there is nothing mechanical in the tank. It is wired for automatic filling or emptying of a tank and can protect a pump from running dry. Electrode holders and electrodes are fitted at the levels where the pump should start and stop. PAK Precision Tools supplies Omron level controllers, electrode holders and electrodes in bulk in Pakistan as part of its range of industrial automation parts. Send the supply voltage and quantity for a quote."],
     features: ["Floatless level control using electrodes", "Automatic fill or drain control", "Dry-run protection for pumps", "Plug-in design", "Electrode holders available"],
@@ -972,6 +1002,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-d4mc-5020": {
     metaTitle: "Omron D4MC-5020 Roller Lever Limit Switch | Supplier Pakistan",
     metaDescription: "Omron D4MC-5020 mini enclosed limit switch with adjustable roller lever, IP65, 1 NO + 1 NC. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Omron D4MC-5020 Limit Switch with Roller Lever",
     shortDescription: "The Omron D4MC-5020 is a compact enclosed limit switch with an adjustable roller lever, used to detect the position of moving machine parts.",
     paragraphs: ["Limit switches tell a machine when a part has reached a position: a door has closed, a carriage has reached its end, or a conveyor item has passed. The D4MC-5020 has a roller lever that can be adjusted in length, so it fits different cam positions. Its sealed housing is rated IP65 against dust and water spray, and it has one normally open and one normally closed contact. PAK Precision Tools supplies Omron limit switches in bulk to OEMs and maintenance teams in Pakistan as part of its range of industrial automation parts. Send the quantity for a quote."],
     features: ["Mini enclosed limit switch", "Adjustable roller lever", "IP65 sealed housing", "1 NO + 1 NC contacts", "Compact mounting"],
@@ -980,6 +1011,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-d4mc-5000": {
     metaTitle: "Omron D4MC-5000 Roller Lever Limit Switch | Supplier Pakistan",
     metaDescription: "Omron D4MC-5000 mini enclosed limit switch with roller lever, IP65, 1 NO + 1 NC. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Omron D4MC-5000 Roller Lever Limit Switch",
     shortDescription: "The Omron D4MC-5000 is a mini enclosed limit switch with a fixed roller lever, an IP65 sealed housing and one normally open and one normally closed contact.",
     paragraphs: ["A limit switch tells a machine that a moving part has reached its position, such as a carriage at the end of travel or a guard that has closed. The D4MC-5000 uses a fixed-length roller lever, which suits cams and dogs that always strike in the same place. The D4MC is a compact switch, so it fits on conveyors and packaging machines where a full-size limit switch would not. The housing is sealed to IP65 against dust and water spray. For cams that need a longer or adjustable reach, the D4MC-5020 adjustable roller lever version is also available. PAK Precision Tools supplies Omron limit switches in bulk to OEMs and plant maintenance teams in Pakistan as part of its range of industrial automation parts. Send the part number and quantity for a quote."],
     features: ["Mini enclosed limit switch", "Fixed roller lever actuator", "IP65 sealed housing", "1 NO + 1 NC contacts", "Compact mounting for tight spaces"],
@@ -988,6 +1020,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-d4mc-1020": {
     metaTitle: "Omron D4MC-1020 Roller Plunger Limit Switch | Pakistan",
     metaDescription: "Omron D4MC-1020 mini enclosed limit switch with sealed top roller plunger, IP65. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Omron D4MC-1020 Top Roller Plunger Limit Switch",
     shortDescription: "The Omron D4MC-1020 is a mini enclosed limit switch with a top roller plunger, used where a cam or moving part presses straight down on the switch.",
     paragraphs: ["Some machines need a switch that is pressed directly rather than swung by a lever. The D4MC-1020 has a roller on top of a plunger, so a sliding cam or table can run over it smoothly and operate the contacts. It shares the compact, IP65 sealed housing of the D4MC series. A pin plunger version, the D4MC-1000, is used where the actuator moves straight onto the switch without sliding. PAK Precision Tools supplies Omron D4MC limit switches in bulk to OEMs, lift companies and maintenance teams in Pakistan as part of its range of industrial automation parts. Send the part number and quantity for a quote."],
     features: ["Mini enclosed limit switch", "Top roller plunger actuator", "IP65 sealed housing", "1 NO + 1 NC contacts", "Pin plunger version (D4MC-1000) available"],
@@ -996,6 +1029,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-d4mc-3030": {
     metaTitle: "Omron D4MC-3030 Coil Spring Limit Switch | Supplier Pakistan",
     metaDescription: "Omron D4MC-3030 limit switch with flexible coil spring actuator that works from any direction, IP65. Quotes for industrial automation parts in Pakistan.",
+    h1: "Omron D4MC-3030 Coil Spring (Cat-Whisker) Limit Switch",
     shortDescription: "The Omron D4MC-3030 is a mini enclosed limit switch with a flexible coil spring actuator that operates when it is pushed from any direction.",
     paragraphs: ["On sorting lines and conveyors, products do not always arrive from the same side. The coil spring actuator on the D4MC-3030, often called a cat-whisker switch, bends in any direction and springs back, so it detects objects that a fixed lever would miss. Because the spring flexes, it also survives knocks from irregular products better than a rigid lever. The switch has the same compact, IP65 sealed housing as the rest of the D4MC series. PAK Precision Tools supplies Omron limit switches in bulk to OEMs and maintenance teams in Pakistan as part of its range of industrial automation parts. Send the quantity for a quote."],
     features: ["Flexible coil spring (cat-whisker) actuator", "Operates from any direction", "IP65 sealed housing", "1 NO + 1 NC contacts", "Compact D4MC body"],
@@ -1004,6 +1038,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-d4c-1220": {
     metaTitle: "Omron D4C-1220 Slim Sealed Limit Switch | Supplier Pakistan",
     metaDescription: "Omron D4C slim sealed limit switch for compact machines and CNC tool changers, IP67. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Omron D4C Slim Sealed Limit Switch (D4C-1220)",
     shortDescription: "The Omron D4C is a slim, sealed limit switch with a pre-wired cable, built for small machines where space is tight and coolant or washdown is present.",
     paragraphs: ["CNC tool changers and compact automated machines leave little room for a standard limit switch. The D4C has a narrow body that mounts from the side, and its pre-wired cable avoids opening the switch for wiring. The housing is sealed for wet and oily conditions, which suits machine tools where cutting fluid splashes. Several actuators are available in the series, including roller levers and roller plungers, so the right head can be chosen for each position. PAK Precision Tools supplies Omron D4C limit switches to OEMs and machine shops in Pakistan as part of its range of industrial automation parts. Send the full part number for a quote."],
     features: ["Slim side-mounting body", "Sealed housing for coolant and washdown", "Pre-wired cable", "Roller lever and roller plunger versions", "Suits tight machine spaces"],
@@ -1012,6 +1047,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-z-15gq22-b": {
     metaTitle: "Omron Z-15GQ22-B Basic Switch 15A | Supplier in Pakistan",
     metaDescription: "Omron Z-15GQ22-B general-purpose basic switch, 15 A 250 VAC, with panel-mount roller plunger. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Omron Z-15GQ22-B Basic Switch with Panel-Mount Roller Plunger",
     shortDescription: "The Omron Z-15GQ22-B is a Z series general-purpose basic switch rated 15 A at 250 VAC, with a panel-mount roller plunger actuator.",
     paragraphs: ["The Omron Z series is the standard heavy-duty microswitch used inside machines for position and safety interlocks. Its snap-action contacts switch cleanly and are rated up to 15 A, so it can often switch a load directly. The Z-15GQ22-B has a roller plunger that mounts through a panel, so a cam or door can press it from outside the switch box. It is a common replacement part on bagging machines, autoclaves and textile winders. PAK Precision Tools supplies Omron Z series switches in bulk to OEMs and maintenance teams in Pakistan as part of its range of industrial automation parts. Send the part number and quantity for a quote."],
     features: ["Z series basic (micro) switch", "15 A at 250 VAC rating", "Panel-mount roller plunger", "Snap-action SPDT contacts", "Long mechanical life"],
@@ -1020,6 +1056,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-v-15-1a5-pin": {
     metaTitle: "Omron V-15-1A5 Microswitch 15A | Supplier in Pakistan",
     metaDescription: "Omron V-15-1A5 miniature snap-action microswitch, 15 A 250 VAC, pin plunger, quick-connect terminals. Quotes for industrial automation parts in Pakistan.",
+    h1: "Omron V-15-1A5 Miniature Snap-Action Microswitch (Pin Plunger)",
     shortDescription: "The Omron V-15-1A5 is a miniature V-type microswitch rated 15 A at 250 VAC, with a pin plunger and three 6.3 mm quick-connect terminals (COM, NO, NC).",
     paragraphs: ["The V-type microswitch is one of the most replaced parts in machines and appliances, because it is used everywhere for door, position and safety sensing. The V-15-1A5 is the 15 A version with a pin plunger. Its three quick-connect terminals let a technician swap it in seconds without soldering. Lever and roller lever versions of the V series fit the same mounting holes when a different actuator is needed. PAK Precision Tools supplies Omron microswitches in bulk to OEMs and maintenance teams in Pakistan as part of its range of industrial automation parts. Send the part number and quantity for a quote."],
     features: ["Miniature V-type snap-action switch", "15 A at 250 VAC rating", "Pin plunger actuator", "COM, NO and NC quick-connect terminals (6.3 mm)", "Lever versions in the same footprint"],
@@ -1028,6 +1065,7 @@ export const productContent: Record<string, ProductContent> = {
   "heavy-duty-heavy-duty-aluminum-foot-switches-pull-cord-emergency-limit-switches-": {
     metaTitle: "Industrial Foot Switch & Pull-Cord Emergency Switch | Pakistan",
     metaDescription: "Cast aluminium guarded foot switches and conveyor pull-cord emergency stop switches. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Heavy-Duty Aluminium Foot Switches & Pull-Cord Emergency Switches",
     shortDescription: "Cast aluminium foot switches with a protective guard for machine operation, and pull-cord emergency switches that stop a conveyor from any point along its length.",
     paragraphs: ["Presses and stamping machines are often operated by foot so the operator's hands stay free. A guarded foot switch has a cover over the pedal, which helps prevent the machine from starting if something falls on it. Long conveyors in cement, mining and bulk handling need an emergency stop that can be reached anywhere along the belt. A pull-cord switch is mounted at the conveyor and connected to a steel rope; pulling the rope at any point trips the switch and stops the conveyor. PAK Precision Tools supplies foot switches and pull-cord switches (Moujen and Auspicious models) to plants and OEMs in Pakistan as part of its range of industrial automation parts. Send the type and quantity for a quote."],
     features: ["Cast aluminium housings", "Guarded foot pedal", "Pull-cord switch for conveyor emergency stop", "Rope can be pulled from any point", "For heavy industrial duty"],
@@ -1044,6 +1082,7 @@ export const productContent: Record<string, ProductContent> = {
   "schneider-xb4bw33b5-24v": {
     metaTitle: "Schneider XB4BW33B5 Illuminated Push Button 24V | Pakistan",
     metaDescription: "Schneider Harmony XB4BW33B5 22 mm illuminated push button, LED 24 V, 1 NO + 1 NC. Quotes from a Schneider Electric supplier in Pakistan.",
+    h1: "Schneider Harmony XB4BW33B5 22 mm Illuminated Push Button (24 V)",
     shortDescription: "The Schneider XB4BW33B5 is a 22 mm illuminated flush push button with a 24 V LED and 1 NO + 1 NC contacts, combining a button and a status light in one hole.",
     paragraphs: ["An illuminated push button saves panel space by using one 22 mm hole for both the button and its indicator. For example, a start button can light up while the motor is running. The XB4BW33B5 is the green version with an integral 24 V LED, which suits PLC-controlled panels. Red, yellow and blue versions are available in the same series, as are 230 V lamp versions. PAK Precision Tools is a Schneider Electric supplier in Pakistan for electrical contractors, OEMs and panel builders. Send the part numbers and quantities for a quote."],
     features: ["22 mm illuminated flush push button", "Integral LED, 24 V", "1 NO + 1 NC contacts", "Metal bezel", "Red, yellow and blue versions available"],
@@ -1052,6 +1091,7 @@ export const productContent: Record<string, ProductContent> = {
   "schneider-xb4bs8442-metal": {
     metaTitle: "Schneider XB4BS8442 Emergency Stop Button 40mm | Pakistan",
     metaDescription: "Schneider Harmony XB4BS8442 22 mm emergency stop with 40 mm red mushroom head, turn to release. Quotes from a Schneider Electric supplier in Pakistan.",
+    h1: "Schneider Harmony XB4BS8442 Emergency Stop Push Button (40 mm Head)",
     shortDescription: "The Schneider XB4BS8442 is a 22 mm emergency stop push button with a 40 mm red mushroom head and turn-to-release latching, in a metal body.",
     paragraphs: ["Every machine needs an emergency stop that any person can hit quickly. The XB4BS8442 has a large red mushroom head that latches when pressed and stays down until it is turned to release, so the machine cannot restart by accident. Its normally closed contact opens when the button is pressed, which is the safe wiring practice for emergency stop circuits. Key-release versions are available in the same series where only trained staff should reset the stop. PAK Precision Tools is a Schneider Electric supplier in Pakistan for OEMs and plants upgrading machine safety for audits. Send the part number and quantity for a quote."],
     features: ["22 mm mounting, 40 mm red mushroom head", "Turn-to-release latching", "Normally closed contact", "Metal body", "Key-release versions available"],
@@ -1060,6 +1100,7 @@ export const productContent: Record<string, ProductContent> = {
   "schneider-xb4bd21-2-pos-xb4bd33-3-pos": {
     metaTitle: "Schneider XB4BD21 / XB4BD33 Selector Switch 22mm | Pakistan",
     metaDescription: "Schneider Harmony XB4BD21 2-position and XB4BD33 3-position 22 mm selector switches. Quotes from a Schneider Electric supplier in Pakistan.",
+    h1: "Schneider Harmony XB4BD21 (2-Position) / XB4BD33 (3-Position) Selector Switches",
     shortDescription: "Schneider XB4BD21 and XB4BD33 are 22 mm metal selector switches with a handle: XB4BD21 has 2 stay-put positions and XB4BD33 has 3 stay-put positions.",
     paragraphs: ["Selector switches let an operator choose a mode, such as ON/OFF or HAND/OFF/AUTO on a pump panel. The XB4BD21 is the 2-position version and the XB4BD33 is the 3-position version, both with stay-put positions. They use the same 22 mm Harmony XB4 metal body as Schneider's push buttons, so panels stay uniform. Spring-return and key-operated selectors are available in the range for other duties. PAK Precision Tools is a Schneider Electric supplier in Pakistan for panel builders, pump suppliers and maintenance teams. Send the part numbers and quantities for a quote."],
     features: ["22 mm metal selector switch with handle", "XB4BD21: 2 positions, stay-put", "XB4BD33: 3 positions, stay-put", "Spring-return and key versions available", "Extra contact blocks can be added"],
@@ -1068,6 +1109,7 @@ export const productContent: Record<string, ProductContent> = {
   "schneider-xb4bk123b5-24v": {
     metaTitle: "Schneider XB4BK123B5 Illuminated Selector Switch 24V | Pakistan",
     metaDescription: "Schneider Harmony XB4BK123B5 22 mm illuminated selector switch, LED 24 V, 1 NO + 1 NC. Quotes from a Schneider Electric supplier in Pakistan.",
+    h1: "Schneider Harmony XB4BK123B5 22 mm Illuminated Selector Switch (24 V)",
     shortDescription: "The Schneider XB4BK123B5 is a 22 mm illuminated selector switch with a 24 V LED in the handle, so the operator can see the selected state at a glance.",
     paragraphs: ["An illuminated selector combines a selector switch and an indicator light in one 22 mm hole. When the handle is turned on, the LED in the handle lights, showing the circuit state without a separate pilot light. The XB4BK123B5 is the green, 24 V version with 1 NO + 1 NC contacts, which suits PLC panels and imported machines. Other colours, positions and voltages are available in the same range. PAK Precision Tools is a Schneider Electric supplier in Pakistan for panel builders and OEMs. Send the part numbers and quantities for a quote."],
     features: ["22 mm illuminated selector switch", "LED in handle, 24 V", "1 NO + 1 NC contacts", "Metal body", "Other colours and voltages available"],
@@ -1076,6 +1118,7 @@ export const productContent: Record<string, ProductContent> = {
   "omron-a165s-a16-series": {
     metaTitle: "Omron A16 / A165S 16mm Push Button & Selector | Pakistan",
     metaDescription: "Omron A16 series 16 mm push buttons and A165S selector switches for compact panels. Bulk quotes for industrial automation parts in Pakistan.",
+    h1: "Omron A16 Series 16 mm Push Buttons & A165S Selector Switches",
     shortDescription: "The Omron A16 series is a range of 16 mm push buttons, indicators and selector switches (A165S) for compact control panels and operator consoles.",
     paragraphs: ["Where panel space is limited, 16 mm controls fit more functions than standard 22 mm buttons. The Omron A16 series covers push buttons, illuminated buttons and indicators in a 16 mm mounting hole. A165S selector switches are available in 2- and 3-position versions. Contact arrangements up to 2 NO + 2 NC are available, depending on the model, so the same family covers simple and more complex circuits. PAK Precision Tools supplies Omron A16 controls to OEMs, lab equipment makers and panel builders in Pakistan as part of its range of industrial automation parts. Send the part numbers for a quote."],
     features: ["16 mm mounting hole", "Push buttons, illuminated buttons and indicators", "A165S 2- and 3-position selectors", "Up to 2 NO + 2 NC contacts", "Compact for crowded panels"],
@@ -1084,6 +1127,7 @@ export const productContent: Record<string, ProductContent> = {
   "schneider-xb4bvb4": {
     metaTitle: "Schneider XB4BVB4 LED Pilot Light 22mm | Supplier Pakistan",
     metaDescription: "Schneider Harmony XB4BVB4 22 mm LED pilot light (red, 24 V) for panel indication. Quotes from a Schneider Electric supplier in Pakistan.",
+    h1: "Schneider Harmony XB4BVB4 22 mm LED Pilot Light",
     shortDescription: "The Schneider XB4BVB4 is a 22 mm monolithic LED pilot light in the Harmony XB4 metal range, used to show run, fault and phase status on panels.",
     paragraphs: ["Pilot lights show at a glance whether a supply is on, a motor is running or a fault has tripped. On distribution boards, red, yellow and blue lights are often used to show the three phases. The XB4BVB4 is the red 24 V version with an integral LED that lasts much longer than a filament lamp. Green, yellow and blue versions, and 230 V versions for direct mains indication, are available in the same series. PAK Precision Tools is a Schneider Electric supplier in Pakistan for panel builders and electrical contractors. Send the colours, voltages and quantities for a quote."],
     features: ["22 mm metal pilot light", "Integral LED, long life", "XB4BVB4: red, 24 V", "Other colours available", "230 V versions in the range"],
@@ -1092,6 +1136,7 @@ export const productContent: Record<string, ProductContent> = {
   "schneider-xvr12b04": {
     metaTitle: "Schneider XVR12B04 LED Beacon Light | Supplier in Pakistan",
     metaDescription: "Schneider Harmony XVR LED beacons such as XVR12B04 for machine and crane warnings. Quotes from a Schneider Electric supplier in Pakistan.",
+    h1: "Schneider Harmony XVR12B04 LED Warning Beacon",
     shortDescription: "The Schneider XVR12B04 is a Harmony XVR LED beacon that gives a bright visual warning on machines, cranes and production lines.",
     paragraphs: ["A beacon warns people from a distance that a machine is running, a crane is moving or a fault has occurred. LED beacons use little power and last much longer than bulb beacons, which cuts maintenance on hard-to-reach mounts. The Harmony XVR range includes steady, flashing and rotating-effect versions in several colours, and models for low-voltage control and mains supply, so the right one can be matched to each panel. PAK Precision Tools is a Schneider Electric supplier in Pakistan for OEMs, crane builders and plants. Send the part number, colour and supply voltage for a quote."],
     features: ["Harmony XVR LED beacon", "Steady, flashing and rotating-effect versions", "Several colours", "Low-voltage and mains versions", "Long LED life"],
@@ -1108,6 +1153,7 @@ export const productContent: Record<string, ProductContent> = {
   "merz-germany-p1-m1-pce-merz-32a100a-changeover": {
     metaTitle: "Merz Changeover Switch 32A–100A & Cam Switches | Pakistan",
     metaDescription: "Merz P1 / M1 rotary cam switches and ON-OFF-ON changeover switches for grid, generator and solar. Quotes for industrial automation parts in Pakistan.",
+    h1: "Merz P1 / M1 Rotary Cam Switches & 32 A to 100 A Changeover Switches",
     shortDescription: "Merz rotary cam switches for multi-step control, and ON-OFF-ON changeover switches for switching a load between two power sources, from 32 A to 100 A.",
     paragraphs: ["Many Pakistani sites run on two or three power sources: the grid (K-Electric or WAPDA), a diesel generator and solar inverters. A manual changeover switch connects the load to one source at a time, with an OFF position in between so two sources are never connected together. Merz P1 and M1 cam switches are also used for multi-step switching, such as selecting between several circuits or motor steps. Changeover switches come in current ratings from 32 A to 100 A to suit the load. PAK Precision Tools supplies Merz changeover and cam switches to panel builders, solar installers and facility managers in Pakistan as part of its range of industrial automation parts. Send the current rating, number of poles and quantity for a quote."],
     features: ["ON-OFF-ON changeover between two sources", "32 A to 100 A ratings", "Multi-step rotary cam switches (P1 / M1)", "OFF position between sources", "Panel or enclosure mounting"],
@@ -1124,6 +1170,7 @@ export const productContent: Record<string, ProductContent> = {
   "ter-ter-tecno-elettrica-ravasi-italy-2-4-6-8-button-multi-speed-hoist-crane-pend": {
     metaTitle: "TER Crane Pendant Control Station 2–8 Button | Pakistan",
     metaDescription: "TER (Italy) 2, 4, 6 and 8-button hoist and crane pendant stations, single and two-speed with emergency stop. Quotes for industrial automation parts in Pakistan.",
+    h1: "TER (Italy) 2/4/6/8-Button Hoist & Crane Pendant Control Stations",
     shortDescription: "TER pendant control stations from Italy for hoists and overhead cranes, with 2, 4, 6 or 8 buttons, single or two-speed operation and an emergency stop.",
     paragraphs: ["The pendant is the hand-held control that a crane operator uses to lift, lower and travel the load. TER (Tecno Elettrica Ravasi) pendants are built for this duty, with strong housings and buttons that are easy to feel through gloves. The number of buttons depends on the crane's movements: 2 buttons for up and down, and 4 to 8 buttons for trolley and bridge travel. Two-speed buttons give a slow first step for careful positioning, and an emergency stop is included for safety. PAK Precision Tools supplies TER pendant stations to crane builders, steel mills and warehouses in Pakistan as part of its range of industrial automation parts. Send the number of buttons, speeds and quantity for a quote."],
     features: ["2, 4, 6 and 8-button versions", "Single or two-speed buttons", "Emergency stop included", "Rugged housing for crane duty", "Made by TER, Italy"],
