@@ -1,4 +1,5 @@
 import { canonicalCategorySlug, categories } from "@/data/categories";
+import { productRedirects } from "@/data/product-redirects";
 import { fetchRemoteBrands, fetchRemoteProducts } from "./remote-catalog";
 import type { Brand, Category, Product } from "./types";
 
@@ -247,9 +248,9 @@ export function parseFilters(
   return f;
 }
 
-/** Published products from the Laravel dashboard. */
+/** Published products from the Laravel dashboard, without duplicate rows that redirect to another product page. */
 export async function catalogProducts(): Promise<Product[]> {
-  return fetchRemoteProducts();
+  return (await fetchRemoteProducts()).filter((p) => !productRedirects[p.slug]);
 }
 
 export async function catalogProduct(slug: string): Promise<Product | undefined> {
