@@ -136,17 +136,12 @@ export default async function CategoryPage({ params, searchParams }: Props) {
           <details className="group mt-6">
             <summary
               className={cn(
-                buttonVariants({ variant: "outline" }),
+                buttonVariants(),
                 "cursor-pointer list-none marker:hidden [&::-webkit-details-marker]:hidden",
               )}
             >
               <span className="group-open:hidden">Read more about {category.name}</span>
               <span className="hidden group-open:inline">Show less</span>
-              <ChevronRightIcon
-                width={16}
-                height={16}
-                className="rotate-90 text-primary transition-transform group-open:-rotate-90"
-              />
             </summary>
             <div className="mt-8 space-y-10">
               <section>
