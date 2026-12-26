@@ -4,7 +4,8 @@ import { notFound } from "next/navigation";
 import { CatalogView } from "@/components/catalog/CatalogView";
 import { SourcingCta } from "@/components/catalog/SourcingCta";
 import { ChevronRightIcon } from "@/components/icons";
-import { Breadcrumbs, Container, PageHeader } from "@/components/shared";
+import { Breadcrumbs, Container, PageHeader, cn } from "@/components/shared";
+import { buttonVariants } from "@/components/ui/button";
 import { categoryContent } from "@/data/category-content";
 import {
   categories,
@@ -132,16 +133,22 @@ export default async function CategoryPage({ params, searchParams }: Props) {
           <h2 className="text-2xl font-bold tracking-tight">{content.supplier.heading}</h2>
           <p className="mt-3 max-w-4xl text-muted-foreground">{content.supplier.body}</p>
 
-          <details className="group mt-8 rounded-xl border border-border bg-card">
-            <summary className="flex cursor-pointer list-none items-center gap-2 px-5 py-4 font-semibold marker:hidden sm:px-6 [&::-webkit-details-marker]:hidden">
+          <details className="group mt-6">
+            <summary
+              className={cn(
+                buttonVariants({ variant: "outline" }),
+                "cursor-pointer list-none marker:hidden [&::-webkit-details-marker]:hidden",
+              )}
+            >
+              <span className="group-open:hidden">Read more about {category.name}</span>
+              <span className="hidden group-open:inline">Show less</span>
               <ChevronRightIcon
-                width={18}
-                height={18}
-                className="shrink-0 text-primary transition-transform group-open:rotate-90"
+                width={16}
+                height={16}
+                className="rotate-90 text-primary transition-transform group-open:-rotate-90"
               />
-              Read more about {category.name}
             </summary>
-            <div className="space-y-10 border-t border-border px-5 py-6 sm:px-6">
+            <div className="mt-8 space-y-10">
               <section>
                 <h2 className="text-xl font-bold tracking-tight">{content.guide.heading}</h2>
                 <div className="mt-4 gap-x-10 lg:columns-2">
