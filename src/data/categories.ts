@@ -14,6 +14,24 @@ export const categories: Category[] = [
       "Multimeters, clamp meters, insulation testers, thermal imagers and oscilloscopes for electrical maintenance.",
   },
   {
+    slug: "insulation-resistance-testers",
+    name: "Insulation Resistance Testers",
+    parent: "electrical-test-and-measurement",
+    description: "Megger, Fluke, AEMC and UNI-T insulation testers from 1 kV to 5 kV for motors, cables and transformers.",
+  },
+  {
+    slug: "thermal-imaging-cameras",
+    name: "Thermal Imaging Cameras",
+    parent: "electrical-test-and-measurement",
+    description: "Handheld infrared cameras from Testo, FLIR and UNI-T for electrical and mechanical inspection.",
+  },
+  {
+    slug: "power-quality-analyzers",
+    name: "Power Quality Analyzers",
+    parent: "electrical-test-and-measurement",
+    description: "Three-phase energy loggers and power and harmonics meters for load studies and fault finding.",
+  },
+  {
     slug: "process-instrumentation",
     name: "Process Instrumentation",
     description: "Pressure gauges, transmitters, flow meters and level instruments for process plants.",
@@ -38,6 +56,11 @@ export const categories: Category[] = [
     slug: "pressure-and-temperature-calibrators",
     name: "Pressure & Temperature Calibrators",
     description: "Handheld pressure calibrators, loop calibrators and dry-block calibrators for field and lab use.",
+  },
+  {
+    slug: "precision-measuring-tools",
+    name: "Precision Measuring Tools",
+    description: "Mitutoyo calipers, micrometers, dial indicators and bore gauges for machine shops and QC.",
   },
   {
     slug: "rf-microwave-and-lab-electronics",
@@ -75,6 +98,8 @@ for (const category of categories) {
   slugLookup.set(normalizeKey(category.name), category.slug);
 }
 for (const [legacy, canonical] of Object.entries(categoryAliases)) slugLookup.set(legacy, canonical);
+
+export const isCategorySlug = (value: string) => categories.some((c) => c.slug === value);
 
 /**
  * Dashboard rows and older links still carry the pre-migration slugs, so every

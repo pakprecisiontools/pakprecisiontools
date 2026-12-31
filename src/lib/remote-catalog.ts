@@ -1,4 +1,6 @@
-import { canonicalCategorySlug } from "@/data/categories";
+import { canonicalCategorySlug, isCategorySlug } from "@/data/categories";
+import { brandLabels } from "@/data/brand-names";
+import { brandCategories, productOverrides } from "@/data/product-overrides";
 import { inboxSiteKey, inboxUrl } from "./dashboard";
 import type { Brand, Product } from "./types";
 
@@ -6,12 +8,35 @@ function catalogUrl(kind: "products" | "brands" = "products"): string {
   return inboxUrl().replace(/\/submissions\/?$/, `/catalog/${kind}`);
 }
 
+/**
+ * Dashboard rows that are not product specifications: bookkeeping, plus "Applications",
+ * which holds internal sales notes (product pages show the copy's own applications).
+ */
+const internalSpecs = new Set(["supply status", "source category", "applications"]);
+
+/** The dashboard importer files anything it doesn't recognise under this category. */
+const IMPORT_FALLBACK = "industrial-automation-and-motor-protection";
+
+/**
+ * Category slug for a dashboard row. Rows that fell back to the importer's default
+ * still name their real category in the "Source category" spec, so that wins.
+ */
+function productCategory(row: Product, brand: string): string {
+  const fixed = productOverrides[row.slug]?.category ?? brandCategories[brand];
+  if (fixed) return fixed;
+  const stored = canonicalCategorySlug(row.category || "");
+  const source = row.specs?.["Source category"];
+  if (stored !== IMPORT_FALLBACK || typeof source !== "string") return stored;
+  const named = canonicalCategorySlug(source);
+  return isCategorySlug(named) ? named : stored;
+}
+
 function publicSpecs(specs: unknown): Record<string, string> {
   if (!specs || typeof specs !== "object" || Array.isArray(specs)) return {};
   return Object.fromEntries(
     Object.entries(specs).filter(
       (entry): entry is [string, string] =>
-        entry[0].trim().toLowerCase() !== "supply status" && typeof entry[1] === "string",
+        !internalSpecs.has(entry[0].trim().toLowerCase()) && typeof entry[1] === "string",
     ),
   );
 }
@@ -35,18 +60,22 @@ export async function fetchRemoteProducts(): Promise<Product[]> {
     if (!res.ok) return [];
     const body = (await res.json()) as { products?: unknown };
     if (!Array.isArray(body.products)) return [];
-    return body.products.filter(isProduct).map((row) => ({
-      slug: row.slug,
-      name: row.name,
-      sku: row.sku || "",
-      mpn: row.mpn || "",
-      brand: row.brand || "",
-      category: canonicalCategorySlug(row.category || ""),
-      description: row.description || "",
-      specs: publicSpecs(row.specs),
-      images: Array.isArray(row.images) ? row.images.filter((src): src is string => typeof src === "string") : [],
-      datasheets: Array.isArray(row.datasheets) ? row.datasheets : [],
-    }));
+    return body.products.filter(isProduct).map((row) => {
+      const override = productOverrides[row.slug];
+      const brand = override?.brand ?? (row.brand || "");
+      return {
+        slug: row.slug,
+        name: row.name,
+        sku: row.sku || "",
+        mpn: override?.mpn ?? (row.mpn || ""),
+        brand,
+        category: productCategory(row, brand),
+        description: row.description || "",
+        specs: publicSpecs(row.specs),
+        images: Array.isArray(row.images) ? row.images.filter((src): src is string => typeof src === "string") : [],
+        datasheets: Array.isArray(row.datasheets) ? row.datasheets : [],
+      };
+    });
   } catch {
     return [];
   }
@@ -73,7 +102,7 @@ export async function fetchRemoteBrands(): Promise<Brand[]> {
     if (!Array.isArray(body.brands)) return [];
     return body.brands.filter(isBrand).map((row) => ({
       slug: row.slug,
-      name: row.name,
+      name: brandLabels[row.slug] ?? row.name,
       logo: row.logo || undefined,
       description: row.description || undefined,
     }));

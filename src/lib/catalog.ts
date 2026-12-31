@@ -1,4 +1,5 @@
 import { canonicalCategorySlug, categories } from "@/data/categories";
+import { brandLabels } from "@/data/brand-names";
 import { productRedirects } from "@/data/product-redirects";
 import { fetchRemoteBrands, fetchRemoteProducts } from "./remote-catalog";
 import type { Brand, Category, Product } from "./types";
@@ -14,6 +15,7 @@ const categoryMap = new Map(categories.map((c) => [c.slug, c]));
 export const getCategory = (slug: string): Category | undefined =>
   categoryMap.get(canonicalCategorySlug(slug));
 export const brandName = (slug: string) =>
+  brandLabels[slug] ??
   slug
     .split(/[-\s]+/)
     .filter(Boolean)
@@ -68,14 +70,9 @@ export type NavGroup = {
   children: { href: string; label: string }[];
 };
 
-/** Categories that products are filed under (no further children). */
-function leafCategories(slug: string): Category[] {
-  const children = childCategories(slug);
-  if (children.length === 0) {
-    const self = categoryMap.get(slug);
-    return self ? [self] : [];
-  }
-  return children.flatMap((child) => leafCategories(child.slug));
+/** The category followed by its subcategories. Products can be filed under any of them. */
+function navCategories(slug: string): Category[] {
+  return descendantSlugs(slug).flatMap((s) => categoryMap.get(s) ?? []);
 }
 
 /** Top-level categories, each with the product subcategories beneath it. */
@@ -83,7 +80,7 @@ export function categoryNav(): NavGroup[] {
   return topCategories().map((top) => ({
     href: categoryHref(top.slug),
     label: top.name,
-    children: leafCategories(top.slug).map((leaf) => ({
+    children: navCategories(top.slug).map((leaf) => ({
       href: categoryHref(leaf.slug),
       label: leaf.name,
     })),
@@ -97,7 +94,7 @@ export function categoryNav(): NavGroup[] {
 export function subcategoryNav(): { href: string; label: string }[] {
   const groups = topCategories().map((top) => ({
     slug: top.slug,
-    leaves: leafCategories(top.slug),
+    leaves: navCategories(top.slug),
   }));
   const counts = new Map<string, number>();
   for (const category of categories) counts.set(category.name, (counts.get(category.name) ?? 0) + 1);
@@ -223,7 +220,7 @@ export function buildFacets(base: Product[], f: Filters): Facets {
       .sort((a, b) => a.label.localeCompare(b.label));
 
   return {
-    brands: options(new Set(base.map((p) => p.brand)), brandCounts, brandName),
+    brands: options(new Set(base.map((p) => p.brand).filter(Boolean)), brandCounts, brandName),
     categories: options(
       new Set(base.map((p) => p.category)),
       catCounts,
@@ -257,9 +254,18 @@ export async function catalogProduct(slug: string): Promise<Product | undefined>
   return (await catalogProducts()).find((p) => p.slug === slug);
 }
 
-/** Brands for directory pages — from the Laravel dashboard API only. */
+/**
+ * Brands for directory pages. The dashboard's brand list misses some brands that have
+ * published products (UNI-T, Mitutoyo…), so those are added to give every product's
+ * brand link a page.
+ */
 export async function catalogBrands(): Promise<Brand[]> {
-  return [...(await fetchRemoteBrands())].sort((a, b) => a.name.localeCompare(b.name));
+  const [listed, items] = await Promise.all([fetchRemoteBrands(), catalogProducts()]);
+  const bySlug = new Map(listed.map((b) => [b.slug, b]));
+  for (const { brand } of items) {
+    if (brand && !bySlug.has(brand)) bySlug.set(brand, { slug: brand, name: brandName(brand) });
+  }
+  return [...bySlug.values()].sort((a, b) => a.name.localeCompare(b.name));
 }
 
 export async function resolveBrand(slug: string): Promise<Brand | undefined> {

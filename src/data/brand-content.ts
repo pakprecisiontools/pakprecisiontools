@@ -1071,4 +1071,1057 @@ export const brandContent: Record<string, BrandContent> = {
       { q: "Do you supply Tektronix probes?", a: "Yes. Send the probe model or the oscilloscope it is for." },
     ],
   },
+  "extech": {
+    metaTitle: "Extech Instruments in Pakistan | Clamp Meters, Borescopes & More",
+    metaDescription: "Extech clamp meters, multimeter kits, borescopes and moisture meters in Pakistan. Quotes by model, GST invoices, PO and LC accepted.",
+    h1: "Extech Test Instruments in Pakistan",
+    intro: "PAK Precision Tools supplies Extech test and inspection instruments to maintenance teams, electricians and HVAC contractors. Browse the Extech range below or send the model you need for a quote.",
+    about: { heading: "About Extech", body: "Extech Instruments is an American test equipment brand, now part of Teledyne FLIR. Its clamp meters, multimeters, borescopes and moisture meters are popular with maintenance teams who want dependable tools at a practical price." },
+    products: {
+      heading: "Extech products we supply",
+      items: [
+        { label: "Clamp meters", text: "Extech EX830 1000 A true RMS clamp meter with a built-in IR thermometer." },
+        { label: "Multimeter kits", text: "Extech MN16-KIT digital multimeter test kit for basic electrical work." },
+        { label: "Borescopes", text: "Extech BR200 wireless video borescope and BR90 compact borescope for inspecting pipes, engines and machinery." },
+        { label: "Moisture meters", text: "Extech MO290 pinless moisture psychrometer with IR thermometer for building and HVAC checks." },
+      ],
+    },
+    links: [
+      { label: "Extech EX830", href: "/products/extech-ex830" },
+      { label: "Extech MN16-KIT", href: "/products/extech-mn16-kit" },
+      { label: "Extech BR200", href: "/products/extech-br200" },
+      { label: "Extech BR90", href: "/products/extech-br90" },
+      { label: "Extech MO290", href: "/products/extech-mo290" },
+    ],
+    industries: { heading: "Industries we supply", body: "Extech products from PAK Precision Tools are used in electrical maintenance, HVAC contractors, building services, automotive workshops and plant maintenance teams." },
+    whyBuy: {
+      heading: "Why buy Extech from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Extech FAQs",
+    faqs: [
+      { q: "Do you supply Extech meters in bulk?", a: "Yes. We quote bulk orders for maintenance teams and contractors, with GST invoices." },
+      { q: "Can you supply Extech models not listed here?", a: "Yes. Send the Extech model number and we will import it to order." },
+      { q: "Do you issue GST invoices for Extech orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "keithley": {
+    metaTitle: "Keithley SourceMeter SMUs in Pakistan | 2450, 2461, 2600B",
+    metaDescription: "Keithley 2450, 2461 and 2600B SourceMeter SMUs and the 2281S battery simulator in Pakistan. Quotes by model, GST invoices, PO and LC.",
+    h1: "Keithley Source Measure Units in Pakistan",
+    intro: "PAK Precision Tools supplies Keithley SourceMeter instruments and precision power supplies to universities, R&D labs and electronics manufacturers. Browse the range below or send the model you need.",
+    about: { heading: "About Keithley", body: "Keithley is an American maker of precision electrical measurement instruments, now part of Tektronix. Its SourceMeter SMUs combine a precision source and a meter in one instrument, which makes them a standard tool for semiconductor, materials and component testing." },
+    products: {
+      heading: "Keithley products we supply",
+      items: [
+        { label: "SourceMeter SMUs", text: "Keithley 2450 touchscreen SMU, 2461 high-current SMU and 2600B series SMUs." },
+        { label: "Battery simulators and supplies", text: "Keithley 2281S battery simulator and precision DC supply." },
+        { label: "Other Keithley instruments", text: "Digital multimeters, electrometers and test leads, quoted by model." },
+      ],
+    },
+    links: [
+      { label: "Keithley 2450", href: "/products/keithley-2450" },
+      { label: "Keithley 2461", href: "/products/keithley-2461" },
+      { label: "Keithley 2600B", href: "/products/keithley-2600b" },
+      { label: "Keithley 2281S", href: "/products/keithley-2281" },
+    ],
+    industries: { heading: "Industries we supply", body: "Keithley products from PAK Precision Tools are used in universities and research labs, semiconductor and electronics R&D, battery development and component manufacturers." },
+    whyBuy: {
+      heading: "Why buy Keithley from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Keithley FAQs",
+    faqs: [
+      { q: "Which Keithley SMU should I choose?", a: "The 2450 suits most general lab work. Choose the 2461 for higher current, or a 2600B model for multi-channel or high-speed test systems." },
+      { q: "Do you supply Keithley to universities?", a: "Yes. We quote labs and universities, including tender and PO-based purchases." },
+      { q: "Do you issue GST invoices for Keithley orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "adash": {
+    metaTitle: "Adash Vibration Analyzers in Pakistan | A4300 VA3, A4900 Vibrio",
+    metaDescription: "Adash A4300 VA3 vibration analyzers and A4900 Vibrio meters, including ATEX versions, in Pakistan. Quotes by model, GST invoices, PO and LC.",
+    h1: "Adash Vibration Analyzers in Pakistan",
+    intro: "PAK Precision Tools supplies Adash vibration meters and analyzers for condition monitoring and predictive maintenance. Browse the range below or send your requirement for a quote.",
+    about: { heading: "About Adash", body: "Adash is a Czech company that specialises in vibration diagnostics. Its handheld meters and analyzers are used by maintenance teams to find bearing faults, imbalance and misalignment on motors, pumps and fans before they fail." },
+    products: {
+      heading: "Adash products we supply",
+      items: [
+        { label: "Vibration analyzers", text: "Adash A4300 VA3 three-channel vibration analyzer and data collector." },
+        { label: "Vibration meters", text: "Adash A4900 Vibrio meters, including the intrinsically safe ATEX version for hazardous areas." },
+        { label: "Accessories", text: "Accelerometers, magnetic bases, cables and software, quoted by part number." },
+      ],
+    },
+    links: [
+      { label: "Adash A4300 VA3", href: "/products/adash-a4300" },
+      { label: "Adash A4900 Vibrio", href: "/products/adash-a4900" },
+    ],
+    industries: { heading: "Industries we supply", body: "Adash products from PAK Precision Tools are used in power plants, refineries, cement, fertilizer, textile mills, sugar mills and maintenance contractors." },
+    whyBuy: {
+      heading: "Why buy Adash from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Adash FAQs",
+    faqs: [
+      { q: "Do you supply ATEX vibration meters?", a: "Yes. The Adash A4900 Vibrio is available in an intrinsically safe version for hazardous areas." },
+      { q: "Can you supply spare accelerometers and cables?", a: "Yes. Send the instrument model and the part numbers you need." },
+      { q: "Do you issue GST invoices for Adash orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "alicat-scientific": {
+    metaTitle: "Alicat Mass Flow Controllers in Pakistan | MC, MCR & ISMC",
+    metaDescription: "Alicat Scientific MC and MCR mass flow controllers and intrinsically safe ISMC controllers in Pakistan. Quotes by model and gas, GST invoices.",
+    h1: "Alicat Mass Flow Controllers in Pakistan",
+    intro: "PAK Precision Tools supplies Alicat Scientific mass flow meters and controllers to labs, gas systems and process plants. Browse the range below or send your gas, flow range and connections for a quote.",
+    about: { heading: "About Alicat Scientific", body: "Alicat Scientific is an American maker of mass flow and pressure instruments based in Arizona. Its controllers are known for fast response and for storing many gas calibrations in one device, so one unit can be used with different gases." },
+    products: {
+      heading: "Alicat Scientific products we supply",
+      items: [
+        { label: "Mass flow controllers", text: "Alicat MC series for low flows and MCR series for high flows." },
+        { label: "Hazardous area controllers", text: "Alicat ISMC intrinsically safe mass flow controllers." },
+        { label: "Other Alicat instruments", text: "Mass flow meters, pressure controllers and accessories, quoted by model." },
+      ],
+    },
+    links: [
+      { label: "Alicat MC / MCR", href: "/products/alicat-mc-mcr" },
+      { label: "Alicat ISMC", href: "/products/alicat-ismc" },
+    ],
+    industries: { heading: "Industries we supply", body: "Alicat Scientific products from PAK Precision Tools are used in research labs, gas blending, semiconductor and electronics, fuel cell testing, pharma and process plants." },
+    whyBuy: {
+      heading: "Why buy Alicat Scientific from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Alicat Scientific FAQs",
+    faqs: [
+      { q: "What do you need to quote an Alicat controller?", a: "The gas, flow range, inlet pressure, process connections and the output or communication you need." },
+      { q: "Can one Alicat controller be used with different gases?", a: "Yes. Alicat units store calibrations for many gases, which you select on the device or by communication." },
+      { q: "Do you issue GST invoices for Alicat orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "waygate-technologies": {
+    metaTitle: "Waygate Technologies in Pakistan | Mentor Visual iQ Borescopes",
+    metaDescription: "Waygate Technologies Mentor Visual iQ industrial video borescopes in Pakistan for turbine, engine and pipe inspection. Quotes by model, GST invoices.",
+    h1: "Waygate Technologies Borescopes in Pakistan",
+    intro: "PAK Precision Tools supplies Waygate Technologies industrial video borescopes for turbine, engine, boiler and pipe inspection. Browse the range below or send your probe length and diameter for a quote.",
+    about: { heading: "About Waygate Technologies", body: "Waygate Technologies, a Baker Hughes business and formerly GE Inspection Technologies, makes industrial inspection equipment. Its Mentor Visual iQ borescopes are used by power, aviation and oil and gas teams for remote visual inspection." },
+    products: {
+      heading: "Waygate Technologies products we supply",
+      items: [
+        { label: "Video borescopes", text: "Mentor Visual iQ industrial video borescopes with different probe lengths and diameters." },
+        { label: "Probes and tips", text: "Optical tip adapters, measurement tips and probe options, quoted by part number." },
+        { label: "Other Waygate products", text: "Ultrasonic flaw detectors and thickness gauges on request." },
+      ],
+    },
+    links: [
+      { label: "Mentor Visual iQ", href: "/products/waygate-mentor-visual-iq" },
+    ],
+    industries: { heading: "Industries we supply", body: "Waygate Technologies products from PAK Precision Tools are used in power plants, aviation maintenance, oil and gas, refineries, fertilizer plants and inspection companies." },
+    whyBuy: {
+      heading: "Why buy Waygate Technologies from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Waygate Technologies FAQs",
+    faqs: [
+      { q: "What do you need to quote a Mentor Visual iQ?", a: "The probe diameter and length, articulation, and whether you need measurement features." },
+      { q: "Can you supply probe tips and accessories?", a: "Yes. Send the borescope model and the part numbers you need." },
+      { q: "Do you issue GST invoices for Waygate orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "dwyer-instruments": {
+    metaTitle: "Dwyer Instruments in Pakistan | Magnehelic Gauges & Transmitters",
+    metaDescription: "Dwyer Magnehelic Series 2000 differential pressure gauges and Series 605 transmitters in Pakistan. Quotes by range, GST invoices, PO and LC.",
+    h1: "Dwyer Magnehelic Gauges & Transmitters in Pakistan",
+    intro: "PAK Precision Tools supplies Dwyer Instruments differential pressure gauges and transmitters for HVAC, clean rooms and filter monitoring. Browse the range below or send the model and range you need.",
+    about: { heading: "About Dwyer Instruments", body: "Dwyer Instruments is an American maker of pressure, flow and level instruments, founded in 1931. Its Magnehelic gauge is one of the most widely used instruments for measuring low differential pressure in HVAC and clean room systems." },
+    products: {
+      heading: "Dwyer Instruments products we supply",
+      items: [
+        { label: "Differential pressure gauges", text: "Dwyer Series 2000 Magnehelic gauges in a wide choice of low pressure ranges." },
+        { label: "Differential pressure transmitters", text: "Dwyer Magnehelic Series 605 indicating transmitter with dial and 4-20 mA output." },
+        { label: "Other Dwyer instruments", text: "Pressure switches, airflow sensors and accessories, quoted by model." },
+      ],
+    },
+    links: [
+      { label: "Dwyer Series 2000 Magnehelic", href: "/products/dwyer-2000-magnehelic" },
+      { label: "Dwyer Series 605", href: "/products/dwyer-magnehelic" },
+    ],
+    industries: { heading: "Industries we supply", body: "Dwyer Instruments products from PAK Precision Tools are used in HVAC contractors, clean rooms, pharma plants, hospitals, food plants and building services." },
+    whyBuy: {
+      heading: "Why buy Dwyer Instruments from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Dwyer Instruments FAQs",
+    faqs: [
+      { q: "What do you need to quote a Magnehelic gauge?", a: "The model and pressure range, for example 2000-0 or 2001, and any mounting accessories." },
+      { q: "What is the difference between the 2000 and 605?", a: "The Series 2000 is a gauge only. The Series 605 adds a 4-20 mA output so the reading can go to a BMS or PLC." },
+      { q: "Do you issue GST invoices for Dwyer orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "danfoss": {
+    metaTitle: "Danfoss in Pakistan | KP Pressure Switches & VLT HVAC Drives",
+    metaDescription: "Danfoss KP35 and KP36 pressure switches and VLT HVAC Basic FC 101 drives in Pakistan. Quotes by part number, GST invoices, PO and LC.",
+    h1: "Danfoss Pressure Switches & Drives in Pakistan",
+    intro: "PAK Precision Tools supplies Danfoss pressure switches and VLT drives to HVAC contractors, panel builders and plant maintenance teams. Browse the range below or send your part numbers for a quote.",
+    about: { heading: "About Danfoss", body: "Danfoss is a Danish engineering group founded in 1933. Its pressure switches and VLT drives are widely used in HVAC, refrigeration, water and pumping systems." },
+    products: {
+      heading: "Danfoss products we supply",
+      items: [
+        { label: "Pressure switches", text: "Danfoss KP35 and KP36 industrial pressure switches for pumps, compressors and HVAC." },
+        { label: "AC drives", text: "Danfoss VLT HVAC Basic FC 101 drives for fans and pumps." },
+        { label: "Other Danfoss products", text: "Pressure transmitters, solenoid valves and refrigeration controls, quoted by code number." },
+      ],
+    },
+    links: [
+      { label: "Danfoss KP35 / KP36", href: "/products/danfoss-kp35-kp36" },
+      { label: "Danfoss VLT FC 101", href: "/products/danfoss-vlt" },
+    ],
+    industries: { heading: "Industries we supply", body: "Danfoss products from PAK Precision Tools are used in HVAC contractors, refrigeration, water and pumping, building services and food plants." },
+    whyBuy: {
+      heading: "Why buy Danfoss from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Danfoss FAQs",
+    faqs: [
+      { q: "Can you supply Danfoss parts by code number?", a: "Yes. Send the Danfoss code number from the label and we will quote it." },
+      { q: "What is the difference between the KP35 and KP36?", a: "They are the same switch family with different pressure ranges. Send your working pressure and we will confirm the right model." },
+      { q: "Do you issue GST invoices for Danfoss orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "vaisala": {
+    metaTitle: "Vaisala in Pakistan | HMT330, DMT340 & DMT143 Transmitters",
+    metaDescription: "Vaisala HMT330 humidity, DMT340 and DMT143 dew point transmitters in Pakistan. Quotes by model and order code, GST invoices, PO and LC.",
+    h1: "Vaisala Humidity & Dew Point Transmitters in Pakistan",
+    intro: "PAK Precision Tools supplies Vaisala humidity and dew point transmitters for compressed air, dryers, clean rooms and process plants. Browse the range below or send your order code for a quote.",
+    about: { heading: "About Vaisala", body: "Vaisala is a Finnish measurement company founded in 1936. Its humidity and dew point instruments are known for long-term stability and are widely used in pharma, power and compressed air systems." },
+    products: {
+      heading: "Vaisala products we supply",
+      items: [
+        { label: "Humidity and dew point transmitters", text: "Vaisala HMT330 humidity transmitters and DMT340 dew point transmitters." },
+        { label: "Compact dew point transmitters", text: "Vaisala DMT143 miniature dew point transmitter for compressed air and dryers." },
+        { label: "Other Vaisala instruments", text: "Handheld meters, probes and calibration accessories, quoted by model." },
+      ],
+    },
+    links: [
+      { label: "Vaisala HMT330 / DMT340", href: "/products/vaisala-hmt330-dmt340" },
+      { label: "Vaisala DMT143", href: "/products/vaisala-dmt143" },
+    ],
+    industries: { heading: "Industries we supply", body: "Vaisala products from PAK Precision Tools are used in pharma, power plants, compressed air and dryer systems, clean rooms, food plants and labs." },
+    whyBuy: {
+      heading: "Why buy Vaisala from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Vaisala FAQs",
+    faqs: [
+      { q: "Which Vaisala transmitter suits compressed air?", a: "The DMT143 is a compact choice for compressed air and dryers. The DMT340 suits very dry gases and process use." },
+      { q: "Can you supply by Vaisala order code?", a: "Yes. Send the full order code and we will quote that configuration." },
+      { q: "Do you issue GST invoices for Vaisala orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "sick": {
+    metaTitle: "SICK Sensors in Pakistan | Photoelectric Sensors & FTMg Flow",
+    metaDescription: "SICK photoelectric and proximity sensors and FTMg compressed air flow sensors in Pakistan. Quotes by part number, GST invoices, PO and LC.",
+    h1: "SICK Sensors in Pakistan",
+    intro: "PAK Precision Tools supplies SICK sensors to OEMs, packaging lines and plant maintenance teams. Browse the range below or send the SICK part number for a quote.",
+    about: { heading: "About SICK", body: "SICK is a German sensor maker founded in 1946. Its photoelectric sensors, proximity sensors and flow sensors are used on packaging, logistics and production lines around the world." },
+    products: {
+      heading: "SICK products we supply",
+      items: [
+        { label: "Photoelectric and proximity sensors", text: "SICK V180-2 and WL100 photoelectric sensors and matching proximity sensors." },
+        { label: "Flow sensors", text: "SICK FTMg thermal mass flow sensor for compressed air monitoring." },
+        { label: "Other SICK products", text: "Safety light curtains, encoders and barcode readers, quoted by part number." },
+      ],
+    },
+    links: [
+      { label: "SICK V180-2 / WL100", href: "/products/sick-v180-2-wl100" },
+      { label: "SICK FTMg", href: "/products/sick-ftmg" },
+    ],
+    industries: { heading: "Industries we supply", body: "SICK products from PAK Precision Tools are used in packaging and FMCG, food and beverage, logistics, textile, automotive and OEM machine builders." },
+    whyBuy: {
+      heading: "Why buy SICK from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "SICK FAQs",
+    faqs: [
+      { q: "Can you supply SICK sensors by part number?", a: "Yes. Send the full SICK part number and we will quote it." },
+      { q: "Do you supply replacement sensors for imported machines?", a: "Yes. Send the part number from the sensor label and we will supply the same or a current replacement." },
+      { q: "Do you issue GST invoices for SICK orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "merz": {
+    metaTitle: "MERZ Switches in Pakistan | Rotary Cam & Changeover Switches",
+    metaDescription: "MERZ rotary cam switches, changeover switches and volt/amp selector switches in Pakistan for control panels. Quotes by rating, GST invoices.",
+    h1: "MERZ Rotary Cam & Changeover Switches in Pakistan",
+    intro: "PAK Precision Tools supplies MERZ rotary cam switches and changeover switches to panel builders and electrical contractors. Browse the range below or send the rating and positions you need.",
+    about: { heading: "About MERZ", body: "MERZ is a German maker of rotary cam switches, now sold under the PCE Merz name. Its switches are a common choice in Pakistani control panels for changeover, motor control and meter selection." },
+    products: {
+      heading: "MERZ products we supply",
+      items: [
+        { label: "Changeover switches", text: "MERZ P1 and M1 rotary cam switches and 32 A to 100 A changeover switches." },
+        { label: "Selector switches", text: "PCE Merz MZ16 and MZ20 volt and amp selector switches for panel meters." },
+        { label: "Other MERZ switches", text: "Isolators and motor control switches, quoted by rating and diagram." },
+      ],
+    },
+    links: [
+      { label: "MERZ P1 / M1 changeover", href: "/products/merz-germany-p1-m1-pce-merz-32a100a-changeover" },
+      { label: "MERZ MZ16 / MZ20", href: "/products/merz-mz16-mz20-volt-amp-selector" },
+    ],
+    industries: { heading: "Industries we supply", body: "MERZ products from PAK Precision Tools are used in panel builders, electrical contractors, commercial buildings, textile and industrial plants." },
+    whyBuy: {
+      heading: "Why buy MERZ from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "MERZ FAQs",
+    faqs: [
+      { q: "What do you need to quote a cam switch?", a: "The current rating, number of poles and positions, and the switching diagram." },
+      { q: "Do you supply MERZ switches in bulk?", a: "Yes. We quote bulk orders for panel builders, with GST invoices." },
+      { q: "Do you issue GST invoices for MERZ orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "ansell": {
+    metaTitle: "Ansell Safety Gloves in Pakistan | HyFlex & AlphaTec Gloves",
+    metaDescription: "Ansell HyFlex 11-800 assembly gloves and AlphaTec 37-175 chemical gloves in Pakistan. Bulk quotes for plants, GST invoices, PO and LC.",
+    h1: "Ansell Safety Gloves in Pakistan",
+    intro: "PAK Precision Tools supplies Ansell hand protection to plants, contractors and safety teams. Browse the range below or send the glove model, size and quantity for a quote.",
+    about: { heading: "About Ansell", body: "Ansell is an Australian company and one of the largest makers of protective gloves in the world. Its HyFlex and AlphaTec ranges are widely used for mechanical work and chemical handling." },
+    products: {
+      heading: "Ansell products we supply",
+      items: [
+        { label: "Mechanical and assembly gloves", text: "Ansell HyFlex 11-800 foam nitrile coated gloves for assembly and light handling." },
+        { label: "Chemical gloves", text: "Ansell AlphaTec (Sol-Vex) 37-175 nitrile chemical gloves." },
+        { label: "Other Ansell gloves", text: "Cut-resistant, heat-resistant and disposable gloves, quoted by model." },
+      ],
+    },
+    links: [
+      { label: "Ansell HyFlex 11-800", href: "/products/ansell-hyflex-11-800" },
+      { label: "Ansell AlphaTec 37-175", href: "/products/ansell-alphatec-37-175" },
+    ],
+    industries: { heading: "Industries we supply", body: "Ansell products from PAK Precision Tools are used in oil and gas, chemical plants, pharma, food processing, automotive and assembly plants." },
+    whyBuy: {
+      heading: "Why buy Ansell from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Ansell FAQs",
+    faqs: [
+      { q: "Which Ansell glove should I choose?", a: "HyFlex 11-800 suits dry handling and assembly. AlphaTec 37-175 suits chemical handling. Your safety officer should confirm the choice for the chemicals on site." },
+      { q: "Do you supply Ansell gloves in bulk?", a: "Yes. We quote cartons and bulk orders by size, with GST invoices." },
+      { q: "Do you issue GST invoices for Ansell orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "crowcon": {
+    metaTitle: "Crowcon Gas Detectors in Pakistan | T4 Portable & Xgard Bright",
+    metaDescription: "Crowcon T4 portable 4-gas detectors and Xgard Bright fixed gas detectors in Pakistan. Quotes by model and gas, GST invoices, PO and LC.",
+    h1: "Crowcon Gas Detectors in Pakistan",
+    intro: "PAK Precision Tools supplies Crowcon portable and fixed gas detectors to oil and gas, process plants and contractors. Browse the range below or send the gases you need to detect for a quote.",
+    about: { heading: "About Crowcon", body: "Crowcon is a British gas detection company founded in 1970. Its portable detectors and fixed detectors are used in oil and gas, water, steel and chemical industries." },
+    products: {
+      heading: "Crowcon products we supply",
+      items: [
+        { label: "Portable gas detectors", text: "Crowcon T4 four-gas detector for O2, flammable gas, H2S and CO." },
+        { label: "Fixed gas detectors", text: "Crowcon Xgard Bright fixed detector with display, 4-20 mA, Modbus and relays." },
+        { label: "Accessories", text: "Sensors, calibration gas, chargers and mounting kits, quoted by part number." },
+      ],
+    },
+    links: [
+      { label: "Crowcon T4", href: "/products/crowcon-t4" },
+      { label: "Crowcon Xgard Bright", href: "/products/crowcon-xgard" },
+    ],
+    industries: { heading: "Industries we supply", body: "Crowcon products from PAK Precision Tools are used in oil and gas, refineries, water treatment, steel, chemical plants and confined space contractors." },
+    whyBuy: {
+      heading: "Why buy Crowcon from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Crowcon FAQs",
+    faqs: [
+      { q: "What gases does the Crowcon T4 measure?", a: "The standard T4 measures oxygen, flammable gas, hydrogen sulphide and carbon monoxide." },
+      { q: "Can you supply Xgard Bright for a new plant?", a: "Yes. Send the gases, quantities and area classification and we will quote them." },
+      { q: "Do you issue GST invoices for Crowcon orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "aemc": {
+    metaTitle: "AEMC Instruments in Pakistan | Megohmmeters & Insulation Testers",
+    metaDescription: "AEMC megohmmeters and insulation testers up to 5 kV in Pakistan for motors, cables and switchgear. Quotes by model, GST invoices, PO and LC.",
+    h1: "AEMC Insulation Testers in Pakistan",
+    intro: "PAK Precision Tools supplies AEMC insulation testers and electrical test instruments to utilities, contractors and maintenance teams. Browse the range below or send the model you need.",
+    about: { heading: "About AEMC", body: "AEMC Instruments is an American maker of electrical test instruments and part of the Chauvin Arnoux group. Its megohmmeters are used to test the insulation of motors, cables, transformers and switchgear." },
+    products: {
+      heading: "AEMC products we supply",
+      items: [
+        { label: "Megohmmeters", text: "AEMC 1060 and 6505 megohmmeters covering test voltages from 1 kV to 5 kV." },
+        { label: "Other AEMC instruments", text: "Ground resistance testers, power quality analyzers and clamp meters, quoted by model." },
+      ],
+    },
+    links: [
+      { label: "AEMC 1060 / 6505", href: "/products/aemc-1060-6505" },
+    ],
+    industries: { heading: "Industries we supply", body: "AEMC products from PAK Precision Tools are used in power utilities, IPPs, electrical contractors, oil and gas, and industrial maintenance teams." },
+    whyBuy: {
+      heading: "Why buy AEMC from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "AEMC FAQs",
+    faqs: [
+      { q: "Which test voltage do I need?", a: "For LV motors and panels, 1 kV is usually enough. For MV cables, motors and transformers, choose 2.5 kV or 5 kV." },
+      { q: "Can you supply AEMC test leads and accessories?", a: "Yes. Send the instrument model and the part numbers you need." },
+      { q: "Do you issue GST invoices for AEMC orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "gems-sensors": {
+    metaTitle: "Gems Sensors in Pakistan | LS-7 & LS-800 Level Switches",
+    metaDescription: "Gems Sensors LS-7 and LS-800 level switches and sensors in Pakistan for tanks and machines. Quotes by part number, GST invoices, PO and LC.",
+    h1: "Gems Level Switches & Sensors in Pakistan",
+    intro: "PAK Precision Tools supplies Gems Sensors level switches to OEMs, water systems and plant maintenance teams. Browse the range below or send the Gems part number for a quote.",
+    about: { heading: "About Gems Sensors", body: "Gems Sensors & Controls is an American maker of level, flow and pressure sensors. Its compact float level switches are used in tanks, hydraulic units, compressors and water treatment equipment." },
+    products: {
+      heading: "Gems Sensors products we supply",
+      items: [
+        { label: "Level switches", text: "Gems LS-7 and LS-800 compact float level switches and sensors." },
+        { label: "Other Gems sensors", text: "Flow switches, pressure transducers and multi-point level sensors, quoted by part number." },
+      ],
+    },
+    links: [
+      { label: "Gems LS-7 / LS-800", href: "/products/gems-ls-7-ls-800" },
+    ],
+    industries: { heading: "Industries we supply", body: "Gems Sensors products from PAK Precision Tools are used in water treatment, HVAC, hydraulic units, compressors, food and OEM machine builders." },
+    whyBuy: {
+      heading: "Why buy Gems Sensors from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Gems Sensors FAQs",
+    faqs: [
+      { q: "What do you need to quote a Gems level switch?", a: "The part number, or the liquid, mounting thread, material and switching type." },
+      { q: "Can you supply replacements for OEM machines?", a: "Yes. Send the part number from the switch and we will supply the same or a current equivalent." },
+      { q: "Do you issue GST invoices for Gems orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "carlo-gavazzi": {
+    metaTitle: "Carlo Gavazzi in Pakistan | Sensors, Relays & Safety Components",
+    metaDescription: "Carlo Gavazzi sensors, relays and safety components, with Pilz PNOZ and Schmersal safety switches, in Pakistan. Quotes by part number, GST invoices.",
+    h1: "Carlo Gavazzi Automation Components in Pakistan",
+    intro: "PAK Precision Tools supplies Carlo Gavazzi automation components to panel builders, OEMs and plant maintenance teams, alongside Pilz and Schmersal safety products. Browse the range below or send your part numbers for a quote.",
+    about: { heading: "About Carlo Gavazzi", body: "Carlo Gavazzi is an international automation group founded in Milan in 1931. It makes sensors, solid state relays, monitoring relays and energy meters used in control panels and machines." },
+    products: {
+      heading: "Carlo Gavazzi products we supply",
+      items: [
+        { label: "Safety relays and switches", text: "Pilz PNOZ safety relays, Schmersal safety switches and Carlo Gavazzi magnetic safety switches." },
+        { label: "Relays and sensors", text: "Carlo Gavazzi solid state relays, monitoring relays and proximity sensors, quoted by part number." },
+        { label: "Energy meters", text: "Carlo Gavazzi energy meters and current transformers on request." },
+      ],
+    },
+    links: [
+      { label: "Pilz PNOZ, Schmersal & Carlo Gavazzi safety", href: "/products/carlo-gavazzi-pilz-germany-pnoz-series-safety-relays-schmersal-carlo-gavazzi-mag" },
+    ],
+    industries: { heading: "Industries we supply", body: "Carlo Gavazzi products from PAK Precision Tools are used in panel builders, OEM machine builders, packaging and food plants, and industrial maintenance teams." },
+    whyBuy: {
+      heading: "Why buy Carlo Gavazzi from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Carlo Gavazzi FAQs",
+    faqs: [
+      { q: "Can you supply Carlo Gavazzi parts by part number?", a: "Yes. Send the full part number and we will quote it." },
+      { q: "Do you supply Pilz and Schmersal safety products?", a: "Yes. We supply Pilz PNOZ safety relays and Schmersal safety switches by part number." },
+      { q: "Do you issue GST invoices for Carlo Gavazzi orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "dupont": {
+    metaTitle: "DuPont Tyvek Coveralls in Pakistan | Tyvek 400 & 500",
+    metaDescription: "DuPont Tyvek 400 and 500 protective coveralls in Pakistan for pharma, chemical and clean work. Bulk quotes by size, GST invoices, PO and LC.",
+    h1: "DuPont Tyvek Protective Coveralls in Pakistan",
+    intro: "PAK Precision Tools supplies DuPont Tyvek protective coveralls to pharma, chemical and food plants and to contractors. Browse the range below or send the model, sizes and quantity for a quote.",
+    about: { heading: "About DuPont", body: "DuPont is an American science and materials company. Its Tyvek fabric is light, breathable and resists particles and light liquid splashes, which makes Tyvek coveralls a standard choice for clean and dirty jobs alike." },
+    products: {
+      heading: "DuPont products we supply",
+      items: [
+        { label: "Tyvek coveralls", text: "DuPont Tyvek 400 and Tyvek 500 hooded coveralls in a full size range." },
+        { label: "Other DuPont protective wear", text: "Tychem chemical suits, shoe covers and sleeves on request." },
+      ],
+    },
+    links: [
+      { label: "DuPont Tyvek 400 / 500", href: "/products/dupont-tyvek-400-500" },
+    ],
+    industries: { heading: "Industries we supply", body: "DuPont products from PAK Precision Tools are used in pharma, chemical plants, food processing, asbestos and insulation work, painting and clean rooms." },
+    whyBuy: {
+      heading: "Why buy DuPont from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "DuPont FAQs",
+    faqs: [
+      { q: "What is the difference between Tyvek 400 and 500?", a: "Tyvek 500 is the higher protection model, certified for more types of particle and light splash protection. Tyvek 400 suits general particle protection." },
+      { q: "Do you supply Tyvek coveralls in bulk?", a: "Yes. We quote cartons and bulk orders by size, with GST invoices." },
+      { q: "Do you issue GST invoices for DuPont orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "protimeter": {
+    metaTitle: "Protimeter Moisture Meters in Pakistan | Surveymaster",
+    metaDescription: "Protimeter Surveymaster dual-function moisture meters in Pakistan for building surveys and damp checks. Quotes by model, GST invoices, PO and LC.",
+    h1: "Protimeter Moisture Meters in Pakistan",
+    intro: "PAK Precision Tools supplies Protimeter moisture meters to building surveyors, contractors and maintenance teams. Browse the range below or send the model you need.",
+    about: { heading: "About Protimeter", body: "Protimeter is a British moisture measurement brand, now part of Amphenol. Its meters are widely used by building surveyors and contractors to find damp in walls, floors and timber." },
+    products: {
+      heading: "Protimeter products we supply",
+      items: [
+        { label: "Moisture meters", text: "Protimeter Surveymaster dual-function meter with pin and non-invasive search modes." },
+        { label: "Other Protimeter products", text: "Hygrometers, probes and accessories, quoted by model." },
+      ],
+    },
+    links: [
+      { label: "Protimeter Surveymaster", href: "/products/protimeter-surveymaster" },
+    ],
+    industries: { heading: "Industries we supply", body: "Protimeter products from PAK Precision Tools are used in building surveyors, construction contractors, waterproofing companies, facility management and insurance inspectors." },
+    whyBuy: {
+      heading: "Why buy Protimeter from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Protimeter FAQs",
+    faqs: [
+      { q: "What does dual-function mean?", a: "The Surveymaster can measure with pins for exact readings and without pins for quick, non-damaging searches." },
+      { q: "Can you supply probes and accessories?", a: "Yes. Send the meter model and the part numbers you need." },
+      { q: "Do you issue GST invoices for Protimeter orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "flowline": {
+    metaTitle: "Flowline Level Transmitters in Pakistan | EchoPod & EchoTouch",
+    metaDescription: "Flowline EchoPod and EchoTouch ultrasonic level transmitters in Pakistan for water and chemical tanks. Quotes by model and range, GST invoices.",
+    h1: "Flowline Ultrasonic Level Transmitters in Pakistan",
+    intro: "PAK Precision Tools supplies Flowline ultrasonic level transmitters and switches for water, wastewater and chemical tanks. Browse the range below or send your tank height and liquid for a quote.",
+    about: { heading: "About Flowline", body: "Flowline is an American maker of level sensors for liquids. Its EchoPod and EchoTouch ultrasonic transmitters measure level without contact, which suits corrosive and dirty liquids." },
+    products: {
+      heading: "Flowline products we supply",
+      items: [
+        { label: "Ultrasonic level transmitters", text: "Flowline EchoPod and EchoTouch non-contact level transmitters." },
+        { label: "Other Flowline sensors", text: "Level switches and controllers, quoted by model." },
+      ],
+    },
+    links: [
+      { label: "Flowline EchoPod / EchoTouch", href: "/products/flowline-echopod-echotouch" },
+    ],
+    industries: { heading: "Industries we supply", body: "Flowline products from PAK Precision Tools are used in water and wastewater, chemical storage, food and beverage, and industrial tank farms." },
+    whyBuy: {
+      heading: "Why buy Flowline from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Flowline FAQs",
+    faqs: [
+      { q: "What do you need to quote a Flowline transmitter?", a: "The tank height, the liquid, the process connection and the output you need." },
+      { q: "Is ultrasonic level suitable for chemicals?", a: "Often yes, because it does not touch the liquid. Foam, vapour and tank fittings should be checked first." },
+      { q: "Do you issue GST invoices for Flowline orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "krohne": {
+    metaTitle: "KROHNE in Pakistan | OPTIMASS Coriolis & Flow Instruments",
+    metaDescription: "KROHNE OPTIMASS 6400 coriolis mass flowmeters and other flow instruments in Pakistan. Quotes by order code, GST invoices, PO and LC.",
+    h1: "KROHNE Flow Instruments in Pakistan",
+    intro: "PAK Precision Tools supplies KROHNE flow and process instruments to oil and gas, chemical and process plants. Browse the range below or send your order code or datasheet for a quote.",
+    about: { heading: "About KROHNE", body: "KROHNE is a German process instrumentation company founded in 1921. Its coriolis, electromagnetic and ultrasonic flowmeters are used across oil and gas, chemical, water and food industries." },
+    products: {
+      heading: "KROHNE products we supply",
+      items: [
+        { label: "Coriolis mass flowmeters", text: "KROHNE OPTIMASS 6400 coriolis mass flowmeter for liquids and gases." },
+        { label: "Other KROHNE instruments", text: "Electromagnetic flowmeters, radar level transmitters and variable area meters, quoted by order code." },
+      ],
+    },
+    links: [
+      { label: "KROHNE OPTIMASS 6400", href: "/products/krohne-optimass" },
+    ],
+    industries: { heading: "Industries we supply", body: "KROHNE products from PAK Precision Tools are used in oil and gas, refineries, chemical plants, LPG terminals, water and food plants." },
+    whyBuy: {
+      heading: "Why buy KROHNE from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "KROHNE FAQs",
+    faqs: [
+      { q: "What do you need to quote a KROHNE flowmeter?", a: "The fluid, flow range, pressure, temperature, line size and output. A datasheet or order code is best." },
+      { q: "Can you replace an existing KROHNE meter?", a: "Yes. Send the order code from the nameplate and we will quote the same or a current equivalent." },
+      { q: "Do you issue GST invoices for KROHNE orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "ametek": {
+    metaTitle: "AMETEK JOFRA Calibrators in Pakistan | Dry-Block Calibrators",
+    metaDescription: "AMETEK JOFRA dry-block temperature calibrators and pressure calibrators in Pakistan for instrument teams. Quotes by model, GST invoices.",
+    h1: "AMETEK JOFRA Calibrators in Pakistan",
+    intro: "PAK Precision Tools supplies AMETEK JOFRA temperature and pressure calibrators to calibration labs and instrument teams. Browse the range below or send the temperature range you need.",
+    about: { heading: "About AMETEK", body: "AMETEK is an American maker of electronic instruments. Its JOFRA range of dry-block and pressure calibrators is widely used to calibrate temperature sensors, transmitters and gauges in the field." },
+    products: {
+      heading: "AMETEK products we supply",
+      items: [
+        { label: "Dry-block calibrators", text: "AMETEK JOFRA CTC and PTC series dry-block temperature calibrators." },
+        { label: "Pressure calibrators", text: "AMETEK pressure calibrators and test gauges, quoted by model and range." },
+        { label: "Accessories", text: "Inserts, reference sensors and cases, quoted by part number." },
+      ],
+    },
+    links: [
+      { label: "AMETEK JOFRA dry-block calibrators", href: "/products/ametek-jofra" },
+    ],
+    industries: { heading: "Industries we supply", body: "AMETEK products from PAK Precision Tools are used in calibration labs, pharma, power plants, oil and gas, food plants and instrument contractors." },
+    whyBuy: {
+      heading: "Why buy AMETEK from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "AMETEK FAQs",
+    faqs: [
+      { q: "What do you need to quote a JOFRA dry-block?", a: "The temperature range, the sensor sizes you calibrate and whether you need a reference sensor input." },
+      { q: "Can you supply inserts?", a: "Yes. Send the calibrator model and the insert part number or sensor diameters." },
+      { q: "Do you issue GST invoices for AMETEK orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "pepperl-fuchs": {
+    metaTitle: "Pepperl+Fuchs in Pakistan | K-System Isolated Barriers (KFD2)",
+    metaDescription: "Pepperl+Fuchs K-System isolated barriers such as KFD2-STC4 and KFD2-SR2 in Pakistan for hazardous areas. Quotes by part number, GST invoices.",
+    h1: "Pepperl+Fuchs Isolated Barriers in Pakistan",
+    intro: "PAK Precision Tools supplies Pepperl+Fuchs intrinsic safety barriers and sensors to oil and gas, chemical and process plants. Browse the range below or send your part numbers for a quote.",
+    about: { heading: "About Pepperl+Fuchs", body: "Pepperl+Fuchs is a German company founded in 1945, known for intrinsic safety and industrial sensors. Its K-System isolated barriers protect field instruments in hazardous areas and are a standard in many control rooms." },
+    products: {
+      heading: "Pepperl+Fuchs products we supply",
+      items: [
+        { label: "Isolated barriers", text: "K-System KFD2-STC4 transmitter power supplies and KFD2-SR2 switch amplifiers." },
+        { label: "Other Pepperl+Fuchs products", text: "Power rails, sensors and HART interfaces, quoted by part number." },
+      ],
+    },
+    links: [
+      { label: "Pepperl+Fuchs KFD2", href: "/products/pepperl-fuchs-kfd2" },
+    ],
+    industries: { heading: "Industries we supply", body: "Pepperl+Fuchs products from PAK Precision Tools are used in oil and gas, refineries, chemical and fertilizer plants, pharma and system integrators." },
+    whyBuy: {
+      heading: "Why buy Pepperl+Fuchs from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Pepperl+Fuchs FAQs",
+    faqs: [
+      { q: "Can you supply K-System barriers by part number?", a: "Yes. Send the full part number, for example KFD2-STC4-Ex1, and we will quote it." },
+      { q: "Do you supply barriers for projects?", a: "Yes. We quote project quantities against your I/O list, with GST invoices." },
+      { q: "Do you issue GST invoices for Pepperl+Fuchs orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "karam": {
+    metaTitle: "Karam Safety Harnesses in Pakistan | PN112 & PN113 Fall Arrest",
+    metaDescription: "Karam PN112 and PN113 full body fall arrest harnesses in Pakistan for work at height. Bulk quotes for contractors, GST invoices, PO and LC.",
+    h1: "Karam Fall Protection Harnesses in Pakistan",
+    intro: "PAK Precision Tools supplies Karam fall protection equipment to construction, telecom and industrial contractors. Browse the range below or send the model and quantity for a quote.",
+    about: { heading: "About Karam", body: "Karam is an Indian maker of personal protective equipment, known for fall protection, helmets and other safety gear used on construction and industrial sites." },
+    products: {
+      heading: "Karam products we supply",
+      items: [
+        { label: "Full body harnesses", text: "Karam PN112 and PN113 full body fall arrest harnesses." },
+        { label: "Other fall protection", text: "Lanyards, shock absorbers and anchors, quoted by model." },
+      ],
+    },
+    links: [
+      { label: "Karam PN112 / PN113", href: "/products/karam-pn112-pn113" },
+    ],
+    industries: { heading: "Industries we supply", body: "Karam products from PAK Precision Tools are used in construction, telecom tower work, oil and gas, power utilities and maintenance contractors." },
+    whyBuy: {
+      heading: "Why buy Karam from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Karam FAQs",
+    faqs: [
+      { q: "Which Karam harness should I choose?", a: "Choose based on the job and the attachment points you need. Your safety officer should confirm the harness and lanyard for the work." },
+      { q: "Do you supply harnesses in bulk?", a: "Yes. We quote bulk orders for contractors, with GST invoices." },
+      { q: "Do you issue GST invoices for Karam orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "michell-instruments": {
+    metaTitle: "Michell Instruments in Pakistan | MDM300 Dew Point Hygrometer",
+    metaDescription: "Michell Instruments MDM300 portable dew point hygrometers in Pakistan for compressed air, gases and dryers. Quotes by model, GST invoices.",
+    h1: "Michell Dew Point Instruments in Pakistan",
+    intro: "PAK Precision Tools supplies Michell Instruments dew point and moisture instruments for compressed air, natural gas and industrial gases. Browse the range below or send your application for a quote.",
+    about: { heading: "About Michell Instruments", body: "Michell Instruments is a British maker of humidity, dew point and moisture instruments. Its portable hygrometers are used to check dryers, gas lines and compressed air quality." },
+    products: {
+      heading: "Michell Instruments products we supply",
+      items: [
+        { label: "Portable hygrometers", text: "Michell MDM300 portable dew point hygrometer for spot checks." },
+        { label: "Other Michell instruments", text: "Dew point transmitters, moisture analyzers and sampling systems, quoted by model." },
+      ],
+    },
+    links: [
+      { label: "Michell MDM300", href: "/products/michell-instruments" },
+    ],
+    industries: { heading: "Industries we supply", body: "Michell Instruments products from PAK Precision Tools are used in compressed air systems, natural gas, power plants, industrial gas suppliers and pharma." },
+    whyBuy: {
+      heading: "Why buy Michell Instruments from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Michell Instruments FAQs",
+    faqs: [
+      { q: "What is the MDM300 used for?", a: "Spot checks of dew point in compressed air, dryers and process gases." },
+      { q: "Can you supply sampling accessories?", a: "Yes. Send the instrument model and the connections you need." },
+      { q: "Do you issue GST invoices for Michell orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "amprobe": {
+    metaTitle: "Amprobe Clamp Meters in Pakistan | ACD-14-PRO & Test Tools",
+    metaDescription: "Amprobe ACD-14-PRO clamp meters and electrical test tools in Pakistan for electricians and HVAC work. Quotes by model, GST invoices, PO and LC.",
+    h1: "Amprobe Electrical Test Tools in Pakistan",
+    intro: "PAK Precision Tools supplies Amprobe clamp meters and electrical test tools to electricians, HVAC technicians and maintenance teams. Browse the range below or send the model you need.",
+    about: { heading: "About Amprobe", body: "Amprobe is an American electrical test tool brand, part of the same group as Fluke. Its clamp meters and testers are made for everyday electrical and HVAC work." },
+    products: {
+      heading: "Amprobe products we supply",
+      items: [
+        { label: "Clamp meters", text: "Amprobe ACD-14-PRO dual display clamp meter." },
+        { label: "Other Amprobe tools", text: "Multimeters, voltage testers and insulation testers, quoted by model." },
+      ],
+    },
+    links: [
+      { label: "Amprobe ACD-14-PRO", href: "/products/amprobe-acd-14-pro" },
+    ],
+    industries: { heading: "Industries we supply", body: "Amprobe products from PAK Precision Tools are used in electrical contractors, HVAC technicians, building maintenance and industrial maintenance teams." },
+    whyBuy: {
+      heading: "Why buy Amprobe from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Amprobe FAQs",
+    faqs: [
+      { q: "Do you supply Amprobe tools in bulk?", a: "Yes. We quote bulk orders for contractors and maintenance teams, with GST invoices." },
+      { q: "Can you supply Amprobe models not listed here?", a: "Yes. Send the model and we will import it to order." },
+      { q: "Do you issue GST invoices for Amprobe orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "ashcroft": {
+    metaTitle: "Ashcroft Pressure Gauges in Pakistan | 1009 & 1279 Gauges",
+    metaDescription: "Ashcroft 1009 stainless steel and 1279 process pressure gauges in Pakistan. Quotes by range, size and connection, GST invoices, PO and LC.",
+    h1: "Ashcroft Pressure Gauges in Pakistan",
+    intro: "PAK Precision Tools supplies Ashcroft pressure gauges to process plants, OEMs and contractors. Browse the range below or send the model, range and connection you need.",
+    about: { heading: "About Ashcroft", body: "Ashcroft is an American pressure and temperature instrument maker founded in 1852. Its gauges are a common specification in oil and gas, chemical and process plants." },
+    products: {
+      heading: "Ashcroft products we supply",
+      items: [
+        { label: "Pressure gauges", text: "Ashcroft 1009 stainless steel gauges and 1279 phenolic case process gauges." },
+        { label: "Other Ashcroft products", text: "Diaphragm seals, pressure switches and transmitters, quoted by model." },
+      ],
+    },
+    links: [
+      { label: "Ashcroft 1009 / 1279", href: "/products/ashcroft-1009-1279" },
+    ],
+    industries: { heading: "Industries we supply", body: "Ashcroft products from PAK Precision Tools are used in oil and gas, refineries, chemical plants, power plants, water and OEMs." },
+    whyBuy: {
+      heading: "Why buy Ashcroft from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Ashcroft FAQs",
+    faqs: [
+      { q: "What do you need to quote an Ashcroft gauge?", a: "The model, dial size, range, connection size and position, and whether it should be liquid filled." },
+      { q: "Do you supply Ashcroft gauges in bulk?", a: "Yes. We quote bulk and project quantities with GST invoices." },
+      { q: "Do you issue GST invoices for Ashcroft orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "ter": {
+    metaTitle: "TER Pendant Control Stations in Pakistan | Hoist & Crane",
+    metaDescription: "TER (Italy) 2, 4, 6 and 8-button pendant control stations in Pakistan for hoists and cranes. Quotes by configuration, GST invoices, PO and LC.",
+    h1: "TER Hoist & Crane Pendant Stations in Pakistan",
+    intro: "PAK Precision Tools supplies TER pendant control stations to crane builders, workshops and plant maintenance teams. Browse the range below or send the number of buttons and speeds you need.",
+    about: { heading: "About TER", body: "TER (Tecno Elettrica Ravasi) is an Italian maker of industrial control stations and switches. Its pendant stations are widely used on hoists and overhead cranes." },
+    products: {
+      heading: "TER products we supply",
+      items: [
+        { label: "Pendant control stations", text: "TER 2, 4, 6 and 8-button pendant stations with single or two-speed buttons." },
+        { label: "Other TER products", text: "Emergency stop buttons, limit switches and foot switches, quoted by model." },
+      ],
+    },
+    links: [
+      { label: "TER pendant control stations", href: "/products/ter-ter-tecno-elettrica-ravasi-italy-2-4-6-8-button-multi-speed-hoist-crane-pend" },
+    ],
+    industries: { heading: "Industries we supply", body: "TER products from PAK Precision Tools are used in crane and hoist builders, steel and fabrication workshops, warehouses and plant maintenance." },
+    whyBuy: {
+      heading: "Why buy TER from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "TER FAQs",
+    faqs: [
+      { q: "What do you need to quote a TER pendant?", a: "The number of buttons, single or two-speed, emergency stop and key switch options." },
+      { q: "Can you replace an existing pendant?", a: "Yes. Send the model from the label or a photo of the layout and we will quote a match." },
+      { q: "Do you issue GST invoices for TER orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "keller": {
+    metaTitle: "Keller Pressure Transmitters in Pakistan | Series 33X & 21Y",
+    metaDescription: "Keller Series 33X and 21Y piezoresistive pressure transmitters in Pakistan for process and level. Quotes by range and output, GST invoices.",
+    h1: "Keller Pressure Transmitters in Pakistan",
+    intro: "PAK Precision Tools supplies Keller pressure transmitters to OEMs, water systems and process plants. Browse the range below or send your range, output and connection for a quote.",
+    about: { heading: "About Keller", body: "Keller is a Swiss maker of piezoresistive pressure sensors and transmitters founded in 1974. Its transmitters are known for accuracy and stability and are used in water level, hydraulics and process measurement." },
+    products: {
+      heading: "Keller products we supply",
+      items: [
+        { label: "Pressure transmitters", text: "Keller Series 33X high-accuracy digital transmitters and Series 21Y compact transmitters." },
+        { label: "Other Keller products", text: "Level probes, digital manometers and data loggers, quoted by model." },
+      ],
+    },
+    links: [
+      { label: "Keller 33X / 21Y", href: "/products/keller-33x-21y" },
+    ],
+    industries: { heading: "Industries we supply", body: "Keller products from PAK Precision Tools are used in water and groundwater monitoring, hydraulics, OEMs, oil and gas and process plants." },
+    whyBuy: {
+      heading: "Why buy Keller from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Keller FAQs",
+    faqs: [
+      { q: "What do you need to quote a Keller transmitter?", a: "The pressure range, output signal, process connection and electrical connection." },
+      { q: "Do you supply Keller level probes?", a: "Yes. Send the range and cable length and we will quote them." },
+      { q: "Do you issue GST invoices for Keller orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "panametrics": {
+    metaTitle: "Panametrics in Pakistan | moisture.IQ & flare.IQ Instruments",
+    metaDescription: "Panametrics moisture.IQ moisture analyzers and flare.IQ ultrasonic flare gas meters in Pakistan. Quotes by model and order code, GST invoices.",
+    h1: "Panametrics Moisture & Flow Instruments in Pakistan",
+    intro: "PAK Precision Tools supplies Panametrics moisture analyzers and ultrasonic flowmeters to oil and gas, refineries and gas processing plants. Browse the range below or send your application for a quote.",
+    about: { heading: "About Panametrics", body: "Panametrics, a Baker Hughes business, makes moisture, oxygen and ultrasonic flow instruments. Its flare gas meters and moisture analyzers are widely used in oil and gas and petrochemical plants." },
+    products: {
+      heading: "Panametrics products we supply",
+      items: [
+        { label: "Moisture analyzers", text: "Panametrics moisture.IQ analyzer for moisture in natural gas and process gases." },
+        { label: "Flare gas meters", text: "Panametrics flare.IQ ultrasonic flare gas flowmeter." },
+        { label: "Other Panametrics instruments", text: "Oxygen analyzers, moisture probes and ultrasonic flowmeters, quoted by model." },
+      ],
+    },
+    links: [
+      { label: "Panametrics moisture.IQ / flare.IQ", href: "/products/panametrics-moisture-iq" },
+    ],
+    industries: { heading: "Industries we supply", body: "Panametrics products from PAK Precision Tools are used in oil and gas, refineries, gas processing, petrochemical plants and LNG and LPG terminals." },
+    whyBuy: {
+      heading: "Why buy Panametrics from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Panametrics FAQs",
+    faqs: [
+      { q: "What do you need to quote a flare.IQ?", a: "The pipe size, gas composition, flow range, pressure and temperature." },
+      { q: "Can you supply moisture probes and spares?", a: "Yes. Send the analyzer model and the part numbers you need." },
+      { q: "Do you issue GST invoices for Panametrics orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "vaultex": {
+    metaTitle: "Vaultex Safety Shoes in Pakistan | Steel-Toe Safety Footwear",
+    metaDescription: "Vaultex steel-toe safety footwear in Pakistan, including V-Cut and high-ankle styles for industrial sites. Bulk quotes by size, GST invoices.",
+    h1: "Vaultex Safety Footwear in Pakistan",
+    intro: "PAK Precision Tools supplies Vaultex safety footwear to plants, contractors and site teams. Browse the range below or send the styles, sizes and quantity for a quote.",
+    about: { heading: "About Vaultex", body: "Vaultex makes industrial safety footwear and PPE. Its steel-toe shoes and boots are a popular choice for site teams that need dependable foot protection for daily wear." },
+    products: {
+      heading: "Vaultex products we supply",
+      items: [
+        { label: "Safety shoes and boots", text: "Vaultex V-Cut and high-ankle steel-toe safety footwear." },
+        { label: "Other Vaultex PPE", text: "Safety gloves, helmets and workwear, quoted by model." },
+      ],
+    },
+    links: [
+      { label: "Vaultex safety footwear", href: "/products/vaultex-safety-footwear" },
+    ],
+    industries: { heading: "Industries we supply", body: "Vaultex products from PAK Precision Tools are used in construction, oil and gas, manufacturing plants, warehouses and maintenance contractors." },
+    whyBuy: {
+      heading: "Why buy Vaultex from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Vaultex FAQs",
+    faqs: [
+      { q: "Do you supply Vaultex shoes in bulk?", a: "Yes. We quote bulk orders by size for plants and contractors, with GST invoices." },
+      { q: "Which style should I choose?", a: "Low-cut styles suit general plant work. High-ankle boots give more ankle support on rough sites." },
+      { q: "Do you issue GST invoices for Vaultex orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
+  "rosemount-analytical": {
+    metaTitle: "Rosemount Analytical in Pakistan | OCX8800 O2 Analyzers",
+    metaDescription: "Rosemount Analytical OCX8800 oxygen and combustibles transmitters in Pakistan for boilers and furnaces. Quotes by model code, GST invoices.",
+    h1: "Rosemount Analytical Combustion Analyzers in Pakistan",
+    intro: "PAK Precision Tools supplies Rosemount Analytical combustion and gas analyzers by Emerson for boilers, furnaces and heaters. Browse the range below or send your model code for a quote.",
+    about: { heading: "About Rosemount Analytical", body: "Rosemount Analytical is the gas and liquid analysis brand of Emerson. Its in-situ oxygen and combustibles analyzers help plants run boilers and furnaces at the right air-to-fuel ratio." },
+    products: {
+      heading: "Rosemount Analytical products we supply",
+      items: [
+        { label: "Combustion analyzers", text: "Rosemount OCX8800 oxygen and combustibles transmitter." },
+        { label: "Other analyzers", text: "Oxygen probes, pH and conductivity analyzers and spares, quoted by model code." },
+      ],
+    },
+    links: [
+      { label: "Rosemount OCX8800", href: "/products/rosemount-ocx8800" },
+      { label: "Rosemount 3051", href: "/products/rosemount-3051-transmitter" },
+    ],
+    industries: { heading: "Industries we supply", body: "Rosemount Analytical products from PAK Precision Tools are used in power plants, refineries, petrochemical plants, fertilizer plants, cement and sugar mills." },
+    whyBuy: {
+      heading: "Why buy Rosemount Analytical from PAK Precision Tools",
+      points: [
+        "Genuine imported products, with the brand's own part numbers and documentation",
+        "Import to order by exact part number, including models not listed on the website",
+        "GST invoices, with PO and LC payments accepted for companies",
+        "Bulk and project quotes for plants, contractors and OEMs",
+        "Delivery from Karachi to sites across Pakistan",
+      ],
+    },
+    faqHeading: "Rosemount Analytical FAQs",
+    faqs: [
+      { q: "What is the OCX8800 used for?", a: "Measuring oxygen and combustibles in flue gas so boilers and furnaces can be tuned for efficiency and safety." },
+      { q: "Can you supply OCX8800 spares?", a: "Yes. Send the model code and the parts you need." },
+      { q: "Do you issue GST invoices for Rosemount Analytical orders?", a: "Yes, with PO and LC payments accepted for companies." },
+    ],
+  },
 };

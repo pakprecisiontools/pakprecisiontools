@@ -22,4 +22,7 @@ export const productRedirects: Record<string, string> = {
   "alicat-mc-series": "alicat-mc-mcr",
   "siemens-simatic-s7": "siemens-s7-1200-1214c",
   "msa-safety": "msa-altair-4xr",
+  // From the doc's fix list (31 Dec 2026).
+  "emerson-micro": "micro-motion-elite",
+  "waygate-everest": "waygate-mentor-visual-iq",
 };

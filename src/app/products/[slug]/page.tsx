@@ -48,8 +48,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     brandName(product.brand);
   const title = primaryProductName(product.name);
   return {
-    title: `${brand} ${product.mpn} – ${title}`,
-    description: product.description || `${title} (${product.mpn}). Request a quote.`,
+    title: `${[brand, product.mpn].filter(Boolean).join(" ")} – ${title}`,
+    description: product.description || `${title}${product.mpn ? ` (${product.mpn})` : ""}. Request a quote.`,
     alternates: { canonical: `/products/${product.slug}` },
   };
 }
@@ -75,9 +75,9 @@ export default async function ProductPage({ params }: Props) {
     "@type": "Product",
     name: title,
     sku: product.sku,
-    mpn: product.mpn,
+    mpn: product.mpn || undefined,
     description: lead,
-    brand: { "@type": "Brand", name: brandLabel },
+    brand: brandLabel ? { "@type": "Brand", name: brandLabel } : undefined,
     image: product.images.length ? product.images : undefined,
   };
 
@@ -116,15 +116,23 @@ export default async function ProductPage({ params }: Props) {
 
         <div>
           <p className="flex flex-wrap items-center gap-2 text-sm font-semibold tracking-wider text-muted-foreground">
-            <Link href={`/brands/${brandSlug}`} className="hover:underline">
-              {brandLabel}
-            </Link>
+            {brandSlug ? (
+              <Link href={`/brands/${brandSlug}`} className="hover:underline">
+                {brandLabel}
+              </Link>
+            ) : (
+              brandLabel
+            )}
           </p>
           <h1 className="mt-1 text-3xl font-bold tracking-tight">{content?.h1 ?? title}</h1>
 
           <dl className="mt-4 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm">
-            <dt className="text-muted-foreground">MPN</dt>
-            <dd className="font-mono font-semibold">{product.mpn}</dd>
+            {product.mpn && (
+              <>
+                <dt className="text-muted-foreground">MPN</dt>
+                <dd className="font-mono font-semibold">{product.mpn}</dd>
+              </>
+            )}
             <dt className="text-muted-foreground">SKU</dt>
             <dd className="font-mono">{product.sku}</dd>
             <dt className="text-muted-foreground">Category</dt>
@@ -215,7 +223,7 @@ export default async function ProductPage({ params }: Props) {
           <div className="overflow-hidden rounded-xl border bg-card">
             <Table>
               <TableBody>
-                {[...specs, ["Manufacturer Part No.", product.mpn] as [string, string]].map(([k, v]) => (
+                {[...specs, ...(product.mpn ? [["Manufacturer Part No.", product.mpn] as [string, string]] : [])].map(([k, v]) => (
                   <TableRow key={k}>
                     <TableHead scope="row" className="w-1/3 bg-muted px-4 py-2.5">
                       {k}

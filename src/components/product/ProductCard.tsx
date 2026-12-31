@@ -21,9 +21,11 @@ export function ProductCard({ product }: { product: Product }) {
             {title}
           </Link>
         </h3>
-        <p className="text-xs leading-snug text-muted-foreground">
-          MPN: <span className="font-mono break-words text-foreground">{product.mpn}</span>
-        </p>
+        {product.mpn && (
+          <p className="text-xs leading-snug text-muted-foreground">
+            MPN: <span className="font-mono break-words text-foreground">{product.mpn}</span>
+          </p>
+        )}
         <AddToQuoteButton product={product} size="sm" className="mt-auto pt-3" />
       </CardContent>
     </Card>
